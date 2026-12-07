@@ -11,10 +11,6 @@ import {
   Crown,
   Award,
   Info,
-  Mail,
-  Phone,
-  MapPin,
-  User,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -34,10 +30,6 @@ export type SponsorItem = {
   logo?: string;
   href?: string;
   description?: string;
-  contactPerson?: string;
-  address?: string;
-  phone?: string;
-  email?: string;
 };
 
 export type SponsorTierData = {
@@ -246,10 +238,6 @@ export const ALL_SPONSOR_TIERS: SponsorTierData[] = [
         logo: "/images/sponsors/hexon.png",
         href: "https://hexoninstruments.com/",
         description: "Manufacturers of precision laboratory instruments, automated optical inspection systems, hot stage microscopy, and custom engineering automation.",
-        contactPerson: "Dr. Mukesh Tak",
-        address: "EL-91, First Floor, R1, Electronic Zone, MIDC Industrial Area, Mahape, Navi Mumbai, Maharashtra 400710",
-        phone: "8949859212",
-        email: "info@hexoninstruments.com",
       },
     ],
   },
@@ -497,7 +485,7 @@ export function SponsorsPageContent() {
                       </div>
 
                       {/* Centered Cards for 6' x 8' Stall Sponsors */}
-                      <div className="flex flex-wrap justify-center items-stretch gap-4 sm:gap-6 w-full mx-auto">
+                      <div className="flex flex-wrap justify-center items-center gap-4 sm:gap-6 w-full mx-auto">
                         {tier.sponsors
                           .filter((s) => s.stallSize === "6' × 8'")
                           .map((sponsor) => (
@@ -514,7 +502,7 @@ export function SponsorsPageContent() {
                                   />
                                 </div>
                                 <div className="p-4 sm:p-5 flex flex-col flex-grow items-center justify-between text-center space-y-3 w-full">
-                                  <div className="space-y-1.5 flex flex-col items-center justify-center text-center w-full">
+                                  <div className="space-y-1.5 flex flex-col items-center justify-center text-center">
                                     <Badge variant="secondary" className="text-xs font-semibold py-0.5 px-2">
                                       {sponsor.category}
                                     </Badge>
@@ -525,38 +513,6 @@ export function SponsorsPageContent() {
                                       <p className="text-xs text-muted-foreground line-clamp-3 text-center leading-relaxed">
                                         {sponsor.description}
                                       </p>
-                                    )}
-                                    {(sponsor.contactPerson || sponsor.phone || sponsor.email || sponsor.address) && (
-                                      <div className="mt-2 pt-2 border-t border-border/50 w-full space-y-1 text-[11px] text-muted-foreground text-center">
-                                        {sponsor.contactPerson && (
-                                          <p className="font-semibold text-foreground/90 flex items-center justify-center gap-1">
-                                            <User className="w-3 h-3 text-primary shrink-0" />
-                                            <span>{sponsor.contactPerson}</span>
-                                          </p>
-                                        )}
-                                        {sponsor.address && (
-                                          <p className="flex items-start justify-center gap-1 leading-snug">
-                                            <MapPin className="w-3 h-3 text-primary shrink-0 mt-0.5" />
-                                            <span>{sponsor.address}</span>
-                                          </p>
-                                        )}
-                                        {sponsor.phone && (
-                                          <p className="flex items-center justify-center gap-1">
-                                            <Phone className="w-3 h-3 text-primary shrink-0" />
-                                            <a href={`tel:${sponsor.phone}`} className="hover:text-primary transition-colors">
-                                              {sponsor.phone}
-                                            </a>
-                                          </p>
-                                        )}
-                                        {sponsor.email && (
-                                          <p className="flex items-center justify-center gap-1 break-all">
-                                            <Mail className="w-3 h-3 text-primary shrink-0" />
-                                            <a href={`mailto:${sponsor.email}`} className="hover:text-primary transition-colors">
-                                              {sponsor.email}
-                                            </a>
-                                          </p>
-                                        )}
-                                      </div>
                                     )}
                                   </div>
 
