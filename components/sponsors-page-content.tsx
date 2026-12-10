@@ -114,7 +114,7 @@ export const ALL_SPONSOR_TIERS: SponsorTierData[] = [
     title: "SILVER SPONSORSHIP",
     amount: "₹ 3,00,000/- + 18% GST",
     accentColor: "border-slate-400/30 bg-slate-500/10 text-slate-600",
-    badgeText: "2 Confirmed Sponsors",
+    badgeText: "1 Confirmed Sponsor",
     benefits: [
       "10-minute keynote / introduction talk / exhibition stall",
       "Name and logo on dais, banners, brochures, and conference website",
@@ -130,14 +130,6 @@ export const ALL_SPONSOR_TIERS: SponsorTierData[] = [
         logo: "/images/sponsors/mitutoyo.png",
         href: "http://www.mitutoyoindia.com/",
         description: "Global leader in precision measuring instruments, metrology solutions, and coordinate measuring machines.",
-      },
-      {
-        id: "brns",
-        name: "Board of Research in Nuclear Sciences (BRNS)",
-        category: "Silver Sponsor",
-        logo: "/images/sponsors/brns.png",
-        href: "https://brns.res.in",
-        description: "Apex body promoting and supporting indigenous R&D in nuclear science and engineering under DAE, Govt. of India.",
       },
     ],
   },
