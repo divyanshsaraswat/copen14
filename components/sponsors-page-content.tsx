@@ -231,6 +231,15 @@ export const ALL_SPONSOR_TIERS: SponsorTierData[] = [
         href: "https://hexoninstruments.com/",
         description: "Manufacturers of precision laboratory instruments, automated optical inspection systems, hot stage microscopy, and custom engineering automation.",
       },
+      {
+        id: "mnit-cam-society",
+        name: "MNIT CAM Society (In Association with Autodesk)",
+        category: "Exhibition Stall (6' × 8')",
+        stallSize: "6' × 8'",
+        logo: "/images/sponsors/mnitcam.png",
+        href: "https://camsociety.in/",
+        description: "Student-driven teaching–learning society at MNIT Jaipur promoting CAD, CAM, CAE, and advanced manufacturing technologies in association with Autodesk.",
+      },
     ],
   },
 ];
