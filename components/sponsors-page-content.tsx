@@ -196,6 +196,15 @@ export const ALL_SPONSOR_TIERS: SponsorTierData[] = [
         description: "Leading providers of high-precision engineering and manufacturing equipment.",
       },
       {
+        id: "metatech-industries",
+        name: "Metatech Industries",
+        category: "Exhibition Stall (12' × 8')",
+        stallSize: "12' × 8'",
+        logo: "/images/sponsors/metatech.png",
+        href: "https://www.metatechind.com/",
+        description: "Leading manufacturer of metallography sample preparation equipment, microscopes, and hardness testing instruments.",
+      },
+      {
         id: "unnati",
         name: "Unnati-Sd",
         category: "Exhibition Stall (6' × 8')",
