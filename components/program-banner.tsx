@@ -31,7 +31,7 @@ export function ProgramBanner() {
             </h3>
 
             <p className="text-xs sm:text-sm text-slate-200/90 max-w-2xl leading-relaxed">
-              Explore the 3-day timeline featuring Plenary Keynotes, 5 Parallel Oral Presentation Tracks, Invited Expert Lectures, Industry Sponsors Showcase, and the Valedictory Awards.
+              Explore the 3-day timeline at VLTC, MNIT Jaipur featuring 9 Keynote Talks, 11 Invited Lectures, 7 Parallel Oral Presentation Tracks (28 Sessions), Industry Sponsors’ Talks, and the Valedictory Function.
             </p>
 
             {/* Quick Days Snapshot */}
@@ -39,13 +39,13 @@ export function ProgramBanner() {
               <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">
                 <div className="w-2 h-2 rounded-full bg-amber-400 shrink-0" />
                 <span className="text-slate-200">
-                  <strong className="text-white">Day 1 (18 Dec):</strong> Inaugural & Keynotes
+                  <strong className="text-white">Day 1 (18 Dec):</strong> Inaugural, Keynotes & Sponsors
                 </span>
               </div>
               <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">
                 <div className="w-2 h-2 rounded-full bg-sky-400 shrink-0" />
                 <span className="text-slate-200">
-                  <strong className="text-white">Day 2 (19 Dec):</strong> 5 Parallel Sessions
+                  <strong className="text-white">Day 2 (19 Dec):</strong> 7 Parallel Technical Tracks
                 </span>
               </div>
               <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-white/5 border border-white/10">

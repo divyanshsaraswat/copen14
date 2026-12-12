@@ -38,11 +38,11 @@ export default function ProgramPage() {
             </div>
             <div className="flex items-center gap-1.5 bg-black/20 px-3 py-1.5 rounded-full border border-white/10">
               <MapPin className="w-4 h-4 text-rose-400" />
-              <span>MNIT Jaipur, Rajasthan, India</span>
+              <span>VLTC, MNIT Jaipur, Rajasthan, India</span>
             </div>
             <div className="flex items-center gap-1.5 bg-black/20 px-3 py-1.5 rounded-full border border-white/10">
               <Clock className="w-4 h-4 text-sky-400" />
-              <span>3 Days • 5 Parallel Technical Tracks</span>
+              <span>3 Days • 7 Parallel Technical Tracks</span>
             </div>
           </div>
         </div>
