@@ -48,7 +48,7 @@ export function ProgramBanner() {
             </div>
 
             <h3 className="font-serif text-xl sm:text-2xl md:text-3xl font-bold tracking-tight text-white">
-              COPEN 14 Tentative Programme Schedule
+              COPEN 14 Programme Schedule
             </h3>
 
             <p className="text-xs sm:text-sm text-slate-200/90 max-w-2xl leading-relaxed">

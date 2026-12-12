@@ -86,7 +86,7 @@ export function AcceptedPapersView() {
           />
           <div className="flex-1 text-center min-w-0">
             <h1 className="m-0 text-[#1F3864] text-lg sm:text-[26px] font-bold leading-tight">
-              List of Accepted Papers
+              Tentative List of Accepted Papers for Presentation
             </h1>
             <div className="text-[#C55A11] font-semibold text-xs sm:text-sm md:text-[15px] mt-1">
               COPEN 14 · 14th International Conference on Precision, Meso, Micro and Nano Engineering
@@ -177,8 +177,21 @@ export function AcceptedPapersView() {
         </div>
 
         {/* Footer Note */}
-        <p className="mt-4 text-[12.5px] text-[#777777] text-center">
-          Papers are listed in order of Paper ID. Congratulations to all authors — see you at MNIT Jaipur!
+        <p className="mt-4 text-[12.5px] sm:text-[13px] text-[#555555] text-center leading-relaxed">
+          Papers are listed in order of Paper ID. Congratulations to all authors — see you at MNIT Jaipur! If you find an error in the listing please write to{" "}
+          <a
+            href="mailto:copen14@mnit.ac.in?cc=pankaj.mech@mnit.ac.in"
+            className="text-[#2E75B6] font-medium underline hover:text-[#1F3864]"
+          >
+            copen14@mnit.ac.in
+          </a>{" "}
+          with cc:{" "}
+          <a
+            href="mailto:pankaj.mech@mnit.ac.in"
+            className="text-[#2E75B6] font-medium underline hover:text-[#1F3864]"
+          >
+            pankaj.mech@mnit.ac.in
+          </a>
         </p>
       </div>
     </div>

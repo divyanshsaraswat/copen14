@@ -148,7 +148,7 @@ export default function ProgramBrochurePage() {
                     Presentation Schedules & Guidelines
                   </h3>
                   <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                    Access Program in a Nutshell, Oral & Poster Presentation schedules, slide templates, and A0 poster guidelines.
+                    Access Program in a Nutshell, Oral Presentation schedule, slide templates, and presenter guidelines.
                   </p>
                 </div>
                 <Button asChild variant="outline" className="w-full text-xs sm:text-sm font-semibold">

@@ -3,9 +3,9 @@ import { Footer } from "@/components/footer"
 import { AcceptedPapersView } from "@/components/accepted-papers-view"
 
 export const metadata = {
-  title: "COPEN 14 – List of Accepted Papers",
+  title: "COPEN 14 – Tentative List of Accepted Papers for Presentation",
   description:
-    "Official list of 233 accepted papers for the 14th International Conference on Precision, Meso, Micro and Nano Engineering (COPEN 14) at MNIT Jaipur.",
+    "Tentative list of 233 accepted papers for presentation at the 14th International Conference on Precision, Meso, Micro and Nano Engineering (COPEN 14), MNIT Jaipur.",
 }
 
 export default function AcceptedPapersPage() {
