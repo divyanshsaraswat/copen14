@@ -59,7 +59,6 @@ export function Header() {
   const navItems = [
     { name: "Home", href: "/" },
     { name: "Committee", href: "/committee" },
-    { name: "Call for Papers", href: "/call-for-papers" },
     { name: "Publications", href: "/publications" },
     { name: "Sponsors", href: "/sponsors" },
     { name: "Speakers", href: "/speakers" },
@@ -88,7 +87,7 @@ export function Header() {
   // ]
 
   const moreMenuItems = [
-    { name: "Program Schedule", href: "/program" },
+    { name: "Call for Papers", href: "/call-for-papers" },
     { name: "Pre-Conference Workshop", href: "/workshops/pre" },
     // { name: "Travel & Hospitality", href: "/hospitality" },
     // { name: "Pre‑COPEN Events", href: "/pre-copen-events" },
