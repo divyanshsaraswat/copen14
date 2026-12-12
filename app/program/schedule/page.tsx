@@ -157,36 +157,7 @@ export default function ProgramSchedulePage() {
             </div>
           </section>
 
-          {/* 3. Program in a Nutshell CTA */}
-          <Card className="border-2 border-primary/30 bg-gradient-to-br from-slate-900 via-primary to-slate-900 text-white shadow-lg overflow-hidden">
-            <CardContent className="p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-5 text-center md:text-left">
-              <div className="space-y-2">
-                <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-300 bg-amber-400/20 px-2.5 py-0.5 rounded border border-amber-400/30">
-                  <Layers className="w-3.5 h-3.5" />
-                  <span>Master Conference Timetable</span>
-                </div>
-                <h2 className="text-xl sm:text-2xl font-serif font-bold text-white">
-                  PROGRAM IN A NUTSHELL
-                </h2>
-                <p className="text-xs sm:text-sm text-slate-200 max-w-2xl leading-relaxed">
-                  View the complete 3-day session-by-session conference schedule (18–20 December 2026) including all Keynote Talks, Invited Sessions, Industry Sponsors’ Talks, and 7 Parallel Technical Tracks.
-                </p>
-              </div>
-              <Button
-                asChild
-                size="lg"
-                variant="secondary"
-                className="bg-white text-slate-900 hover:bg-slate-100 font-bold shadow-md shrink-0 px-6"
-              >
-                <Link href="/program" className="inline-flex items-center gap-2">
-                  <span>View Program in a Nutshell</span>
-                  <ArrowRight className="w-4 h-4" />
-                </Link>
-              </Button>
-            </CardContent>
-          </Card>
-
-          {/* 4. Final Oral & Poster Schedules */}
+          {/* 3. Final Oral & Poster Schedules */}
           <section className="space-y-4">
             <div className="flex items-center justify-between border-b border-border pb-2">
               <h2 className="text-lg sm:text-xl font-serif font-bold text-primary flex items-center gap-2">
@@ -300,6 +271,35 @@ export default function ProgramSchedulePage() {
                   </Link>
                 </Button>
               </div>
+            </CardContent>
+          </Card>
+
+          {/* 6. Program in a Nutshell CTA */}
+          <Card className="border-2 border-primary/30 bg-gradient-to-br from-slate-900 via-primary to-slate-900 text-white shadow-lg overflow-hidden">
+            <CardContent className="p-6 sm:p-8 flex flex-col md:flex-row items-center justify-between gap-5 text-center md:text-left">
+              <div className="space-y-2">
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-300 bg-amber-400/20 px-2.5 py-0.5 rounded border border-amber-400/30">
+                  <Layers className="w-3.5 h-3.5" />
+                  <span>Master Conference Timetable</span>
+                </div>
+                <h2 className="text-xl sm:text-2xl font-serif font-bold text-white">
+                  PROGRAM IN A NUTSHELL
+                </h2>
+                <p className="text-xs sm:text-sm text-slate-200 max-w-2xl leading-relaxed">
+                  View the complete 3-day session-by-session conference schedule (18–20 December 2026) including all Keynote Talks, Invited Sessions, Industry Sponsors’ Talks, and 7 Parallel Technical Tracks.
+                </p>
+              </div>
+              <Button
+                asChild
+                size="lg"
+                variant="secondary"
+                className="bg-white text-slate-900 hover:bg-slate-100 font-bold shadow-md shrink-0 px-6"
+              >
+                <Link href="/program" className="inline-flex items-center gap-2">
+                  <span>View Program in a Nutshell</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </Button>
             </CardContent>
           </Card>
         </div>
