@@ -63,7 +63,7 @@ export function Header() {
     { name: "Sponsors", href: "/sponsors" },
     { name: "Speakers", href: "/speakers" },
     { name: "Program", href: "/program" },
-    { name: "MNIT Jaipur", href: "/about/mnit-jaipur" },
+    { name: "Pre-Conference Workshop", href: "/workshops/pre" },
     { name: "Travel & Hospitality", href: "/hospitality" },
     // { name: "Glimpses", href: "/glimpses" },
   ]
@@ -88,7 +88,7 @@ export function Header() {
 
   const moreMenuItems = [
     { name: "Call for Papers", href: "/call-for-papers" },
-    { name: "Pre-Conference Workshop", href: "/workshops/pre" },
+    { name: "MNIT Jaipur", href: "/about/mnit-jaipur" },
     // { name: "Travel & Hospitality", href: "/hospitality" },
     // { name: "Pre‑COPEN Events", href: "/pre-copen-events" },
     { name: "Contact Us", href: "/contact" },
