@@ -289,9 +289,17 @@ export default function ProgramSchedulePage() {
                   </p>
                 </div>
               </div>
-              <Badge variant="secondary" className="text-xs sm:text-sm font-semibold px-4 py-2 bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border border-amber-300/60 shrink-0">
-                Brochure Will Be Uploaded Soon
-              </Badge>
+              <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+                <Badge variant="secondary" className="text-xs sm:text-sm font-semibold px-3 py-1.5 bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border border-amber-300/60">
+                  Brochure Will Be Uploaded Soon
+                </Badge>
+                <Button asChild size="sm" variant="outline" className="font-semibold">
+                  <Link href="/program/brochure" className="inline-flex items-center gap-1.5">
+                    <span>Brochure Page</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                </Button>
+              </div>
             </CardContent>
           </Card>
         </div>
