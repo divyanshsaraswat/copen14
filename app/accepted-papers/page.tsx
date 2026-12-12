@@ -1,0 +1,21 @@
+import { Header } from "@/components/header"
+import { Footer } from "@/components/footer"
+import { AcceptedPapersView } from "@/components/accepted-papers-view"
+
+export const metadata = {
+  title: "COPEN 14 – List of Accepted Papers",
+  description:
+    "Official list of 233 accepted papers for the 14th International Conference on Precision, Meso, Micro and Nano Engineering (COPEN 14) at MNIT Jaipur.",
+}
+
+export default function AcceptedPapersPage() {
+  return (
+    <main className="min-h-screen flex flex-col bg-[#F4F7FB]">
+      <Header />
+      <div className="flex-grow">
+        <AcceptedPapersView />
+      </div>
+      <Footer />
+    </main>
+  )
+}

@@ -108,7 +108,23 @@ export function Header() {
     )
 
   return (
-    <header className="sticky top-0 z-50 w-full">
+    <>
+      {/* Top Announcement Bar */}
+      <div className="w-full bg-[#c94022] text-white border-b border-black/10">
+        <div className="max-w-[1536px] mx-auto px-4 py-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-center text-xs sm:text-sm">
+          <span className="font-medium tracking-wide">
+            List of Accepted Papers for COPEN 14 (233 Papers) is now announced!
+          </span>
+          <Link
+            href="/accepted-papers"
+            className="inline-flex items-center justify-center px-3.5 py-1 border border-white/85 rounded-sm text-xs sm:text-sm font-medium text-white hover:bg-white hover:text-[#c94022] transition-colors shrink-0"
+          >
+            Click to view
+          </Link>
+        </div>
+      </div>
+
+      <header className="sticky top-0 z-50 w-full">
       <div className={`transition ${isScrolled ? "bg-white/80 shadow-md backdrop-blur" : "bg-white"}`}>
         <div className="max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10">
           <div className="flex justify-between items-center h-16 gap-3 lg:gap-4 xl:gap-8">
@@ -285,5 +301,6 @@ export function Header() {
         )}
       </div>
     </header>
+    </>
   )
 }
