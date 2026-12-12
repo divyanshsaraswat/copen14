@@ -1,7 +1,8 @@
+import Link from "next/link"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { ScheduleSection } from "@/components/schedule-section"
-import { Calendar, Clock, MapPin } from "lucide-react"
+import { Calendar, Clock, MapPin, FileText, ArrowRight } from "lucide-react"
 
 export const metadata = {
   title: "Conference Program & Schedule | COPEN 14",
@@ -44,6 +45,17 @@ export default function ProgramPage() {
               <Clock className="w-4 h-4 text-sky-400" />
               <span>3 Days • 7 Parallel Technical Tracks</span>
             </div>
+          </div>
+
+          <div className="mt-6">
+            <Link
+              href="/program/schedule"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 hover:bg-white/25 text-white border border-white/25 text-xs md:text-sm font-semibold transition-colors"
+            >
+              <FileText className="w-4 h-4 text-amber-300" />
+              <span>Presentation Templates, Oral/Poster Schedules & Brochure</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
       </div>

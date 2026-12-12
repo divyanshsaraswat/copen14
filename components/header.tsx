@@ -23,16 +23,17 @@ function useOutsideAlerter(refs: React.RefObject<HTMLElement>[], closeAll: () =>
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
-  const [openDropdown, setOpenDropdown] = useState<"about" | "workshops" | "more" | null>(null)
+  const [openDropdown, setOpenDropdown] = useState<"about" | "program" | "workshops" | "more" | null>(null)
 
   const aboutRef = useRef<HTMLDivElement | null>(null)
+  const programRef = useRef<HTMLDivElement | null>(null)
   const workshopsRef = useRef<HTMLDivElement | null>(null)
   const moreRef = useRef<HTMLDivElement | null>(null)
   const mobileMenuRef = useRef<HTMLDivElement | null>(null)
 
   // Close all dropdowns on outside click
   useOutsideAlerter(
-    [aboutRef as React.RefObject<HTMLElement>, workshopsRef as React.RefObject<HTMLElement>, moreRef as React.RefObject<HTMLElement>, mobileMenuRef as React.RefObject<HTMLElement>, mobileMenuRef as React.RefObject<HTMLElement>], 
+    [aboutRef as React.RefObject<HTMLElement>, programRef as React.RefObject<HTMLElement>, workshopsRef as React.RefObject<HTMLElement>, moreRef as React.RefObject<HTMLElement>, mobileMenuRef as React.RefObject<HTMLElement>], 
     () => setOpenDropdown(null)
   )
 
@@ -56,16 +57,21 @@ export function Header() {
     }
   }, [])
 
-  const navItems = [
-    { name: "Home", href: "/" },
+  const preProgramNavItems = [
     { name: "Committee", href: "/committee" },
     { name: "Publications", href: "/publications" },
     { name: "Sponsors", href: "/sponsors" },
     { name: "Speakers", href: "/speakers" },
-    { name: "Program", href: "/program" },
+  ]
+
+  const postProgramNavItems = [
     { name: "Pre-Conference Workshop", href: "/workshops/pre" },
     { name: "Travel & Hospitality", href: "/hospitality" },
-    // { name: "Glimpses", href: "/glimpses" },
+  ]
+
+  const programMenuItems = [
+    { name: "Conference Program", href: "/program" },
+    { name: "Schedule & Templates", href: "/program/schedule" },
   ]
 
   const aboutMenuItems = [
@@ -163,7 +169,34 @@ export function Header() {
                 </Dropdown>
               </div>
 
-              {navItems.slice(1).map(item => (
+              {preProgramNavItems.map(item => (
+                <Link key={item.name} href={item.href} className="font-medium hover:text-primary transition-colors py-1 px-1 xl:px-1.5">
+                  {item.name}
+                </Link>
+              ))}
+
+              {/* Program Dropdown */}
+              <div className="relative" ref={programRef}>
+                <button
+                  className="flex items-center gap-0.5 xl:gap-1 font-medium hover:text-primary transition-colors py-1 px-1 xl:px-1.5"
+                  aria-haspopup="menu"
+                  aria-expanded={openDropdown === "program"}
+                  onClick={() => setOpenDropdown(openDropdown === "program" ? null : "program")}
+                  tabIndex={0}
+                  onKeyDown={e => (e.key === "Enter" || e.key === " ") && setOpenDropdown(openDropdown === "program" ? null : "program")}
+                >
+                  Program <ChevronDown className="w-3 h-3 xl:w-3.5 xl:h-3.5" />
+                </button>
+                <Dropdown open={openDropdown === "program"} refEl={programRef}>
+                  {programMenuItems.map(item => (
+                    <Link key={item.name} href={item.href} className="block px-4 py-2 rounded hover:bg-gray-100 text-sm" onClick={() => setOpenDropdown(null)}>
+                      {item.name}
+                    </Link>
+                  ))}
+                </Dropdown>
+              </div>
+
+              {postProgramNavItems.map(item => (
                 <Link key={item.name} href={item.href} className="font-medium hover:text-primary transition-colors py-1 px-1 xl:px-1.5">
                   {item.name}
                 </Link>
@@ -252,7 +285,31 @@ export function Header() {
               </div>
             )}
 
-            {navItems.slice(1).map(item => (
+            {preProgramNavItems.map(item => (
+              <Link key={item.name} href={item.href} className="block py-2 font-medium" onClick={() => setIsMobileMenuOpen(false)}>
+                {item.name}
+              </Link>
+            ))}
+
+            <button
+              className="w-full flex items-center justify-between py-2 font-medium"
+              onClick={() => setOpenDropdown(openDropdown === "program" ? null : "program")}
+              aria-haspopup="menu"
+              aria-expanded={openDropdown === "program"}
+            >
+              Program <ChevronDown className="w-4 h-4" />
+            </button>
+            {openDropdown === "program" && (
+              <div className="pl-3 mb-2">
+                {programMenuItems.map(item => (
+                  <Link key={item.name} href={item.href} className="block py-1 text-sm" onClick={() => { setIsMobileMenuOpen(false); setOpenDropdown(null); }}>
+                    {item.name}
+                  </Link>
+                ))}
+              </div>
+            )}
+
+            {postProgramNavItems.map(item => (
               <Link key={item.name} href={item.href} className="block py-2 font-medium" onClick={() => setIsMobileMenuOpen(false)}>
                 {item.name}
               </Link>
