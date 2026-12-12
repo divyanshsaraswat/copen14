@@ -1,7 +1,8 @@
 "use client"
 
-import React, { useState } from "react"
+import React, { useEffect, useState } from "react"
 import Link from "next/link"
+import { getConferencePhase } from "@/lib/conference-status"
 import {
   Calendar,
   Clock,
@@ -379,6 +380,19 @@ function TalkLine({ talk }: { talk: TalkEntry }) {
 export function ScheduleSection() {
   const [activeTab, setActiveTab] = useState<string>("day1")
   const [viewMode, setViewMode] = useState<"auto" | "table" | "cards">("auto")
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const dayParam = params.get("day")
+    if (dayParam === "day1" || dayParam === "day2" || dayParam === "day3") {
+      setActiveTab(dayParam)
+      return
+    }
+    const phase = getConferencePhase(Date.now())
+    if (phase === "day1" || phase === "day2" || phase === "day3") {
+      setActiveTab(phase)
+    }
+  }, [])
 
   const currentDay = SCHEDULE_DATA.find((d) => d.id === activeTab) || SCHEDULE_DATA[0]
 
