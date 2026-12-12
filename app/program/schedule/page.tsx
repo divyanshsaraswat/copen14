@@ -8,6 +8,7 @@ import {
   Award,
   Calendar,
   Clock,
+  Download,
   FileText,
   Info,
   Layers,
@@ -114,8 +115,8 @@ export default function ProgramSchedulePage() {
                       <div className="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center">
                         <Presentation className="w-5 h-5" />
                       </div>
-                      <Badge variant="secondary" className="text-xs font-semibold bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border border-amber-300/60">
-                        To Be Uploaded Soon
+                      <Badge className="bg-emerald-600/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30 hover:bg-emerald-600/20 text-xs font-semibold">
+                        Available Now
                       </Badge>
                     </div>
                     <h3 className="text-lg font-bold text-foreground pt-1">
@@ -125,8 +126,15 @@ export default function ProgramSchedulePage() {
                       Official COPEN 14 PowerPoint presentation template (.pptx) for speakers presenting in the 7 parallel technical tracks.
                     </p>
                   </div>
-                  <Button disabled variant="outline" className="w-full justify-center text-xs sm:text-sm font-semibold">
-                    Template Link Will Be Updated Soon
+                  <Button asChild className="w-full justify-center text-xs sm:text-sm font-semibold">
+                    <a
+                      href="/0-COPEN_14_Oral_Presentation_Template_7_%20Minutes.pptx"
+                      download="COPEN_14_Oral_Presentation_Template_7_Minutes.pptx"
+                      className="inline-flex items-center gap-1.5"
+                    >
+                      <Download className="w-4 h-4" />
+                      <span>Download Oral Template (.pptx)</span>
+                    </a>
                   </Button>
                 </CardContent>
               </Card>
@@ -174,22 +182,19 @@ export default function ProgramSchedulePage() {
                       <Badge className="bg-sky-600/15 text-sky-700 dark:text-sky-300 border border-sky-500/30 hover:bg-sky-600/20">
                         7 Parallel Technical Tracks
                       </Badge>
-                      <Badge variant="outline" className="text-xs font-semibold text-muted-foreground">
-                        Detailed Sheet Soon
+                      <Badge variant="secondary" className="text-xs font-semibold bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border border-amber-300/60">
+                        To Be Announced Soon
                       </Badge>
                     </div>
                     <h3 className="text-lg font-bold text-foreground pt-1">
                       ORAL PRESENTATION SCHEDULE (Final)
                     </h3>
                     <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
-                      Sessions 1–28 across Days 1, 2 & 3. Track-wise paper slots and hall numbers will be updated shortly; track timings are available in the main schedule.
+                      Final track-wise oral presentation schedule, paper slots, and hall numbers for accepted oral authors across Sessions 1–28 at VLTC, MNIT Jaipur.
                     </p>
                   </div>
-                  <Button asChild className="w-full justify-center text-xs sm:text-sm font-semibold">
-                    <Link href="/program#schedule" className="inline-flex items-center gap-1.5">
-                      <span>View Track Timings</span>
-                      <ArrowRight className="w-4 h-4" />
-                    </Link>
+                  <Button disabled variant="outline" className="w-full justify-center text-xs sm:text-sm font-semibold">
+                    Oral Schedule Will Be Updated Soon
                   </Button>
                 </CardContent>
               </Card>
