@@ -20,9 +20,9 @@ import {
 } from "lucide-react"
 
 export const metadata = {
-  title: "Schedule & Presentation Resources | COPEN 14",
+  title: "Brochure & Templates | COPEN 14",
   description:
-    "Presentation templates, Program in a Nutshell, Oral & Poster presentation schedules, guidelines, and conference brochure for COPEN 14 at MNIT Jaipur.",
+    "Conference brochure, presentation templates, Program in a Nutshell, Oral & Poster presentation schedules, and guidelines for COPEN 14 at MNIT Jaipur.",
 }
 
 export default function ProgramSchedulePage() {
@@ -37,11 +37,11 @@ export default function ProgramSchedulePage() {
         <div className="container mx-auto px-4 relative z-10 text-center max-w-4xl">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur border border-white/20 text-xs md:text-sm font-medium mb-4">
             <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
-            <span>Schedules, Templates & Presenter Guidelines</span>
+            <span>Brochures, Templates & Presenter Guidelines</span>
           </div>
 
           <h1 className="text-3xl md:text-5xl lg:text-6xl font-serif font-bold tracking-tight text-white mb-4">
-            Schedule & Templates
+            Brochure & Templates
           </h1>
 
           <p className="text-base md:text-xl text-slate-200 max-w-2xl mx-auto leading-relaxed">

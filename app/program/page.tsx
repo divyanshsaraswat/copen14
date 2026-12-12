@@ -53,7 +53,7 @@ export default function ProgramPage() {
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 hover:bg-white/25 text-white border border-white/25 text-xs md:text-sm font-semibold transition-colors"
             >
               <FileText className="w-4 h-4 text-amber-300" />
-              <span>Presentation Templates, Oral/Poster Schedules & Brochure</span>
+              <span>Brochure, Presentation Templates & Guidelines</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

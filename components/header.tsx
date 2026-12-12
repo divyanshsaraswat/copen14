@@ -70,8 +70,8 @@ export function Header() {
   ]
 
   const programMenuItems = [
-    { name: "Brochure", href: "/program/brochure" },
-    { name: "Schedule", href: "/program/schedule" },
+    { name: "Schedule", href: "/program" },
+    { name: "Brochure/Templates", href: "/program/schedule" },
   ]
 
   const aboutMenuItems = [
