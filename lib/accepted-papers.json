@@ -47,7 +47,7 @@
     "id": "COPEN14_098",
     "title": [
       {
-        "text": "Improvement in productivity of Strip Grinding Line through elimination of non-value activities using time study"
+        "text": "Improvement in Productivity of Strip Grinding Line Through Elimination of Non-Value Activities Using Time Study"
       }
     ],
     "authors": [
@@ -92,7 +92,7 @@
       },
       {
         "tag": "sup",
-        "text": "a"
+        "text": "a,b"
       },
       {
         "text": ", Partha Saha"
@@ -115,7 +115,7 @@
       [
         {
           "tag": "sup",
-          "text": "a,b"
+          "text": "b"
         },
         {
           "text": " Indian Institute of Technology Kharagpur, West Bengal, India"
@@ -160,7 +160,7 @@
       [
         {
           "tag": "sup",
-          "text": "a,b"
+          "text": "b"
         },
         {
           "text": " Indian Institute of Technology Kharagpur, West Bengal, India"
@@ -173,7 +173,7 @@
     "id": "COPEN14_101",
     "title": [
       {
-        "text": "SIMPLIFYING BEAM ANALYSIS USING JAVASCRIPT ALGORITHMS"
+        "text": "Simplifying Beam Analysis Using Javascript Algorithms"
       }
     ],
     "authors": [
@@ -252,7 +252,7 @@
     "id": "COPEN14_104",
     "title": [
       {
-        "text": "Rapid Gauge: design, feature-family dimensional calibration, and digital integration of an additively manufactured multifunction fastener identification gauge"
+        "text": "Rapid Gauge: Design, Feature-Family Dimensional Calibration, and Digital Integration of an Additively Manufactured Multifunction Fastener Identification Gauge"
       }
     ],
     "authors": [
@@ -331,7 +331,7 @@
     "id": "COPEN14_107",
     "title": [
       {
-        "text": "Investigation on surface roughness and residual stresses in end milling of duplex (ferritic-austenitic) stainless steel 2205"
+        "text": "Investigation on Surface Roughness and Residual Stresses in End Milling of Duplex (Ferritic-Austenitic) Stainless Steel 2205"
       }
     ],
     "authors": [
@@ -415,21 +415,21 @@
       },
       {
         "tag": "sup",
-        "text": "1"
+        "text": "a"
       },
       {
         "text": " and Manoj Kumar Sinha"
       },
       {
         "tag": "sup",
-        "text": "1"
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
           "tag": "sup",
-          "text": "1"
+          "text": "a"
         },
         {
           "text": " National Institute of Technology Kurukshetra, Haryana-136119, India"
@@ -596,7 +596,7 @@
     "id": "COPEN14_114",
     "title": [
       {
-        "text": "Analysis of FDM printed PLA tool for Aluminium alloy sheet formability"
+        "text": "Analysis of FDM Printed PLA Tool for Aluminium Alloy Sheet Formability"
       }
     ],
     "authors": [
@@ -641,14 +641,14 @@
       },
       {
         "tag": "sup",
-        "text": "b"
+        "text": "a"
       },
       {
         "text": ", Audhesh Narayan"
       },
       {
         "tag": "sup",
-        "text": "c"
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -668,12 +668,23 @@
     "id": "COPEN14_116",
     "title": [
       {
-        "text": "Development and validation of a Polar Coordinate Motion system for Printing Applications"
+        "text": "Development and Validation of a Polar Coordinate Motion System for Printing Applications"
       }
     ],
     "authors": [
       {
-        "text": "Yusuf Ali a, Pavan Pandita"
+        "text": "Yusuf Ali"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Pavan Pandit"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -693,7 +704,7 @@
     "id": "COPEN14_117",
     "title": [
       {
-        "text": "FINITE ELEMENT SIMULATION OF A SIMPLE SCRATCH TEST USING ABAQUS"
+        "text": "Finite Element Simulation of a Simple Scratch Test Using Abaqus"
       }
     ],
     "authors": [
@@ -791,7 +802,14 @@
     ],
     "authors": [
       {
-        "text": "Keerthi Mangala C a, P Hari Govind"
+        "text": "Keerthi Mangala C"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", P Hari Govind"
       },
       {
         "tag": "sup",
@@ -805,7 +823,14 @@
         "text": "a"
       },
       {
-        "text": ", Rammohan Sa, Debanik Roy"
+        "text": ", Rammohan S"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Debanik Roy"
       },
       {
         "tag": "sup",
@@ -1072,7 +1097,7 @@
         "text": "3"
       },
       {
-        "text": ", P. Prem kumar reddy"
+        "text": ", P. Prem Kumar Reddy"
       },
       {
         "tag": "sup",
@@ -1086,7 +1111,7 @@
         "text": "5"
       },
       {
-        "text": ", Ganesh sai"
+        "text": ", Ganesh Sai"
       },
       {
         "tag": "sup",
@@ -1107,7 +1132,7 @@
           "text": "2"
         },
         {
-          "text": "Department of Information Technology,"
+          "text": "Department of Information Technology"
         }
       ],
       [
@@ -1116,7 +1141,7 @@
           "text": "3"
         },
         {
-          "text": " Department of Mechanical Engineering,"
+          "text": " Department of Mechanical Engineering"
         }
       ],
       [
@@ -1189,7 +1214,7 @@
           "text": "1"
         },
         {
-          "text": " Department of Information Technology,"
+          "text": " Department of Information Technology"
         }
       ],
       [
@@ -1198,7 +1223,7 @@
           "text": "2"
         },
         {
-          "text": " Department of Computer Science and Engineering,"
+          "text": " Department of Computer Science and Engineering"
         }
       ],
       [
@@ -1207,7 +1232,7 @@
           "text": "3"
         },
         {
-          "text": " Department of Mechanical Engineering,"
+          "text": " Department of Mechanical Engineering"
         }
       ],
       [
@@ -1216,12 +1241,12 @@
           "text": "4,5,6"
         },
         {
-          "text": " UG Scholar, Department of AI&ML,"
+          "text": " UG Scholar, Department of AI&ML"
         }
       ],
       [
         {
-          "text": "Mahendra Institute of Technology (Autonomous),Namakkal, Tamil Nadu, India."
+          "text": "Mahendra Institute of Technology (Autonomous), Namakkal, Tamil Nadu, India."
         }
       ]
     ]
@@ -1231,7 +1256,7 @@
     "id": "COPEN14_133",
     "title": [
       {
-        "text": "Evolution of crystallographic texture in a novel hybrid powder bed friction stir-friction stir forging processed AA6061 spur gear"
+        "text": "Evolution of Crystallographic Texture in a Novel Hybrid Powder Bed Friction Stir-Friction Stir Forging Processed AA6061 Spur Gear"
       }
     ],
     "authors": [
@@ -1254,7 +1279,7 @@
       },
       {
         "tag": "sup",
-        "text": "a,#"
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -1321,7 +1346,7 @@
           "text": "a,d,e"
         },
         {
-          "text": " Department of Mechanical Engineering, Gitam Demeed to be University, Visakhapatnam, India 530045"
+          "text": " Department of Mechanical Engineering, Gitam Deemed to be University, Visakhapatnam, India 530045"
         }
       ],
       [
@@ -1499,13 +1524,31 @@
         "text": "a"
       },
       {
-        "text": ", Roshan Nama, Umesh Chavhan, Smandar Singh"
+        "text": ", Roshan Nama"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Umesh Chavhan"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Samandar Singh"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, India 302017,"
+          "text": "Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, India 302017"
         }
       ]
     ]
@@ -1515,7 +1558,7 @@
     "id": "COPEN14_140",
     "title": [
       {
-        "text": "Impact Protection through Auxetic Design and Geometric Optimization of Sandwich Composite Panels"
+        "text": "Impact Protection Through Auxetic Design and Geometric Optimization of Sandwich Composite Panels"
       }
     ],
     "authors": [
@@ -1565,7 +1608,7 @@
     "id": "COPEN14_142",
     "title": [
       {
-        "text": "Influence of size effect and AlSi-10Mg coating on machinability of XH67MBTHO alloy during micro-milling"
+        "text": "Influence of Size Effect and AlSi-10Mg Coating on Machinability of XH67MBTHO Alloy During Micro-Milling"
       }
     ],
     "authors": [
@@ -1626,7 +1669,7 @@
     "id": "COPEN14_144",
     "title": [
       {
-        "text": "Preparation, characterization and application of Graphene Nanoparticles enriched Canola oil towards sustainable machining of difficult to cut titanium alloys"
+        "text": "Preparation, Characterization and Application of Graphene Nanoparticles Enriched Canola Oil Towards Sustainable Machining of Difficult to Cut Titanium Alloys"
       }
     ],
     "authors": [
@@ -1687,7 +1730,7 @@
     "id": "COPEN14_145",
     "title": [
       {
-        "text": "ANEDGE-AI-ENABLED PREDICTIVE MAINTENANCE FRAMEWORK FOR REAL-TIME HEALTH MONITORING AND RISK-AWARE DECISION-MAKING IN INDUSTRIAL CYBER-PHYSICAL SYSTEMS"
+        "text": "An Edge-AI-Enabled Predictive Maintenance Framework for Real-Time Health Monitoring and Risk-Aware Decision-Making in Industrial Cyber-Physical Systems"
       }
     ],
     "authors": [
@@ -1755,7 +1798,7 @@
           "text": "2"
         },
         {
-          "text": "Department of Mechanical Engineering,"
+          "text": "Department of Mechanical Engineering"
         }
       ],
       [
@@ -1771,7 +1814,7 @@
           "text": "4"
         },
         {
-          "text": "Department of Artificial Intelligence and Data Science,"
+          "text": "Department of Artificial Intelligence and Data Science"
         }
       ],
       [
@@ -1790,7 +1833,7 @@
     "id": "COPEN14_146",
     "title": [
       {
-        "text": "Experimental Investigation of Milling Characteristics of Al/GCI Bi-metal Materials"
+        "text": "Experimental Investigation of Milling Characteristics of Al/GCI Bi-Metal Materials"
       }
     ],
     "authors": [
@@ -1853,7 +1896,7 @@
     "id": "COPEN14_148",
     "title": [
       {
-        "text": "Layer-by-Layer Microstructural Evolution in Wire Arc Additive Manufactured SS308L"
+        "text": "Layer-By-Layer Microstructural Evolution in Wire Arc Additive Manufactured SS308L"
       }
     ],
     "authors": [
@@ -1905,7 +1948,7 @@
     "id": "COPEN14_149",
     "title": [
       {
-        "text": "Mechanical and metallurgical characterization of thin wall deposits using coaxial wire-fed LDED"
+        "text": "Mechanical and Metallurgical Characterization of Thin Wall Deposits Using Coaxial Wire-Fed LDED"
       }
     ],
     "authors": [
@@ -2066,7 +2109,7 @@
     "id": "COPEN14_153",
     "title": [
       {
-        "text": "Tailoring Surface Morphology and Wettability of Mg-Al-Zn multicomponent Alloy by Nanosecond Laser Texturing"
+        "text": "Tailoring Surface Morphology and Wettability of Mg-Al-Zn Multicomponent Alloy by Nanosecond Laser Texturing"
       }
     ],
     "authors": [
@@ -2187,7 +2230,7 @@
     "id": "COPEN14_157",
     "title": [
       {
-        "text": "Investigations of Fluorine-doped Laser-Induced Graphene Surfaces with Varying FEP Thickness and Laser Fluence"
+        "text": "Investigations of Fluorine-Doped Laser-Induced Graphene Surfaces with Varying FEP Thickness and Laser Fluence"
       }
     ],
     "authors": [
@@ -2276,7 +2319,7 @@
     "id": "COPEN14_158",
     "title": [
       {
-        "text": "Experimental investigation of wear behaviour of Al7075 reinforced with aluminium oxide and silicon carbide"
+        "text": "Experimental Investigation of Wear Behaviour of Al7075 Reinforced with Aluminium Oxide and Silicon Carbide"
       }
     ],
     "authors": [
@@ -2394,7 +2437,11 @@
       ],
       [
         {
-          "text": "Department of Defence System Engineering, SRM University-AP, Andhra Pradesh, India 522240"
+          "tag": "sup",
+          "text": "b"
+        },
+        {
+          "text": " Department of Defence System Engineering, SRM University-AP, Andhra Pradesh, India 522240"
         }
       ],
       [
@@ -2413,7 +2460,7 @@
     "id": "COPEN14_160",
     "title": [
       {
-        "text": "On microstructural characteristics of SS304L-Inconel 625 Functionally Graded Composite (FGC) developed by Wire Arc Additive Manufacturing (WAAM) process"
+        "text": "On Microstructural Characteristics of SS304L-Inconel 625 Functionally Graded Composite (FGC) Developed by Wire Arc Additive Manufacturing (WAAM) Process"
       }
     ],
     "authors": [
@@ -2465,7 +2512,7 @@
     "id": "COPEN14_162",
     "title": [
       {
-        "text": "Characterization of grinding-induced surface topography of YSZ coatings using advanced texture parameters"
+        "text": "Characterization of Grinding-Induced Surface Topography of YSZ Coatings Using Advanced Texture Parameters"
       }
     ],
     "authors": [
@@ -2526,12 +2573,19 @@
     "id": "COPEN14_163",
     "title": [
       {
-        "text": "Experimental investigation of the grindability of plasma-sprayed Al2O3-TiO2 and TiO2 coatings"
+        "text": "Experimental Investigation of the Grindability of Plasma-Sprayed Al2O3-TiO2 and TiO2 Coatings"
       }
     ],
     "authors": [
       {
-        "text": "Saurabh kumar a, Gourhari Ghosh"
+        "text": "Saurabh Kumar"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Gourhari Ghosh"
       },
       {
         "tag": "sup",
@@ -2623,7 +2677,7 @@
     "id": "COPEN14_167",
     "title": [
       {
-        "text": "Tensile behaviour of SS316L Triply Periodic Minimal Surface (TPMS) Lattice Structures Fabricated by Direct Metal Laser Sintering: A Combined Finite Element and Experimental Investigation"
+        "text": "Tensile Behaviour of SS316L Triply Periodic Minimal Surface (TPMS) Lattice Structures Fabricated by Direct Metal Laser Sintering: A Combined Finite Element and Experimental Investigation"
       }
     ],
     "authors": [
@@ -2656,7 +2710,7 @@
           "text": "a"
         },
         {
-          "text": " Department of Mechanical Engineering, Faculty of Technology and Engineering,"
+          "text": " Department of Mechanical Engineering, Faculty of Technology and Engineering"
         }
       ],
       [
@@ -2671,18 +2725,54 @@
     "id": "COPEN14_168",
     "title": [
       {
-        "text": "Design and Development of Triboelectric Nanogenerator-based Sensors for Digital Shadowing of Dynamic Systems"
+        "text": "Design and Development of Triboelectric Nanogenerator-Based Sensors for Digital Shadowing of Dynamic Systems"
       }
     ],
     "authors": [
       {
-        "text": "Ira Gupta, Vivekanand P., Diksha Jaurker, Lavanya Bhatnagar, and I. A. Palani"
+        "text": "Ira Gupta"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Vivekanand P."
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Diksha Jaurker"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Lavanya Bhatnagar"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", and I. A. Palani"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering, Indian Institute of Technology Indore, India"
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Indore, India"
         }
       ]
     ]
@@ -2697,7 +2787,18 @@
     ],
     "authors": [
       {
-        "text": "Vishnu Varma Kamanuri, Palani I A"
+        "text": "Vishnu Varma Kamanuri"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Palani I A"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -2733,14 +2834,14 @@
       },
       {
         "tag": "sup",
-        "text": "b"
+        "text": "a"
       },
       {
         "text": ", Dr. Krishna Kishore Mugada"
       },
       {
         "tag": "sup",
-        "text": "c"
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -2765,7 +2866,7 @@
     "id": "COPEN14_171",
     "title": [
       {
-        "text": "Experimental Investigation into Powder-Mixed Micro-EDM of SS316L Bio-implant Material"
+        "text": "Experimental Investigation into Powder-Mixed Micro-EDM of SS316L Bio-Implant Material"
       }
     ],
     "authors": [
@@ -2890,7 +2991,7 @@
     "id": "COPEN14_175",
     "title": [
       {
-        "text": "Development of a Ti-based High-Entropy Alloy Coating for Surface Protection of Ti6Al4V"
+        "text": "Development of a Ti-Based High-Entropy Alloy Coating for Surface Protection of Ti6Al4V"
       }
     ],
     "authors": [
@@ -3081,11 +3182,44 @@
         "text": "Design and Development of a Rotary Arrangement for Ultrasonic Additive Manufacturing"
       }
     ],
-    "authors": [],
+    "authors": [
+      {
+        "text": "Rahul Naidu"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Neelesh Kumar Jain"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Ashish Rajak"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Himanshu Negi"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering, Indian Institute of Technology Indore, Indore, Madhya Pradesh, India"
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Indore, Indore, Madhya Pradesh, India"
         }
       ]
     ]
@@ -3234,7 +3368,7 @@
     "id": "COPEN14_185",
     "title": [
       {
-        "text": "Design Improvement through Force and Strength based Simulation Studies for Severe Clubfoot Orthosis"
+        "text": "Design Improvement Through Force and Strength Based Simulation Studies for Severe Clubfoot Orthosis"
       }
     ],
     "authors": [
@@ -3296,14 +3430,14 @@
         "text": "a"
       },
       {
-        "text": "†, Arham Shah"
+        "text": ", Arham Shah"
       },
       {
         "tag": "sup",
         "text": "a"
       },
       {
-        "text": "†, Arvind Pandit"
+        "text": ", Arvind Pandit"
       },
       {
         "tag": "sup",
@@ -3335,11 +3469,6 @@
         {
           "text": " Indrones Solutions Pvt. Ltd., Mumbai, Maharashtra, India 400703"
         }
-      ],
-      [
-        {
-          "text": "†These authors contributed equally."
-        }
       ]
     ]
   },
@@ -3348,7 +3477,7 @@
     "id": "COPEN14_187",
     "title": [
       {
-        "text": "Performance of Laser-Textured Bio-inspired Micro-Grid WC Tools in Dry and Flood Turning on XH67MBTHO Nickel-Based"
+        "text": "Performance of Laser-Textured Bio-Inspired Micro-Grid WC Tools in Dry and Flood Turning on XH67MBTHO Nickel-Based"
       }
     ],
     "authors": [
@@ -3461,7 +3590,7 @@
           "text": "a"
         },
         {
-          "text": " Department of Engineering, Sciences and Humanities,Vishwakarma Institute of Technology, Pune, Maharashtra, India , 411037"
+          "text": " Department of Engineering, Sciences and Humanities, Vishwakarma Institute of Technology, Pune, Maharashtra, India, 411037"
         }
       ]
     ]
@@ -3518,7 +3647,7 @@
           "text": "a"
         },
         {
-          "text": " Department of Engineering, Sciences and Humanities, Vishwakarma Institute of Technology, Pune, Maharashtra, India , 411037"
+          "text": " Department of Engineering, Sciences and Humanities, Vishwakarma Institute of Technology, Pune, Maharashtra, India, 411037"
         }
       ]
     ]
@@ -3528,7 +3657,7 @@
     "id": "COPEN14_190",
     "title": [
       {
-        "text": "Sensor fusion driven real-time parameter modulation for geometry-variable laser cladding remanufacturing"
+        "text": "Sensor Fusion Driven Real-Time Parameter Modulation for Geometry-Variable Laser Cladding Remanufacturing"
       }
     ],
     "authors": [
@@ -3568,7 +3697,7 @@
         "text": "e"
       },
       {
-        "text": ", VuyyuruHarshitha"
+        "text": ", Vuyyuru Harshitha"
       },
       {
         "tag": "sup",
@@ -3590,20 +3719,33 @@
         },
         {
           "text": " Professor, Department of Information Technology, Mahendra Institute of Technology (Autonomous), Namakkal, India 637503"
-        },
+        }
+      ],
+      [
         {
           "tag": "sup",
           "text": "b"
         },
         {
-          "text": "Professor, Department of Mechanical Engineering, Mahendra Institute of Technology(Autonomous), Namakkal, India 637503"
-        },
+          "text": " Professor, Department of Mechanical Engineering, Mahendra Institute of Technology(Autonomous), Namakkal, India 637503"
+        }
+      ],
+      [
         {
           "tag": "sup",
           "text": "c"
         },
         {
-          "text": "Assistant Professor, Department of Artificial Intelligence and Machine Learning, Mahendra Institute of Technology (Autonomous), Namakkal, India 637503"
+          "text": " Assistant Professor, Department of Artificial Intelligence and Machine Learning, Mahendra Institute of Technology (Autonomous), Namakkal, India 637503"
+        }
+      ],
+      [
+        {
+          "tag": "sup",
+          "text": "d,e,f,g"
+        },
+        {
+          "text": " Mahendra Institute of Technology (Autonomous), Namakkal, India 637503"
         }
       ]
     ]
@@ -3622,49 +3764,49 @@
       },
       {
         "tag": "sup",
-        "text": "1"
+        "text": "a"
       },
       {
         "text": ", N Satish"
       },
       {
         "tag": "sup",
-        "text": "2"
+        "text": "a"
       },
       {
         "text": ", L Selvarajan"
       },
       {
         "tag": "sup",
-        "text": "3"
+        "text": "b"
       },
       {
         "text": ", E Saraqnya"
       },
       {
         "tag": "sup",
-        "text": "4"
+        "text": "a"
       },
       {
         "text": ", R.Yogeskumar"
       },
       {
         "tag": "sup",
-        "text": "5"
+        "text": "a"
       },
       {
         "text": ", K Mainisha"
       },
       {
         "tag": "sup",
-        "text": "6"
+        "text": "a"
       },
       {
         "text": ", S Leenadevi"
       },
       {
         "tag": "sup",
-        "text": "7"
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -3674,22 +3816,13 @@
           "text": "a"
         },
         {
-          "text": " Assistant Professor, Department of Information Technology, Mahendra Institute of Technology (Autonomous), Namakkal, India 637503"
+          "text": " Department of Information Technology, Mahendra Institute of Technology (Autonomous), Namakkal, India 637503"
         }
       ],
       [
         {
           "tag": "sup",
-          "text": "a"
-        },
-        {
-          "text": " Professor, Department of Information Technology, Mahendra Institute of Technology (Autonomous), Namakkal, India 637503"
-        }
-      ],
-      [
-        {
-          "tag": "sup",
-          "text": "a"
+          "text": "b"
         },
         {
           "text": " Professor, Department of Mechanical Engineering, Mahendra Institute of Technology (Autonomous), Namakkal, India 637503"
@@ -3707,18 +3840,49 @@
     ],
     "authors": [
       {
-        "text": "Rajesh Chaudhari, Naman Varshney, Nandini Sanjay Kadam, Shrinivas Maheshrao Naigaonkar, Sanskar Sujit Naik"
+        "text": "Rajesh Chaudhari"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Naman Varshney"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Nandini Sanjay Kadam"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Shrinivas Maheshrao Naigaonkar"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Sanskar Sujit Naik"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Engineering, Sciences and Humanities (DESH)"
-        }
-      ],
-      [
+          "tag": "sup",
+          "text": "a"
+        },
         {
-          "text": "Vishwakarma Institute of Technology, Pune, Maharashtra, India"
+          "text": " Department of Engineering, Sciences and Humanities (DESH), Vishwakarma Institute of Technology, Pune, Maharashtra, India"
         }
       ]
     ]
@@ -3869,7 +4033,7 @@
     "id": "COPEN14_201",
     "title": [
       {
-        "text": "Comparative Static Structural Analysis of EN8 Steel and Tungsten Carbide Tools for Rotary Ultrasonic Machining (RUSM) using FEA"
+        "text": "Comparative Static Structural Analysis of EN8 Steel and Tungsten Carbide Tools for Rotary Ultrasonic Machining (RUSM) Using FEA"
       }
     ],
     "authors": [
@@ -3928,19 +4092,65 @@
     "id": "COPEN14_203",
     "title": [
       {
-        "text": "Realization of Digital Twin using Triboelectric Nanogenerator based Machine Skin for Hydraulic Power pack"
+        "text": "Realization of Digital Twin Using Triboelectric Nanogenerator Based Machine Skin for Machines"
       }
     ],
     "authors": [
       {
-        "text": "Diksha Jaurker, Atharva Chavan, Gopikrishnan P, Bruno Rao, Arijit Mitr"
+        "text": "Diksha Jaurker"
       },
       {
         "tag": "sup",
         "text": "a"
       },
       {
-        "text": ", C. P. Liu, Suhas S. Joshi, I. A. Palani"
+        "text": ", Atharva Chavan"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Gopikrishnan P"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Bruno Rao"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Arijit Mitra"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", C. P. Liu"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Suhas S. Joshi"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", I. A. Palani"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -3960,7 +4170,7 @@
     "id": "COPEN14_205",
     "title": [
       {
-        "text": "Parameter Optimization for Transfer of Silicon Carbide through Laser-Induced Forward Transfer Technique"
+        "text": "Parameter Optimization for Transfer of Silicon Carbide Through Laser-Induced Forward Transfer Technique"
       }
     ],
     "authors": [
@@ -4108,7 +4318,7 @@
     "id": "COPEN14_209",
     "title": [
       {
-        "text": "Experimental investigation and multi-response optimization of magnetic-field-assisted wire EDM of Inconel X-750"
+        "text": "Experimental Investigation and Multi-Response Optimization of Magnetic-Field-Assisted Wire EDM of Inconel X-750"
       }
     ],
     "authors": [
@@ -4124,21 +4334,21 @@
       },
       {
         "tag": "sup",
-        "text": "b"
+        "text": "a"
       },
       {
         "text": ", Gangadharudu Talla"
       },
       {
         "tag": "sup",
-        "text": "c"
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
           "tag": "sup",
-          "text": "a,b,&c"
+          "text": "a"
         },
         {
           "text": " Department of Mechanical Engineering, National Institute of Technology Warangal, Telangana 506004, India"
@@ -4240,7 +4450,7 @@
     "id": "COPEN14_211",
     "title": [
       {
-        "text": "Design for additive manufacturing of graded acoustic metamaterials: SLA-printed BCC lattices with direction-dependent absorption"
+        "text": "Design for Additive Manufacturing of Graded Acoustic Metamaterials: SLA-Printed BCC Lattices with Direction-Dependent Absorption"
       }
     ],
     "authors": [
@@ -4299,7 +4509,7 @@
       },
       {
         "tag": "sup",
-        "text": "b"
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -4417,14 +4627,7 @@
         "text": "a"
       },
       {
-        "text": ", Sreeramul"
-      },
-      {
-        "tag": "sup",
-        "text": "a"
-      },
-      {
-        "text": " Narasimhudu"
+        "text": ", Sreeramula Narasimhudu"
       },
       {
         "tag": "sup",
@@ -4514,7 +4717,7 @@
     "id": "COPEN14_218",
     "title": [
       {
-        "text": "Effect of laser shock peening on residual stress, microhardness, and surface quality of DED 316L"
+        "text": "Effect of Laser Shock Peening on Residual Stress, Microhardness, and Surface Quality of DED 316L"
       }
     ],
     "authors": [
@@ -4639,7 +4842,7 @@
     "id": "COPEN14_221",
     "title": [
       {
-        "text": "Effect of Different Mold Size inside Microwave Cavity During fabrication of Composite"
+        "text": "Effect of Different Mold Size Inside Microwave Cavity During Fabrication of Composite"
       }
     ],
     "authors": [
@@ -4871,7 +5074,7 @@
     "id": "COPEN14_229",
     "title": [
       {
-        "text": "Numerical simulation and experimental understanding of fluid jet polishing"
+        "text": "Numerical Simulation and Experimental Understanding of Fluid Jet Polishing"
       }
     ],
     "authors": [
@@ -4919,13 +5122,35 @@
     ],
     "authors": [
       {
-        "text": "Yogendra Prasad Upadhyay, Vikas Sharma, Servesh Kumar Agnihotri"
+        "text": "Yogendra Prasad Upadhyay"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Vikas Sharma"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Servesh Kumar Agnihotri"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Experimental Stress, Noise and Vibration Lab, Department of Mechanical-Mechatronics Engineering (MME), LNMIIT, Jaipur, India 302031"
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Experimental Stress, Noise and Vibration Lab, Department of Mechanical-Mechatronics Engineering (MME), LNMIIT, Jaipur, India 302031"
         }
       ]
     ]
@@ -4935,7 +5160,7 @@
     "id": "COPEN14_232",
     "title": [
       {
-        "text": "On enhancing electrochemical milling performance of AISI 304 stainless steel using a diamond-coated tool"
+        "text": "On Enhancing Electrochemical Milling Performance of AISI 304 Stainless Steel Using a Diamond-Coated Tool"
       }
     ],
     "authors": [
@@ -5040,7 +5265,7 @@
     "id": "COPEN14_235",
     "title": [
       {
-        "text": "Integration of CNC Linear Axis and Tool Rotation Attachments for Developing an Indigenous ECDM Experimental Facility for Lab-on-a-Chip Applications"
+        "text": "Integration of CNC Linear Axis and Tool Rotation Attachments for Developing an Indigenous ECDM Experimental Facility for Lab-On-A-Chip Applications"
       }
     ],
     "authors": [
@@ -5056,14 +5281,14 @@
       },
       {
         "tag": "sup",
-        "text": "b"
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
           "tag": "sup",
-          "text": "a,b"
+          "text": "a"
         },
         {
           "text": " Department of Mechanical Engineering, GITAM Deemed to be University, Visakhapatnam, India 530045"
@@ -5140,7 +5365,7 @@
     "id": "COPEN14_237",
     "title": [
       {
-        "text": "Ductile-to-brittle transition in silicon carbide during Single-Grain Abrasion: a hybrid Johnson-Cook/Johnson-Holmquist finite element study"
+        "text": "Ductile-To-Brittle Transition in Silicon Carbide During Single-Grain Abrasion: A Hybrid Johnson-Cook/Johnson-Holmquist Finite Element Study"
       }
     ],
     "authors": [
@@ -5192,7 +5417,7 @@
     "id": "COPEN14_239",
     "title": [
       {
-        "text": "Effect of flux coverage area on penetration depth, microstructure, tensile properties and corrosion behaviour of dissimilar A-TIG Welded P91-SS 316L"
+        "text": "Effect of Flux Coverage Area on Penetration Depth, Microstructure, Tensile Properties and Corrosion Behaviour of Dissimilar A-TIG Welded P91-SS 316L"
       }
     ],
     "authors": [
@@ -5278,7 +5503,7 @@
     "id": "COPEN14_241",
     "title": [
       {
-        "text": "Quasi-static Compression and Quasi-static Indentation Response of Aluminium Foam under Flat and Hemispherical Indenters"
+        "text": "Quasi-Static Compression and Quasi-Static Indentation Response of Aluminium Foam under Flat and Hemispherical Indenters"
       }
     ],
     "authors": [
@@ -5380,7 +5605,7 @@
     "id": "COPEN14_243",
     "title": [
       {
-        "text": "Surface Topography and Corrosion Behaviour of Stainless-Steel Parts after Electrochemical Plasma Polishing"
+        "text": "Surface Topography and Corrosion Behaviour of Stainless-Steel Parts After Electrochemical Plasma Polishing"
       }
     ],
     "authors": [
@@ -5419,7 +5644,7 @@
       [
         {
           "tag": "sup",
-          "text": "a"
+          "text": "b"
         },
         {
           "text": " Department of Mechanical Engineering, Nirma University, Ahmedabad, Gujarat, India 382481"
@@ -5432,7 +5657,7 @@
     "id": "COPEN14_245",
     "title": [
       {
-        "text": "Dressing of monolayer grinding tools using a compliant dressing technique"
+        "text": "Dressing of Monolayer Grinding Tools Using a Compliant Dressing Technique"
       }
     ],
     "authors": [
@@ -5475,7 +5700,7 @@
     "id": "COPEN14_246",
     "title": [
       {
-        "text": "Effect of infill pattern on tensile properties of additively manufactured onyx and fiber-reinforced onyx structures"
+        "text": "Effect of Infill Pattern on Tensile Properties of Additively Manufactured Onyx and Fiber-Reinforced Onyx Structures"
       }
     ],
     "authors": [
@@ -5527,7 +5752,7 @@
     "id": "COPEN14_247",
     "title": [
       {
-        "text": "Correlating the Effects of Cooling Rate and Melt Pool Life on Track Geometry, Microstructure, and Microhardness of L-DED fabricated Hastelloy-X"
+        "text": "Correlating the Effects of Cooling Rate and Melt Pool Life on Track Geometry, Microstructure, and Microhardness of L-DED Fabricated Hastelloy-X"
       }
     ],
     "authors": [
@@ -5781,37 +6006,30 @@
     "id": "COPEN14_253",
     "title": [
       {
-        "text": "Parametric Investigation of Magnetorheological Finishing of a 3D Aluminium Alloy Surface"
+        "text": "Investigations on Influence of Tool Electrode Insulation on Machining Performance of NiTi During μ-ECMM Process"
       }
     ],
     "authors": [
       {
-        "text": "Shubham Khatri"
+        "text": "Kalyani Madaka"
       },
       {
         "tag": "sup",
         "text": "a"
       },
       {
-        "text": ", Anant Kumar Singh"
+        "text": ", Botcha Appalanaidu"
       },
       {
         "tag": "sup",
         "text": "b"
       },
       {
-        "text": ", Pankaj Kumar"
+        "text": ", A K Prasada Rao"
       },
       {
         "tag": "sup",
         "text": "c"
-      },
-      {
-        "text": " and Faiz Iqbal"
-      },
-      {
-        "tag": "sup",
-        "text": "d"
       }
     ],
     "affiliations": [
@@ -5821,16 +6039,7 @@
           "text": "a,b,c"
         },
         {
-          "text": " Department of Mechanical Engineering, Thapar Institute of Engineering and Technology, Patiala 147004, India"
-        }
-      ],
-      [
-        {
-          "tag": "sup",
-          "text": "d"
-        },
-        {
-          "text": " School of Engineering and Physical Sciences, University of Lincoln, Brayford Pool, LN6 7TS, United Kingdom"
+          "text": " Department of Mechanical Engineering, GITAM Deemed to be University, Visakhapatnam, India 530045"
         }
       ]
     ]
@@ -5883,7 +6092,7 @@
     "id": "COPEN14_258",
     "title": [
       {
-        "text": "Thermo-Mechanical Regulation of CFRP Grinding through 3D-Printed Wheels with Integrated Self-Generated Cooling"
+        "text": "Thermo-Mechanical Regulation of CFRP Grinding Through 3D-Printed Wheels with Integrated Self-Generated Cooling"
       }
     ],
     "authors": [
@@ -5931,7 +6140,18 @@
         "text": "a"
       },
       {
-        "text": ", Rakesh G Mote b, Vivek Bajpai a"
+        "text": ", Rakesh G Mote"
+      },
+      {
+        "tag": "sup",
+        "text": "b"
+      },
+      {
+        "text": ", Vivek Bajpai"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -6101,27 +6321,31 @@
       },
       {
         "tag": "sup",
-        "text": "1"
+        "text": "a"
       },
       {
         "text": ", Ajaykumar Kaviti"
       },
       {
         "tag": "sup",
-        "text": "2"
+        "text": "a"
       },
       {
         "text": "and srinivasa rao M.S."
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
           "tag": "sup",
-          "text": "1,2,3"
+          "text": "a"
         },
         {
-          "text": " Department of Mechanical Engineering, VNR Vignanajyothi institute of Engineering and Technology, Telangana, India, 50090"
+          "text": " Department of Mechanical Engineering, VNR Vignanajyothi Institute of Engineering and Technology, Telangana, India, 500090"
         }
       ]
     ]
@@ -6131,7 +6355,7 @@
     "id": "COPEN14_269",
     "title": [
       {
-        "text": "Electrochemical diamond grinding of ASTM grade 5 titanium alloy"
+        "text": "Electrochemical Diamond Grinding of ASTM Grade 5 Titanium Alloy"
       }
     ],
     "authors": [
@@ -6190,7 +6414,7 @@
     "id": "COPEN14_270",
     "title": [
       {
-        "text": "Effect of tool orientation on sheet thinning in Incremental Sheet Forming"
+        "text": "Effect of Tool Orientation on Sheet Thinning in Incremental Sheet Forming"
       }
     ],
     "authors": [
@@ -6233,7 +6457,7 @@
     "id": "COPEN14_271",
     "title": [
       {
-        "text": "Machine Learning-Based Prediction of Channel Width and Surface Roughness during Electrochemical Discharge Milling"
+        "text": "Machine Learning-Based Prediction of Channel Width and Surface Roughness During Electrochemical Discharge Milling"
       }
     ],
     "authors": [
@@ -6412,7 +6636,7 @@
     "id": "COPEN14_280",
     "title": [
       {
-        "text": "Prediction of Tool Shape after Ultrasonic Machining using Reverse Engineering and Machine Learning"
+        "text": "Prediction of Tool Shape After Ultrasonic Machining Using Reverse Engineering and Machine Learning"
       }
     ],
     "authors": [
@@ -6457,7 +6681,11 @@
       ],
       [
         {
-          "text": "Mechanical Engineering Department, IIT Kanpur, Kanpur, Uttar Pradesh-208016"
+          "tag": "sup",
+          "text": "b"
+        },
+        {
+          "text": " Mechanical Engineering Department, IIT Kanpur, Kanpur, Uttar Pradesh-208016"
         }
       ]
     ]
@@ -6526,7 +6754,7 @@
     "id": "COPEN14_285",
     "title": [
       {
-        "text": "Coverage-aware pose features for task-demand profiling and proposed AR/VR-guided human–cobot task allocation"
+        "text": "Coverage-Aware Pose Features for Task-Demand Profiling and Proposed AR/VR-Guided Human–Cobot Task Allocation"
       }
     ],
     "authors": [
@@ -6642,30 +6870,28 @@
       },
       {
         "tag": "sup",
-        "text": "1,3"
+        "text": "a,c"
       },
       {
         "text": ", Sandeep S. Anasane"
       },
       {
         "tag": "sup",
-        "text": "2"
+        "text": "b"
       }
     ],
     "affiliations": [
       [
         {
           "tag": "sup",
-          "text": "1"
+          "text": "a"
         },
         {
-          "text": " Ph.D. Scholar, Department of Manufacturing Engineering & Industrial Management, COEP Technological University, Pune, India"
-        }
-      ],
-      [
+          "text": " Ph.D. Scholar, "
+        },
         {
           "tag": "sup",
-          "text": "2"
+          "text": "b"
         },
         {
           "text": " Assistant Professor and Head, Department of Manufacturing Engineering & Industrial Management, COEP Technological University, Pune, India"
@@ -6674,7 +6900,7 @@
       [
         {
           "tag": "sup",
-          "text": "3"
+          "text": "c"
         },
         {
           "text": " Assistant Professor, Department of Mechanical Engineering, Nutan Maharashtra Institute of Engineering & Technology, Pune, India"
@@ -6744,7 +6970,7 @@
     "id": "COPEN14_290",
     "title": [
       {
-        "text": "Fabrication of superhydrophobic medical-grade silicone polymer using femtosecond laser texturing"
+        "text": "Fabrication of Superhydrophobic Medical-Grade Silicone Polymer Using Femtosecond Laser Texturing"
       }
     ],
     "authors": [
@@ -6864,7 +7090,7 @@
     "id": "COPEN14_292",
     "title": [
       {
-        "text": "Laser Remelting of LDED Stellite 12: Tailoring surface Characteristics for improved wear resistance"
+        "text": "Laser Remelting of LDED Stellite 12: Tailoring Surface Characteristics for Improved Wear Resistance"
       }
     ],
     "authors": [
@@ -6905,14 +7131,21 @@
     ],
     "authors": [
       {
-        "text": "Amal gupta"
+        "text": "Amal Gupta"
       },
       {
         "tag": "sup",
         "text": "a"
       },
       {
-        "text": ", Rakesh kandulana, Dr. Prithviraj Mukhopadhyay"
+        "text": ", Rakesh Kandulana"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Dr. Prithviraj Mukhopadhyay"
       },
       {
         "tag": "sup",
@@ -6955,14 +7188,25 @@
         "text": "a"
       },
       {
-        "text": ", Sanjay Sahayaa, Iyamperumal Anand Palani"
+        "text": ", Sanjay Sahaya"
       },
       {
         "tag": "sup",
         "text": "a"
       },
       {
-        "text": ", Sourav Chandrab"
+        "text": ", Iyamperumal Anand Palani"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Sourav Chandra"
+      },
+      {
+        "tag": "sup",
+        "text": "b"
       }
     ],
     "affiliations": [
@@ -6991,7 +7235,7 @@
     "id": "COPEN14_297",
     "title": [
       {
-        "text": "“Experimental Evaluation of Optical Flatness Using Scanning Deflectometry Under Different Reference Orientations”"
+        "text": "Experimental Evaluation of Optical Flatness Using Scanning Deflectometry Under Different Reference Orientations"
       }
     ],
     "authors": [
@@ -7055,7 +7299,7 @@
     "id": "COPEN14_298",
     "title": [
       {
-        "text": "Investigation on Ultrasonic Machining of Ti6Al4V with Fabricated Tool through Wire cut EDM"
+        "text": "Investigation on Ultrasonic Machining of Ti6Al4V with Fabricated Tool Through Wire Cut EDM"
       }
     ],
     "authors": [
@@ -7105,7 +7349,7 @@
     "id": "COPEN14_300",
     "title": [
       {
-        "text": "Performance of Titanium Metal Matrix Composites Experimental investigation into Ultrasonic Machining"
+        "text": "Performance of Titanium Metal Matrix Composites Experimental Investigation into Ultrasonic Machining"
       }
     ],
     "authors": [
@@ -7232,19 +7476,30 @@
     "id": "COPEN14_303",
     "title": [
       {
-        "text": "Experimental Investigation of Deformation and Formability Behaviour of α-Ti and Ti6Al4V during Single Point Incremental Forming"
+        "text": "Experimental Investigation of Deformation and Formability Behaviour of α-Ti and Ti6Al4V During Single Point Incremental Forming"
       }
     ],
     "authors": [
       {
-        "text": "Neeraj Kumar Prasa"
+        "text": "Neeraj Kumar Prasad"
       },
       {
         "tag": "sup",
-        "text": "d"
+        "text": "a"
       },
       {
-        "text": " a, Ashutosh Rajputa, Anupam Agrawala"
+        "text": ", Ashutosh Rajput"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Anupam Agrawal"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -7264,7 +7519,7 @@
     "id": "COPEN14_304",
     "title": [
       {
-        "text": "Effect of high-pressure torsion on the microstructure, porosity, and hardness of extrusion-based metal additive-manufactured 316L stainless steel"
+        "text": "Effect of High-Pressure Torsion on the Microstructure, Porosity, and Hardness of Extrusion-Based Metal Additive-Manufactured 316L Stainless Steel"
       }
     ],
     "authors": [
@@ -7287,14 +7542,14 @@
       },
       {
         "tag": "sup",
-        "text": "b"
+        "text": "a"
       },
       {
         "text": ", Kaveh Edalati"
       },
       {
         "tag": "sup",
-        "text": "c"
+        "text": "b"
       },
       {
         "text": ", Prateek Saxena"
@@ -7308,7 +7563,16 @@
       [
         {
           "tag": "sup",
-          "text": "c"
+          "text": "a"
+        },
+        {
+          "text": " School of Mechanical and Materials Engineering, Indian Institute of Technology Mandi, India 175005"
+        }
+      ],
+      [
+        {
+          "tag": "sup",
+          "text": "b"
         },
         {
           "text": " WPI, International Institute for Carbon-Neutral Energy Research (WPI-I2CNER), Kyushu University, Fukuoka, 819-0395, Japan"
@@ -7326,18 +7590,42 @@
     ],
     "authors": [
       {
-        "text": "Rajesh Chaudhari, Bhumika Gaud, Yash Jagtap, Sanika Jagtap"
+        "text": "Rajesh Chaudhari"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Bhumika Gaud"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Yash Jagtap"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Sanika Jagtap"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering,"
-        }
-      ],
-      [
+          "tag": "sup",
+          "text": "a"
+        },
         {
-          "text": "Vishwakarma Institute of Technology, Pune, 411037, Maharashtra,India"
+          "text": " Department of Mechanical Engineering, Vishwakarma Institute of Technology, Pune, 411037, Maharashtra, India"
         }
       ]
     ]
@@ -7395,25 +7683,25 @@
     ],
     "authors": [
       {
-        "tag": "sup",
-        "text": "1"
-      },
-      {
-        "text": "Pamulapati Mounika, "
+        "text": "Pamulapati Mounika"
       },
       {
         "tag": "sup",
-        "text": "2"
+        "text": "a"
       },
       {
-        "text": "Akhtar Khan"
+        "text": ", Akhtar Khan"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
           "tag": "sup",
-          "text": "1,2"
+          "text": "a"
         },
         {
           "text": " Department of Mechanical Engineering"
@@ -7483,7 +7771,7 @@
     "id": "COPEN14_313",
     "title": [
       {
-        "text": "Life Cycle Enhancement of Zinc Ion Batteries through Laser-Assisted Texturing"
+        "text": "Life Cycle Enhancement of Zinc Ion Batteries Through Laser-Assisted Texturing"
       }
     ],
     "authors": [
@@ -7492,28 +7780,28 @@
       },
       {
         "tag": "sup",
-        "text": "1"
+        "text": "a"
       },
       {
         "text": ", Nilesh J Vasa"
       },
       {
         "tag": "sup",
-        "text": "1"
+        "text": "a"
       },
       {
         "text": ", Sivarama Krishnan"
       },
       {
         "tag": "sup",
-        "text": "2"
+        "text": "b"
       }
     ],
     "affiliations": [
       [
         {
           "tag": "sup",
-          "text": "1"
+          "text": "a"
         },
         {
           "text": " Department of Engineering Design, Indian Institute of Technology Madras, Chennai, 600036, India"
@@ -7522,7 +7810,7 @@
       [
         {
           "tag": "sup",
-          "text": "2"
+          "text": "b"
         },
         {
           "text": " Department of Physics, Indian Institute of Technology Madras, Chennai, 600036, India"
@@ -7561,7 +7849,7 @@
         "text": "c"
       },
       {
-        "text": " and Subhas Chandra Mondal"
+        "text": "and Subhas Chandra Mondal"
       },
       {
         "tag": "sup",
@@ -7696,7 +7984,7 @@
     "id": "COPEN14_320",
     "title": [
       {
-        "text": "Redistribution of Biomechanical Forces in early Knee Osteoarthritis to Halt the Progression of Hyaline Cartilage: A Review"
+        "text": "Redistribution of Biomechanical Forces in Early Knee Osteoarthritis to Halt the Progression of Hyaline Cartilage: A Review"
       }
     ],
     "authors": [
@@ -7805,7 +8093,7 @@
     "id": "COPEN14_322",
     "title": [
       {
-        "text": "Design and Development of a Textured Wheel for Surface Texturing using Electrical Discharge Centerless Grinding Machine"
+        "text": "Design and Development of a Textured Wheel for Surface Texturing Using Electrical Discharge Centerless Grinding Machine"
       }
     ],
     "authors": [
@@ -7862,7 +8150,7 @@
     "id": "COPEN14_323",
     "title": [
       {
-        "text": "Nanoindentation-based Assessment of Fracture Toughness in Titania Ceramics using Indentation Fracture Analysis"
+        "text": "Nanoindentation-Based Assessment of Fracture Toughness in Titania Ceramics Using Indentation Fracture Analysis"
       }
     ],
     "authors": [
@@ -7964,7 +8252,7 @@
     "id": "COPEN14_325",
     "title": [
       {
-        "text": "Scheduling Optimization of a Flexible Manufacturing System using a Modified Beluga Whale Search Algorithm"
+        "text": "Scheduling Optimization of a Flexible Manufacturing System Using a Modified Beluga Whale Search Algorithm"
       }
     ],
     "authors": [
@@ -8012,13 +8300,28 @@
     ],
     "authors": [
       {
-        "text": "Aakash, S. S. Godara"
+        "text": "Aakash"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", S. S. Godara"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, India 302017"
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, India 302017"
         }
       ]
     ]
@@ -8080,7 +8383,7 @@
     "id": "COPEN14_331",
     "title": [
       {
-        "text": "Atomic insight for the thermo-mechanical analysis of AlSi10Mg alloy through molecular dynamics simulation for additive manufacturing"
+        "text": "Atomic Insight for the Thermo-Mechanical Analysis of AlSi10Mg Alloy Through Molecular Dynamics Simulation for Additive Manufacturing"
       }
     ],
     "authors": [
@@ -8168,7 +8471,7 @@
     "id": "COPEN14_338",
     "title": [
       {
-        "text": "Prediction and Compensation of Form Error Variation across Microlens Arrays (MLA) in Slow Tool Servo (STS) Diamond Turning"
+        "text": "Prediction and Compensation of Form Error Variation Across Microlens Arrays (MLA) in Slow Tool Servo (STS) Diamond Turning"
       }
     ],
     "authors": [
@@ -8240,7 +8543,7 @@
     "id": "COPEN14_340",
     "title": [
       {
-        "text": "Investigation of Blue and Infrared Laser Welding for Aluminium Multifoil-to-Tab Connection for Electric Vehicle Battery"
+        "text": "Investigation of Blue and Infrared Laser Welding for Aluminium Multifoil-To-Tab Connection for Electric Vehicle Battery"
       }
     ],
     "authors": [
@@ -8286,7 +8589,7 @@
       [
         {
           "tag": "sup",
-          "text": "a"
+          "text": "b"
         },
         {
           "text": " WMG, The University of Warwick, Coventry CV4 7AL, United Kingdom"
@@ -8299,7 +8602,7 @@
     "id": "COPEN14_341",
     "title": [
       {
-        "text": "The effect of Double pin tool on Microstructures and Mechanical behavior of AA7075/rGO-SiC Reinforced Hybrid Composite Fabricated Through Friction Stir Processing (FSP) Route"
+        "text": "The Effect of Double Pin Tool on Microstructures and Mechanical Behavior of AA7075/rGO-SiC Reinforced Hybrid Composite Fabricated Through Friction Stir Processing (FSP) Route"
       }
     ],
     "authors": [
@@ -8397,7 +8700,32 @@
     ],
     "authors": [
       {
-        "text": "Abhinav Kumara, Ankur Bhardwaja, Murli Krishna Ra, Sunil Magaduma"
+        "text": "Abhinav Kumar"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Ankur Bhardwaj"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Murli Krishna R"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Sunil Magadum"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -8512,7 +8840,7 @@
     "id": "COPEN14_350",
     "title": [
       {
-        "text": "NUMERICAL INVESTIGATION OF FRICTIONAL HEAT GENERATION AND ENERGY RESPONSE IN FSW OF AA6061"
+        "text": "Numerical Investigation of Frictional Heat Generation and Energy Response in FSW of AA6061"
       }
     ],
     "authors": [
@@ -8560,10 +8888,6 @@
     ],
     "authors": [
       {
-        "tag": "sup",
-        "text": "1"
-      },
-      {
         "text": "L B Abhang"
       },
       {
@@ -8571,28 +8895,25 @@
         "text": "a"
       },
       {
-        "text": ", "
+        "text": ", Mohammed H Rady"
       },
       {
         "tag": "sup",
-        "text": "2"
+        "text": "b"
       },
       {
-        "text": "Mohammed H Rady, "
+        "text": ", A K Upadhyay"
       },
       {
         "tag": "sup",
-        "text": "3"
-      },
-      {
-        "text": "A K Upadhyay"
+        "text": "c"
       }
     ],
     "affiliations": [
       [
         {
           "tag": "sup",
-          "text": "1"
+          "text": "a"
         },
         {
           "text": " Department of Automation and Robotics Engineering, Pravara Rural Engineering College, Loni, India, 413736"
@@ -8601,19 +8922,19 @@
       [
         {
           "tag": "sup",
-          "text": "3"
+          "text": "b"
         },
         {
-          "text": " Research Scholar : NIT Patna"
+          "text": " Department of Mechanical Engineering, College of Engineering, wasit university, Iraq"
         }
       ],
       [
         {
           "tag": "sup",
-          "text": "2"
+          "text": "c"
         },
         {
-          "text": " Department of Mechanical Engineering, College of Engineering, wasit university, Iraq"
+          "text": " Research Scholar : NIT Patna"
         }
       ]
     ]
@@ -8782,7 +9103,7 @@
     "id": "COPEN14_359",
     "title": [
       {
-        "text": "Bearing degradation assessment using concealed component decomposition and local gravitational clustering"
+        "text": "Bearing Degradation Assessment Using Concealed Component Decomposition and Local Gravitational Clustering"
       }
     ],
     "authors": [
@@ -8825,7 +9146,7 @@
     "id": "COPEN14_360",
     "title": [
       {
-        "text": "Generative Design and Automation of Planetary Gearbox using AutoLISP"
+        "text": "Generative Design and Automation of Planetary Gearbox Using AutoLISP"
       }
     ],
     "authors": [
@@ -8932,7 +9253,7 @@
     "id": "COPEN14_363",
     "title": [
       {
-        "text": "Vibrational and microscopical analysis of meso-scale milling of Carbon Fiber Reinforced Polymer Composites"
+        "text": "Vibrational and Microscopical Analysis of Meso-Scale Milling of Carbon Fiber Reinforced Polymer Composites"
       }
     ],
     "authors": [
@@ -8994,14 +9315,7 @@
         "text": "a"
       },
       {
-        "text": ", Raju Prasa"
-      },
-      {
-        "tag": "sup",
-        "text": "d"
-      },
-      {
-        "text": " Mahto"
+        "text": ", Raju Prasad Mahto"
       },
       {
         "tag": "sup",
@@ -9030,13 +9344,42 @@
     ],
     "authors": [
       {
-        "text": "Kunal Das, Swaraj Kalamkar, Subhashis Parhi, and Deepak Marla"
+        "text": "Kunal Das"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Swaraj Kalamkar"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Subhashis Parhi"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": " and Deepak Marla"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering, Indian Institute of Technology Bombay, Mumbai, India"
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Bombay, Mumbai, India"
         }
       ]
     ]
@@ -9107,7 +9450,7 @@
     "id": "COPEN14_368",
     "title": [
       {
-        "text": "Microstructure and mechanical properties of AA7068/TiB2-ZrB2 in-situ composites"
+        "text": "Microstructure and Mechanical Properties of AA7068/TiB2-ZrB2 In-Situ Composites"
       }
     ],
     "authors": [
@@ -9143,7 +9486,7 @@
     "id": "COPEN14_369",
     "title": [
       {
-        "text": "Experimental investigation into performance evaluation of 3D printed PEDOT: PSS-rGO based supercapacitor electrode"
+        "text": "Experimental Investigation into Performance Evaluation of 3D Printed PEDOT: PSS-rGO Based Supercapacitor Electrode"
       }
     ],
     "authors": [
@@ -9202,16 +9545,16 @@
     "id": "COPEN14_370",
     "title": [
       {
-        "text": "Strain rate sensitivity evaluation on superplastic deformation of ceramic particles reinforced 7075 Al alloy composites"
+        "text": "Strain Rate Sensitivity Evaluation on Superplastic Deformation of Ceramic Particles Reinforced 7075 Al Alloy Composites"
       }
     ],
     "authors": [
       {
-        "tag": "sup",
-        "text": "a"
+        "text": "Kumaresan G"
       },
       {
-        "text": "Kumaresan G"
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -9306,7 +9649,7 @@
     "id": "COPEN14_373",
     "title": [
       {
-        "text": "Analytical prediction and comparison of machining zone temperatures in high speed cutting of Al6061-T6 alloy"
+        "text": "Analytical Prediction and Comparison of Machining Zone Temperatures in High Speed Cutting of Al6061-T6 Alloy"
       }
     ],
     "authors": [
@@ -9365,7 +9708,7 @@
     "id": "COPEN14_374",
     "title": [
       {
-        "text": "Nanomaterial-modified concrete for rigid pavements: A critical review of property to pavement performance"
+        "text": "Nanomaterial-Modified Concrete for Rigid Pavements: A Critical Review of Property to Pavement Performance"
       }
     ],
     "authors": [
@@ -9417,7 +9760,7 @@
     "id": "COPEN14_375",
     "title": [
       {
-        "text": "Synchronization based tool path control for surface texture generation in elliptical vibration assisted turning (EVAT)"
+        "text": "Synchronization Based Tool Path Control for Surface Texture Generation in Elliptical Vibration Assisted Turning (EVAT)"
       }
     ],
     "authors": [
@@ -9453,7 +9796,7 @@
     "id": "COPEN14_376",
     "title": [
       {
-        "text": "Investigation into an optimal chemical deposition method for epitaxial growth of heavily doped zinc oxide thin-films and their piezoelectric performance enhancement"
+        "text": "Investigation into an Optimal Chemical Deposition Method for Epitaxial Growth of Heavily Doped Zinc Oxide Thin-Films and Their Piezoelectric Performance Enhancement"
       }
     ],
     "authors": [
@@ -9532,7 +9875,7 @@
     "id": "COPEN14_378",
     "title": [
       {
-        "text": "Machine Learning based Predication of Computed Responses of Additive Manufacturing of Shape Memory Alloys"
+        "text": "Machine Learning Based Predication of Computed Responses of Additive Manufacturing of Shape Memory Alloys"
       }
     ],
     "authors": [
@@ -9596,13 +9939,28 @@
     ],
     "authors": [
       {
-        "text": "Surbhi Saxena, G Dan Sathiaraj, Archishman Ray"
+        "text": "Surbhi Saxena"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", G Dan Sathiaraj, Archishman Ray"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering, Indian Institute of Technology Indore, India 453552"
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Indore, India 453552"
         }
       ]
     ]
@@ -9612,7 +9970,7 @@
     "id": "COPEN14_381",
     "title": [
       {
-        "text": "Numerical Investigation of Honey-comb like liquid cold Plate for Battery Thermal Management System"
+        "text": "Numerical Investigation of Honey-Comb Like Liquid Cold Plate for Battery Thermal Management System"
       }
     ],
     "authors": [
@@ -9652,7 +10010,7 @@
           "text": "a"
         },
         {
-          "text": " Department of Mechanical Engineering, National Insitute of Technology Nagaland, India 797103."
+          "text": " Department of Mechanical Engineering, National Institute of Technology Nagaland, India 797103."
         }
       ],
       [
@@ -9661,7 +10019,7 @@
           "text": "b"
         },
         {
-          "text": " Department of Science & Humanities, National Insitute of Technology Nagaland, India 797103."
+          "text": " Department of Science & Humanities, National Institute of Technology Nagaland, India 797103."
         }
       ]
     ]
@@ -9721,7 +10079,7 @@
     "id": "COPEN14_383",
     "title": [
       {
-        "text": "Experimental estimation of the apparent coefficient of friction at the chip tool interface under dry and coolant-assisted turning"
+        "text": "Experimental Estimation of the Apparent Coefficient of Friction at the Chip Tool Interface under Dry and Coolant-Assisted Turning"
       }
     ],
     "authors": [
@@ -9792,19 +10150,23 @@
     "id": "COPEN14_385",
     "title": [
       {
-        "text": "Kerr-induced nonlinear propagation and electron-density-based Modification in transparent dielectrics: model formulation and Validation in fused silica"
+        "text": "Kerr-Induced Nonlinear Propagation and Electron-Density-Based Modification in Transparent Dielectrics: Model Formulation and Validation in Fused Silica"
       }
     ],
     "authors": [
       {
-        "text": "Subhashish Parhi a, Deepak Marl"
+        "text": "Subhashish Parhi"
       },
       {
         "tag": "sup",
         "text": "a"
       },
       {
-        "text": " a"
+        "text": ", Deepak Marla"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
@@ -9853,7 +10215,11 @@
     "affiliations": [
       [
         {
-          "text": "School of Mechanical Engineering, Vellore Institute of Technology, Vellore, India-632014"
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " School of Mechanical Engineering, Vellore Institute of Technology, Vellore, India-632014"
         }
       ]
     ]
@@ -9863,7 +10229,7 @@
     "id": "COPEN14_387",
     "title": [
       {
-        "text": "A dimensionless chip thickness index for analysing chip formation in diamond turning"
+        "text": "A Dimensionless Chip Thickness Index for Analysing Chip Formation in Diamond Turning"
       }
     ],
     "authors": [
@@ -9938,7 +10304,11 @@
       ],
       [
         {
-          "text": "Birla Institute of Technology and Science, Pilani, Hyderabad Campus, Hyderabad, India"
+          "tag": "sup",
+          "text": "c"
+        },
+        {
+          "text": " Birla Institute of Technology and Science, Pilani, Hyderabad Campus, Hyderabad, India"
         }
       ]
     ]
@@ -9953,13 +10323,28 @@
     ],
     "authors": [
       {
-        "text": "Bhura Singh, Himanshu Tomar"
+        "text": "Bhura Singh"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Himanshu Tomar"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering, Indian Institute of Technology Bhilai, India"
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Bhilai, India"
         }
       ]
     ]
@@ -10160,7 +10545,7 @@
     "id": "COPEN14_393",
     "title": [
       {
-        "text": "Effect of laser marking parameters on the surface hardness of AISI 304"
+        "text": "Effect of Laser Marking Parameters on the Surface Hardness of AISI 304"
       }
     ],
     "authors": [
@@ -10193,6 +10578,58 @@
   },
   {
     "num": 201,
+    "id": "COPEN14_394",
+    "title": [
+      {
+        "text": "Influence of Sigmoidal Parameter on the Mechanical Behavior of Hybrid Lattice Structure"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Subha Nath"
+      },
+      {
+        "tag": "sup",
+        "text": "a,b"
+      },
+      {
+        "text": ", Samir Chandra Roy"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Prabir Sarkar"
+      },
+      {
+        "tag": "sup",
+        "text": "b"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Material Behavior Research Laboratory, Department of Mechanical Engineering, Indian Institute of Technology Ropar, Rupnagar, Punjab 140001, India."
+        }
+      ],
+      [
+        {
+          "tag": "sup",
+          "text": "b"
+        },
+        {
+          "text": " Design Research Laboratory, Department of Mechanical Engineering, Indian Institute of Technology Ropar, Rupnagar, Punjab 140001, India."
+        }
+      ]
+    ]
+  },
+  {
+    "num": 202,
     "id": "COPEN14_395",
     "title": [
       {
@@ -10258,7 +10695,7 @@
     ]
   },
   {
-    "num": 202,
+    "num": 203,
     "id": "COPEN14_396",
     "title": [
       {
@@ -10308,7 +10745,7 @@
     ]
   },
   {
-    "num": 203,
+    "num": 204,
     "id": "COPEN14_398",
     "title": [
       {
@@ -10358,11 +10795,11 @@
     ]
   },
   {
-    "num": 204,
+    "num": 205,
     "id": "COPEN14_399",
     "title": [
       {
-        "text": "Thermal Optimization of Battery System in a VTOL UAV Fuselage via efficient Transient Heat-Transfer Simulation"
+        "text": "Thermal Optimization of Battery System in a VTOL UAV Fuselage via Efficient Transient Heat-Transfer Simulation"
       }
     ],
     "authors": [
@@ -10408,7 +10845,7 @@
     ]
   },
   {
-    "num": 205,
+    "num": 206,
     "id": "COPEN14_400",
     "title": [
       {
@@ -10467,11 +10904,11 @@
     ]
   },
   {
-    "num": 206,
+    "num": 207,
     "id": "COPEN14_401",
     "title": [
       {
-        "text": "Computational Investigation of Thermomechanical Behaviour and Microstructural Evolution in AZ80 Magnesium Alloy during Multi-Axial Forging"
+        "text": "Computational Investigation of Thermomechanical Behaviour and Microstructural Evolution in AZ80 Magnesium Alloy During Multi-Axial Forging"
       }
     ],
     "authors": [
@@ -10519,11 +10956,47 @@
     ]
   },
   {
-    "num": 207,
+    "num": 208,
+    "id": "COPEN14_402",
+    "title": [
+      {
+        "text": "Single-Pulse Nanosecond Laser Ablation of IN718 Superalloy: Crater Morphology, Ablation Threshold, and Surface Characterization"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Sunil Kumar"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", G. L. Samuel"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Madras, India 600036"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 209,
     "id": "COPEN14_406",
     "title": [
       {
-        "text": "Investigation of microhardness and wear behaviour of refractory ceramic metal coated AISI 1018 steel by Electrodeposition Process"
+        "text": "Investigation of Microhardness and Wear Behaviour of Refractory Ceramic Metal Coated AISI 1018 Steel by Electrodeposition Process"
       }
     ],
     "authors": [
@@ -10587,7 +11060,7 @@
     ]
   },
   {
-    "num": 208,
+    "num": 210,
     "id": "COPEN14_407",
     "title": [
       {
@@ -10639,7 +11112,7 @@
     ]
   },
   {
-    "num": 209,
+    "num": 211,
     "id": "COPEN14_408",
     "title": [
       {
@@ -10703,11 +11176,11 @@
     ]
   },
   {
-    "num": 210,
+    "num": 212,
     "id": "COPEN14_411",
     "title": [
       {
-        "text": "Effect of Ferrochrome, Ferrovanadium, and Ferromolybdenum in tubular 6.00 mm SMAW electrode on single-layer as-welded weld hardness"
+        "text": "Effect of Ferrochrome, Ferrovanadium, and Ferromolybdenum in Tubular 6.00 mm SMAW Electrode on Single-Layer As-Welded Weld Hardness"
       }
     ],
     "authors": [
@@ -10746,7 +11219,7 @@
     ]
   },
   {
-    "num": 211,
+    "num": 213,
     "id": "COPEN14_413",
     "title": [
       {
@@ -10775,11 +11248,11 @@
     ]
   },
   {
-    "num": 212,
+    "num": 214,
     "id": "COPEN14_414",
     "title": [
       {
-        "text": "Virtual balancing of multi-disk rotating system"
+        "text": "Virtual Balancing of Multi-Disk Rotating System"
       }
     ],
     "authors": [
@@ -10827,7 +11300,7 @@
     ]
   },
   {
-    "num": 213,
+    "num": 215,
     "id": "COPEN14_415",
     "title": [
       {
@@ -10870,7 +11343,7 @@
     ]
   },
   {
-    "num": 214,
+    "num": 216,
     "id": "COPEN14_417",
     "title": [
       {
@@ -10922,7 +11395,7 @@
     ]
   },
   {
-    "num": 215,
+    "num": 217,
     "id": "COPEN14_418",
     "title": [
       {
@@ -10931,55 +11404,91 @@
     ],
     "authors": [
       {
-        "text": "Khushbu and S. S. Godara"
+        "text": "Khushbu"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": " and S. S. Godara"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, India 302017"
-        }
-      ]
-    ]
-  },
-  {
-    "num": 216,
-    "id": "COPEN14_419",
-    "title": [
-      {
-        "text": "Design and Development of a Multipurpose Fodder Cutting, Mixing and Transport Machine"
-      }
-    ],
-    "authors": [
-      {
-        "text": "Sadhana Saini and S. S. Godara"
-      }
-    ],
-    "affiliations": [
-      [
+          "tag": "sup",
+          "text": "a"
+        },
         {
-          "text": "Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, India 302017"
+          "text": " Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, India 302017"
         }
       ]
     ]
-  },
-  {
-    "num": 217,
-    "id": "COPEN14_420",
-    "title": [
-      {
-        "text": "AI-BASED DRONE TECHNOLOGY IN DEFENCE REVIEW PAPER"
-      }
-    ],
-    "authors": [
-      {
-        "text": "Ajay Choudhary, Khushbu, Chirag Tuli, Sadhana Saini"
-      }
-    ],
-    "affiliations": []
   },
   {
     "num": 218,
+    "id": "COPEN14_420",
+    "title": [
+      {
+        "text": "AI-Based Drone Technology in Defence Review Paper"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Ajay Choudhary"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Khushbu"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Chirag Tuli"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Sadhana Saini"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", S. S. Godara"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, India"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 219,
     "id": "COPEN14_421",
     "title": [
       {
@@ -10988,19 +11497,34 @@
     ],
     "authors": [
       {
-        "text": "Chirag Tuli and S. S. Godara"
+        "text": "Chirag Tuli"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": " and S. S. Godara"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, India"
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, India"
         }
       ]
     ]
   },
   {
-    "num": 219,
+    "num": 220,
     "id": "COPEN14_423",
     "title": [
       {
@@ -11052,53 +11576,83 @@
     ]
   },
   {
-    "num": 220,
+    "num": 221,
     "id": "COPEN14_426",
     "title": [
       {
-        "text": "Simplifying Compound Gear Trains using Javascript Algorithms"
+        "text": "Simplifying Compound Gear Trains Using Javascript Algorithms"
       }
     ],
     "authors": [
       {
-        "text": "Ishan Hemnani and S. S. Godara"
+        "text": "Ishan Hemnani"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": " and S. S. Godara"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, Rajasthan 302017, India"
-        }
-      ]
-    ]
-  },
-  {
-    "num": 221,
-    "id": "COPEN14_427",
-    "title": [
-      {
-        "text": "Simplifying Mohr's Circle Stress Analysis using Javascript Algorithms"
-      }
-    ],
-    "authors": [
-      {
-        "text": "Ishan Hemnani, and S. S. Godara"
-      }
-    ],
-    "affiliations": [
-      [
+          "tag": "sup",
+          "text": "a"
+        },
         {
-          "text": "Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, Rajasthan 302017, India"
+          "text": " Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, Rajasthan 302017, India"
         }
       ]
     ]
   },
   {
     "num": 222,
+    "id": "COPEN14_427",
+    "title": [
+      {
+        "text": "Simplifying Mohr's Circle Stress Analysis Using Javascript Algorithms"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Ishan Hemnani"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", and S. S. Godara"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, Rajasthan 302017, India"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 223,
     "id": "COPEN14_431",
     "title": [
       {
-        "text": "Finite element workflow for vibration-induced fatigue crack growth in an edge-cracked plate using SMART crack growth"
+        "text": "Finite Element Workflow for Vibration-Induced Fatigue Crack Growth in an Edge-Cracked Plate Using SMART Crack Growth"
       }
     ],
     "authors": [
@@ -11151,11 +11705,11 @@
     ]
   },
   {
-    "num": 223,
+    "num": 224,
     "id": "COPEN14_432",
     "title": [
       {
-        "text": "Analysis of Minimum Achievable Thin-wall Thickness for Ti6Al4V Via High Speed Micromilling"
+        "text": "Analysis of Minimum Achievable Thin-Wall Thickness for Ti6Al4V Via High Speed Micromilling"
       }
     ],
     "authors": [
@@ -11187,11 +11741,11 @@
     ]
   },
   {
-    "num": 224,
+    "num": 225,
     "id": "COPEN14_433",
     "title": [
       {
-        "text": "Dynamic behaviour of functionally graded hard-magnetic soft plates: A Gent hyperelasticity-based formulation"
+        "text": "Dynamic Behaviour of Functionally Graded Hard-Magnetic Soft Plates: A Gent Hyperelasticity-Based Formulation"
       }
     ],
     "authors": [
@@ -11253,11 +11807,11 @@
     ]
   },
   {
-    "num": 225,
+    "num": 226,
     "id": "COPEN14_434",
     "title": [
       {
-        "text": "Phase-field modelling of crack growth during laser powder bed fusion additive manufacturing"
+        "text": "Phase-Field Modelling of Crack Growth During Laser Powder Bed Fusion Additive Manufacturing"
       }
     ],
     "authors": [
@@ -11296,7 +11850,7 @@
     ]
   },
   {
-    "num": 226,
+    "num": 227,
     "id": "COPEN14_436",
     "title": [
       {
@@ -11353,7 +11907,7 @@
     ]
   },
   {
-    "num": 227,
+    "num": 228,
     "id": "COPEN14_437",
     "title": [
       {
@@ -11403,7 +11957,7 @@
     ]
   },
   {
-    "num": 228,
+    "num": 229,
     "id": "COPEN14_438",
     "title": [
       {
@@ -11412,7 +11966,25 @@
     ],
     "authors": [
       {
-        "text": "Muralidhara Dagadi1, Appurva Jain2, Ankit Gupta1"
+        "text": "Muralidhara Dagadi"
+      },
+      {
+        "tag": "sup",
+        "text": "1"
+      },
+      {
+        "text": ", Appurva Jain"
+      },
+      {
+        "tag": "sup",
+        "text": "2"
+      },
+      {
+        "text": ", Ankit Gupta"
+      },
+      {
+        "tag": "sup",
+        "text": "1"
       }
     ],
     "affiliations": [
@@ -11437,7 +12009,7 @@
     ]
   },
   {
-    "num": 229,
+    "num": 230,
     "id": "COPEN14_439",
     "title": [
       {
@@ -11510,7 +12082,7 @@
     ]
   },
   {
-    "num": 230,
+    "num": 231,
     "id": "COPEN14_440",
     "title": [
       {
@@ -11546,7 +12118,7 @@
     ]
   },
   {
-    "num": 231,
+    "num": 232,
     "id": "COPEN14_441",
     "title": [
       {
@@ -11603,28 +12175,50 @@
     ]
   },
   {
-    "num": 232,
+    "num": 233,
     "id": "COPEN14_442",
     "title": [
       {
-        "text": "Study on chip morphology and adiabatic shear band formation in DED AISI 316L stainless steel during orthogonal cutting"
+        "text": "Study on Chip Morphology and Adiabatic Shear Band Formation in DED AISI 316L Stainless Steel During Orthogonal Cutting"
       }
     ],
     "authors": [
       {
-        "text": "Shivam Mishra, Sumit Gussain, Sarvesh Mishra"
+        "text": "Shivam Mishra"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Sumit Gussain"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Sarvesh Mishra"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
       }
     ],
     "affiliations": [
       [
         {
-          "text": "Department of Mechanical Engineering, Indian Institute of Technology Kanpur, 208016, India"
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Kanpur, 208016, India"
         }
       ]
     ]
   },
   {
-    "num": 233,
+    "num": 234,
     "id": "COPEN14_444",
     "title": [
       {

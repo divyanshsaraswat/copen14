@@ -72,7 +72,7 @@ export default function ProgramSchedulePage() {
                   <span>COPEN 14 · Accepted Papers</span>
                 </div>
                 <h2 className="text-base sm:text-lg font-bold text-foreground">
-                  Tentative List of Accepted Papers for Presentation (233 Papers)
+                  Tentative List of Accepted Papers for Presentation (234 Papers)
                 </h2>
                 <p className="text-xs sm:text-sm text-muted-foreground">
                   Verify your Paper ID in the tentative list of accepted papers for presentation.
