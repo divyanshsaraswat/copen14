@@ -149,12 +149,9 @@ const SCHEDULE_DATA: DayScheduleData[] = [
         subtitle: "National Engineering Industries Ltd. | Mitutoyo | Gravita India Ltd.",
         category: "keynote",
       },
-      { time: "6:30 PM – 7:30 PM", title: "NAC MEETING", category: "keynote" },
-      {
-        time: "7:30 PM onwards",
-        title: "CULTURAL PROGRAMME FOLLOWED BY GALA DINNER",
-        category: "meal",
-      },
+      { time: "6:30 PM – 7:00 PM", title: "NAC MEETING", category: "keynote" },
+      { time: "7:00 PM – 8:30 PM", title: "CULTURAL PROGRAMME", category: "meal" },
+      { time: "7:00 PM – 10:00 PM", title: "GALA DINNER", category: "meal" },
     ],
   },
   {
@@ -296,7 +293,7 @@ const SCHEDULE_DATA: DayScheduleData[] = [
         ],
       },
       { time: "5:00 PM – 5:30 PM", title: "TEA BREAK", category: "meal" },
-      { time: "7:00 PM onwards", title: "DINNER", category: "meal" },
+      { time: "7:00 PM – 10:00 PM", title: "DINNER", category: "meal" },
     ],
   },
   {
@@ -358,7 +355,7 @@ const SCHEDULE_DATA: DayScheduleData[] = [
       },
       { time: "11:45 AM – 12:00 Noon", title: "TEA BREAK", category: "meal" },
       { time: "12:00 Noon – 1:00 PM", title: "VALEDICTORY FUNCTION", category: "ceremony" },
-      { time: "1:00 PM – 2:00 PM", title: "LUNCH", category: "meal" },
+      { time: "1:00 PM – 3:30 PM", title: "LUNCH", category: "meal" },
     ],
   },
 ]
