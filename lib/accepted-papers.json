@@ -403,6 +403,65 @@
   },
   {
     "num": 10,
+    "id": "COPEN14_108",
+    "title": [
+      {
+        "text": "Anisotropy Effects on the Mechanical Properties of AA5052 During Electric Assisted Tensile Testing"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Kandukuri Srinivas"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Thumpala Revanth"
+      },
+      {
+        "tag": "sup",
+        "text": "b"
+      },
+      {
+        "text": ", Bandi Teja"
+      },
+      {
+        "tag": "sup",
+        "text": "b"
+      },
+      {
+        "text": ", Marrapu Bhargava"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Research Scholar, Department of Mechanical Engineering, National Institute of Technology Warangal, India 506004"
+        }
+      ],
+      [
+        {
+          "tag": "sup",
+          "text": "b"
+        },
+        {
+          "text": " Department of Mechanical Engineering, SRKR Engineering College, Bhimavaram, India 534204"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 11,
     "id": "COPEN14_109",
     "title": [
       {
@@ -438,7 +497,7 @@
     ]
   },
   {
-    "num": 11,
+    "num": 12,
     "id": "COPEN14_110",
     "title": [
       {
@@ -490,7 +549,7 @@
     ]
   },
   {
-    "num": 12,
+    "num": 13,
     "id": "COPEN14_111",
     "title": [
       {
@@ -526,7 +585,7 @@
     ]
   },
   {
-    "num": 13,
+    "num": 14,
     "id": "COPEN14_112",
     "title": [
       {
@@ -592,7 +651,7 @@
     ]
   },
   {
-    "num": 14,
+    "num": 15,
     "id": "COPEN14_114",
     "title": [
       {
@@ -621,7 +680,7 @@
     ]
   },
   {
-    "num": 15,
+    "num": 16,
     "id": "COPEN14_115",
     "title": [
       {
@@ -664,7 +723,7 @@
     ]
   },
   {
-    "num": 16,
+    "num": 17,
     "id": "COPEN14_116",
     "title": [
       {
@@ -700,7 +759,7 @@
     ]
   },
   {
-    "num": 17,
+    "num": 18,
     "id": "COPEN14_117",
     "title": [
       {
@@ -736,7 +795,7 @@
     ]
   },
   {
-    "num": 18,
+    "num": 19,
     "id": "COPEN14_119",
     "title": [
       {
@@ -793,7 +852,7 @@
     ]
   },
   {
-    "num": 19,
+    "num": 20,
     "id": "COPEN14_121",
     "title": [
       {
@@ -859,7 +918,7 @@
     ]
   },
   {
-    "num": 20,
+    "num": 21,
     "id": "COPEN14_124",
     "title": [
       {
@@ -911,7 +970,7 @@
     ]
   },
   {
-    "num": 21,
+    "num": 22,
     "id": "COPEN14_126",
     "title": [
       {
@@ -979,7 +1038,7 @@
     ]
   },
   {
-    "num": 22,
+    "num": 23,
     "id": "COPEN14_128",
     "title": [
       {
@@ -1031,7 +1090,7 @@
     ]
   },
   {
-    "num": 23,
+    "num": 24,
     "id": "COPEN14_129",
     "title": [
       {
@@ -1067,7 +1126,7 @@
     ]
   },
   {
-    "num": 24,
+    "num": 25,
     "id": "COPEN14_131",
     "title": [
       {
@@ -1156,7 +1215,7 @@
     ]
   },
   {
-    "num": 25,
+    "num": 26,
     "id": "COPEN14_132",
     "title": [
       {
@@ -1252,7 +1311,7 @@
     ]
   },
   {
-    "num": 26,
+    "num": 27,
     "id": "COPEN14_133",
     "title": [
       {
@@ -1295,7 +1354,7 @@
     ]
   },
   {
-    "num": 27,
+    "num": 28,
     "id": "COPEN14_135",
     "title": [
       {
@@ -1370,7 +1429,7 @@
     ]
   },
   {
-    "num": 28,
+    "num": 29,
     "id": "COPEN14_136",
     "title": [
       {
@@ -1413,7 +1472,7 @@
     ]
   },
   {
-    "num": 29,
+    "num": 30,
     "id": "COPEN14_137",
     "title": [
       {
@@ -1456,7 +1515,7 @@
     ]
   },
   {
-    "num": 30,
+    "num": 31,
     "id": "COPEN14_138",
     "title": [
       {
@@ -1508,7 +1567,7 @@
     ]
   },
   {
-    "num": 31,
+    "num": 32,
     "id": "COPEN14_139",
     "title": [
       {
@@ -1554,7 +1613,7 @@
     ]
   },
   {
-    "num": 32,
+    "num": 33,
     "id": "COPEN14_140",
     "title": [
       {
@@ -1604,7 +1663,7 @@
     ]
   },
   {
-    "num": 33,
+    "num": 34,
     "id": "COPEN14_142",
     "title": [
       {
@@ -1665,7 +1724,52 @@
     ]
   },
   {
-    "num": 34,
+    "num": 35,
+    "id": "COPEN14_143",
+    "title": [
+      {
+        "text": "Voltage Controlled Transition of Material Removal Mechanisms During Hybrid Micro-ED/EC Grinding of WC–Co Microelectrodes"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Abhijeet Sethi"
+      },
+      {
+        "tag": "sup",
+        "text": "a,b"
+      },
+      {
+        "text": ", Partha Saha"
+      },
+      {
+        "tag": "sup",
+        "text": "b"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, National Institute of Technology Silchar, India 788010"
+        }
+      ],
+      [
+        {
+          "tag": "sup",
+          "text": "b"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Kharagpur, India 721302"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 36,
     "id": "COPEN14_144",
     "title": [
       {
@@ -1711,7 +1815,7 @@
           "text": "b"
         },
         {
-          "text": " Department of Mechanical Engineering, National Institute of Technology Puducherry, Karaikal, India 609 609"
+          "text": " Department of Mechanical Engineering, National Institute of Technology Puducherry, Karaikal, India 609609"
         }
       ],
       [
@@ -1726,7 +1830,7 @@
     ]
   },
   {
-    "num": 35,
+    "num": 37,
     "id": "COPEN14_145",
     "title": [
       {
@@ -1829,7 +1933,7 @@
     ]
   },
   {
-    "num": 36,
+    "num": 38,
     "id": "COPEN14_146",
     "title": [
       {
@@ -1864,10 +1968,6 @@
       {
         "tag": "sup",
         "text": "a"
-      },
-      {
-        "tag": "sub",
-        "text": " "
       }
     ],
     "affiliations": [
@@ -1892,7 +1992,7 @@
     ]
   },
   {
-    "num": 37,
+    "num": 39,
     "id": "COPEN14_148",
     "title": [
       {
@@ -1944,7 +2044,7 @@
     ]
   },
   {
-    "num": 38,
+    "num": 40,
     "id": "COPEN14_149",
     "title": [
       {
@@ -2010,7 +2110,7 @@
     ]
   },
   {
-    "num": 39,
+    "num": 41,
     "id": "COPEN14_150",
     "title": [
       {
@@ -2055,7 +2155,7 @@
     ]
   },
   {
-    "num": 40,
+    "num": 42,
     "id": "COPEN14_152",
     "title": [
       {
@@ -2105,7 +2205,7 @@
     ]
   },
   {
-    "num": 41,
+    "num": 43,
     "id": "COPEN14_153",
     "title": [
       {
@@ -2148,7 +2248,7 @@
     ]
   },
   {
-    "num": 42,
+    "num": 44,
     "id": "COPEN14_154",
     "title": [
       {
@@ -2226,7 +2326,43 @@
     ]
   },
   {
-    "num": 43,
+    "num": 45,
+    "id": "COPEN14_156",
+    "title": [
+      {
+        "text": "Finishability Study of Thermally Sprayed Cr3C2-NiCr Coating"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Himanshu Sharma"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Gourhari Ghosh"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Jodhpur, India 342030"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 46,
     "id": "COPEN14_157",
     "title": [
       {
@@ -2315,7 +2451,7 @@
     ]
   },
   {
-    "num": 44,
+    "num": 47,
     "id": "COPEN14_158",
     "title": [
       {
@@ -2367,7 +2503,7 @@
     ]
   },
   {
-    "num": 45,
+    "num": 48,
     "id": "COPEN14_159",
     "title": [
       {
@@ -2456,7 +2592,7 @@
     ]
   },
   {
-    "num": 46,
+    "num": 49,
     "id": "COPEN14_160",
     "title": [
       {
@@ -2508,7 +2644,7 @@
     ]
   },
   {
-    "num": 47,
+    "num": 50,
     "id": "COPEN14_162",
     "title": [
       {
@@ -2569,7 +2705,7 @@
     ]
   },
   {
-    "num": 48,
+    "num": 51,
     "id": "COPEN14_163",
     "title": [
       {
@@ -2605,7 +2741,7 @@
     ]
   },
   {
-    "num": 49,
+    "num": 52,
     "id": "COPEN14_164",
     "title": [
       {
@@ -2673,7 +2809,7 @@
     ]
   },
   {
-    "num": 50,
+    "num": 53,
     "id": "COPEN14_167",
     "title": [
       {
@@ -2721,7 +2857,7 @@
     ]
   },
   {
-    "num": 51,
+    "num": 54,
     "id": "COPEN14_168",
     "title": [
       {
@@ -2778,7 +2914,7 @@
     ]
   },
   {
-    "num": 52,
+    "num": 55,
     "id": "COPEN14_169",
     "title": [
       {
@@ -2814,7 +2950,7 @@
     ]
   },
   {
-    "num": 53,
+    "num": 56,
     "id": "COPEN14_170",
     "title": [
       {
@@ -2862,7 +2998,7 @@
     ]
   },
   {
-    "num": 54,
+    "num": 57,
     "id": "COPEN14_171",
     "title": [
       {
@@ -2921,7 +3057,7 @@
     ]
   },
   {
-    "num": 55,
+    "num": 58,
     "id": "COPEN14_172",
     "title": [
       {
@@ -2987,7 +3123,7 @@
     ]
   },
   {
-    "num": 56,
+    "num": 59,
     "id": "COPEN14_175",
     "title": [
       {
@@ -3023,7 +3159,7 @@
     ]
   },
   {
-    "num": 57,
+    "num": 60,
     "id": "COPEN14_176",
     "title": [
       {
@@ -3080,7 +3216,7 @@
     ]
   },
   {
-    "num": 58,
+    "num": 61,
     "id": "COPEN14_178",
     "title": [
       {
@@ -3123,7 +3259,7 @@
     ]
   },
   {
-    "num": 59,
+    "num": 62,
     "id": "COPEN14_180",
     "title": [
       {
@@ -3175,7 +3311,7 @@
     ]
   },
   {
-    "num": 60,
+    "num": 63,
     "id": "COPEN14_181",
     "title": [
       {
@@ -3225,7 +3361,7 @@
     ]
   },
   {
-    "num": 61,
+    "num": 64,
     "id": "COPEN14_182",
     "title": [
       {
@@ -3321,7 +3457,7 @@
     ]
   },
   {
-    "num": 62,
+    "num": 65,
     "id": "COPEN14_184",
     "title": [
       {
@@ -3364,7 +3500,7 @@
     ]
   },
   {
-    "num": 63,
+    "num": 66,
     "id": "COPEN14_185",
     "title": [
       {
@@ -3414,7 +3550,7 @@
     ]
   },
   {
-    "num": 64,
+    "num": 67,
     "id": "COPEN14_186",
     "title": [
       {
@@ -3473,7 +3609,7 @@
     ]
   },
   {
-    "num": 65,
+    "num": 68,
     "id": "COPEN14_187",
     "title": [
       {
@@ -3539,7 +3675,7 @@
     ]
   },
   {
-    "num": 66,
+    "num": 69,
     "id": "COPEN14_188",
     "title": [
       {
@@ -3596,7 +3732,7 @@
     ]
   },
   {
-    "num": 67,
+    "num": 70,
     "id": "COPEN14_189",
     "title": [
       {
@@ -3653,7 +3789,7 @@
     ]
   },
   {
-    "num": 68,
+    "num": 71,
     "id": "COPEN14_190",
     "title": [
       {
@@ -3751,7 +3887,7 @@
     ]
   },
   {
-    "num": 69,
+    "num": 72,
     "id": "COPEN14_192",
     "title": [
       {
@@ -3831,7 +3967,7 @@
     ]
   },
   {
-    "num": 70,
+    "num": 73,
     "id": "COPEN14_193",
     "title": [
       {
@@ -3888,7 +4024,7 @@
     ]
   },
   {
-    "num": 71,
+    "num": 74,
     "id": "COPEN14_197",
     "title": [
       {
@@ -3993,7 +4129,7 @@
     ]
   },
   {
-    "num": 72,
+    "num": 75,
     "id": "COPEN14_199",
     "title": [
       {
@@ -4029,7 +4165,7 @@
     ]
   },
   {
-    "num": 73,
+    "num": 76,
     "id": "COPEN14_201",
     "title": [
       {
@@ -4088,7 +4224,66 @@
     ]
   },
   {
-    "num": 74,
+    "num": 77,
+    "id": "COPEN14_202",
+    "title": [
+      {
+        "text": "Investigation on Impact Strength of Sandwich Fiber Reinforced Composites Printed Using FDM Process"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Akash H Savaliya"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Rushil A Khandwala"
+      },
+      {
+        "tag": "sup",
+        "text": "b"
+      },
+      {
+        "text": ", Harshad D Patel"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Harshit K Dave"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Sardar Vallabhbhai National Institute of Technology Surat, India 395007"
+        }
+      ],
+      [
+        {
+          "tag": "sup",
+          "text": "b"
+        },
+        {
+          "text": " Department of Mechanical Engineering, R. V. College of Engineering, Bangalore, India 560059"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 78,
     "id": "COPEN14_203",
     "title": [
       {
@@ -4166,7 +4361,43 @@
     ]
   },
   {
-    "num": 75,
+    "num": 79,
+    "id": "COPEN14_204",
+    "title": [
+      {
+        "text": "Synthesis and Characterization of Graphene-Reinforced Titanium Alloy"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Sampada Somnath Ahirrao"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Rajesh Jankiram Chaudhari"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Vishwakarma Institute of Technology (VIT), Pune, Maharashtra, India"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 80,
     "id": "COPEN14_205",
     "title": [
       {
@@ -4216,7 +4447,7 @@
     ]
   },
   {
-    "num": 76,
+    "num": 81,
     "id": "COPEN14_206",
     "title": [
       {
@@ -4255,7 +4486,7 @@
     ]
   },
   {
-    "num": 77,
+    "num": 82,
     "id": "COPEN14_208",
     "title": [
       {
@@ -4314,7 +4545,7 @@
     ]
   },
   {
-    "num": 78,
+    "num": 83,
     "id": "COPEN14_209",
     "title": [
       {
@@ -4357,7 +4588,7 @@
     ]
   },
   {
-    "num": 79,
+    "num": 84,
     "id": "COPEN14_210",
     "title": [
       {
@@ -4446,7 +4677,7 @@
     ]
   },
   {
-    "num": 80,
+    "num": 85,
     "id": "COPEN14_211",
     "title": [
       {
@@ -4489,7 +4720,7 @@
     ]
   },
   {
-    "num": 81,
+    "num": 86,
     "id": "COPEN14_212",
     "title": [
       {
@@ -4525,7 +4756,28 @@
     ]
   },
   {
-    "num": 82,
+    "num": 87,
+    "id": "COPEN14_213",
+    "title": [
+      {
+        "text": "Solid-State Recycling of AA6101 Aluminum Alloy Scrap Through Friction Stir Extrusion: Effect of Tool Rotational Speed on Surface Roughness and Mechanical Properties"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Mukesh Kumar, Raju Prasad Mahto, Biranchi Narayan Sahoo, Rayasam Srilakshmi"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "text": "Department of Mechanical Engineering, Sardar Vallabhbhai National Institute of Technology Surat, India 395007"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 88,
     "id": "COPEN14_214",
     "title": [
       {
@@ -4568,7 +4820,7 @@
     ]
   },
   {
-    "num": 83,
+    "num": 89,
     "id": "COPEN14_215",
     "title": [
       {
@@ -4611,7 +4863,7 @@
     ]
   },
   {
-    "num": 84,
+    "num": 90,
     "id": "COPEN14_216",
     "title": [
       {
@@ -4661,7 +4913,7 @@
     ]
   },
   {
-    "num": 85,
+    "num": 91,
     "id": "COPEN14_217",
     "title": [
       {
@@ -4713,7 +4965,7 @@
     ]
   },
   {
-    "num": 86,
+    "num": 92,
     "id": "COPEN14_218",
     "title": [
       {
@@ -4795,7 +5047,7 @@
     ]
   },
   {
-    "num": 87,
+    "num": 93,
     "id": "COPEN14_219",
     "title": [
       {
@@ -4838,7 +5090,7 @@
     ]
   },
   {
-    "num": 88,
+    "num": 94,
     "id": "COPEN14_221",
     "title": [
       {
@@ -4881,7 +5133,57 @@
     ]
   },
   {
-    "num": 89,
+    "num": 95,
+    "id": "COPEN14_222",
+    "title": [
+      {
+        "text": "Experimental Investigation of Laser Ablation of Hard Tool Materials"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Jiya Chakraborty"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Atul Kumar Mishra"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Sasidhar Kondaraju"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Chetan"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " School of Mechanical Sciences, Indian Institute of Technology Bhubaneswar, Odisha, 752051, India"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 96,
     "id": "COPEN14_223",
     "title": [
       {
@@ -4970,7 +5272,7 @@
     ]
   },
   {
-    "num": 90,
+    "num": 97,
     "id": "COPEN14_224",
     "title": [
       {
@@ -5013,7 +5315,7 @@
     ]
   },
   {
-    "num": 91,
+    "num": 98,
     "id": "COPEN14_225",
     "title": [
       {
@@ -5070,7 +5372,7 @@
     ]
   },
   {
-    "num": 92,
+    "num": 99,
     "id": "COPEN14_229",
     "title": [
       {
@@ -5113,7 +5415,50 @@
     ]
   },
   {
-    "num": 93,
+    "num": 100,
+    "id": "COPEN14_230",
+    "title": [
+      {
+        "text": "QCW Laser-Welded Battery Interconnects Degradation Study under Formula Student Electric Car Acceleration Operating Cycles"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Rajesh Gorai"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Atharva Kasar"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Ramesh Singh"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Bombay, Mumbai, Maharashtra, India, 400076"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 101,
     "id": "COPEN14_231",
     "title": [
       {
@@ -5156,7 +5501,7 @@
     ]
   },
   {
-    "num": 94,
+    "num": 102,
     "id": "COPEN14_232",
     "title": [
       {
@@ -5229,7 +5574,7 @@
     ]
   },
   {
-    "num": 95,
+    "num": 103,
     "id": "COPEN14_234",
     "title": [
       {
@@ -5261,7 +5606,7 @@
     ]
   },
   {
-    "num": 96,
+    "num": 104,
     "id": "COPEN14_235",
     "title": [
       {
@@ -5297,7 +5642,7 @@
     ]
   },
   {
-    "num": 97,
+    "num": 105,
     "id": "COPEN14_236",
     "title": [
       {
@@ -5361,7 +5706,7 @@
     ]
   },
   {
-    "num": 98,
+    "num": 106,
     "id": "COPEN14_237",
     "title": [
       {
@@ -5413,7 +5758,7 @@
     ]
   },
   {
-    "num": 99,
+    "num": 107,
     "id": "COPEN14_239",
     "title": [
       {
@@ -5449,7 +5794,7 @@
     ]
   },
   {
-    "num": 100,
+    "num": 108,
     "id": "COPEN14_240",
     "title": [
       {
@@ -5499,7 +5844,7 @@
     ]
   },
   {
-    "num": 101,
+    "num": 109,
     "id": "COPEN14_241",
     "title": [
       {
@@ -5549,7 +5894,7 @@
     ]
   },
   {
-    "num": 102,
+    "num": 110,
     "id": "COPEN14_242",
     "title": [
       {
@@ -5586,7 +5931,7 @@
           "text": "a"
         },
         {
-          "text": " Department of Mechanical Engineering, Thapar Institute of Engineering and Technology, patiala, Punjab-147004"
+          "text": " Department of Mechanical Engineering, Thapar Institute of Engineering and Technology, Patiala, Punjab-147004"
         }
       ],
       [
@@ -5601,7 +5946,7 @@
     ]
   },
   {
-    "num": 103,
+    "num": 111,
     "id": "COPEN14_243",
     "title": [
       {
@@ -5653,7 +5998,7 @@
     ]
   },
   {
-    "num": 104,
+    "num": 112,
     "id": "COPEN14_245",
     "title": [
       {
@@ -5696,7 +6041,7 @@
     ]
   },
   {
-    "num": 105,
+    "num": 113,
     "id": "COPEN14_246",
     "title": [
       {
@@ -5748,7 +6093,7 @@
     ]
   },
   {
-    "num": 106,
+    "num": 114,
     "id": "COPEN14_247",
     "title": [
       {
@@ -5791,7 +6136,7 @@
     ]
   },
   {
-    "num": 107,
+    "num": 115,
     "id": "COPEN14_248",
     "title": [
       {
@@ -5841,7 +6186,7 @@
     ]
   },
   {
-    "num": 108,
+    "num": 116,
     "id": "COPEN14_249",
     "title": [
       {
@@ -5907,7 +6252,7 @@
     ]
   },
   {
-    "num": 109,
+    "num": 117,
     "id": "COPEN14_250",
     "title": [
       {
@@ -5943,7 +6288,7 @@
     ]
   },
   {
-    "num": 110,
+    "num": 118,
     "id": "COPEN14_251",
     "title": [
       {
@@ -6002,7 +6347,7 @@
     ]
   },
   {
-    "num": 111,
+    "num": 119,
     "id": "COPEN14_253",
     "title": [
       {
@@ -6045,7 +6390,7 @@
     ]
   },
   {
-    "num": 112,
+    "num": 120,
     "id": "COPEN14_255",
     "title": [
       {
@@ -6088,7 +6433,7 @@
     ]
   },
   {
-    "num": 113,
+    "num": 121,
     "id": "COPEN14_258",
     "title": [
       {
@@ -6124,7 +6469,7 @@
     ]
   },
   {
-    "num": 114,
+    "num": 122,
     "id": "COPEN14_259",
     "title": [
       {
@@ -6176,7 +6521,7 @@
     ]
   },
   {
-    "num": 115,
+    "num": 123,
     "id": "COPEN14_260",
     "title": [
       {
@@ -6228,7 +6573,7 @@
     ]
   },
   {
-    "num": 116,
+    "num": 124,
     "id": "COPEN14_264",
     "title": [
       {
@@ -6262,28 +6607,14 @@
       },
       {
         "tag": "sup",
-        "text": "a"
-      },
-      {
-        "text": ", "
-      },
-      {
-        "tag": "sup",
-        "text": "b"
+        "text": "a,b"
       },
       {
         "text": ", C. P. Paul"
       },
       {
         "tag": "sup",
-        "text": "a"
-      },
-      {
-        "text": ", "
-      },
-      {
-        "tag": "sup",
-        "text": "b"
+        "text": "a,b"
       }
     ],
     "affiliations": [
@@ -6308,7 +6639,7 @@
     ]
   },
   {
-    "num": 117,
+    "num": 125,
     "id": "COPEN14_267",
     "title": [
       {
@@ -6331,7 +6662,7 @@
         "text": "a"
       },
       {
-        "text": "and srinivasa rao M.S."
+        "text": " and Srinivasa Rao M.S."
       },
       {
         "tag": "sup",
@@ -6351,7 +6682,7 @@
     ]
   },
   {
-    "num": 118,
+    "num": 126,
     "id": "COPEN14_269",
     "title": [
       {
@@ -6410,7 +6741,7 @@
     ]
   },
   {
-    "num": 119,
+    "num": 127,
     "id": "COPEN14_270",
     "title": [
       {
@@ -6453,7 +6784,7 @@
     ]
   },
   {
-    "num": 120,
+    "num": 128,
     "id": "COPEN14_271",
     "title": [
       {
@@ -6521,7 +6852,7 @@
     ]
   },
   {
-    "num": 121,
+    "num": 129,
     "id": "COPEN14_272",
     "title": [
       {
@@ -6582,7 +6913,7 @@
     ]
   },
   {
-    "num": 122,
+    "num": 130,
     "id": "COPEN14_279",
     "title": [
       {
@@ -6632,7 +6963,7 @@
     ]
   },
   {
-    "num": 123,
+    "num": 131,
     "id": "COPEN14_280",
     "title": [
       {
@@ -6691,7 +7022,7 @@
     ]
   },
   {
-    "num": 124,
+    "num": 132,
     "id": "COPEN14_281",
     "title": [
       {
@@ -6750,7 +7081,7 @@
     ]
   },
   {
-    "num": 125,
+    "num": 133,
     "id": "COPEN14_285",
     "title": [
       {
@@ -6798,7 +7129,7 @@
         "text": "a"
       },
       {
-        "text": "Faculty of Manufacturing and Mechatronic Engineering Technology, Universiti Malaysia Pahang Al-Sultan Abdullah, 26600 Pekan, Pahang, Malaysia"
+        "text": " Faculty of Manufacturing and Mechatronic Engineering Technology, Universiti Malaysia Pahang Al-Sultan Abdullah, 26600 Pekan, Pahang, Malaysia"
       }
     ],
     "affiliations": [
@@ -6814,7 +7145,7 @@
     ]
   },
   {
-    "num": 126,
+    "num": 134,
     "id": "COPEN14_286",
     "title": [
       {
@@ -6857,7 +7188,66 @@
     ]
   },
   {
-    "num": 127,
+    "num": 135,
+    "id": "COPEN14_287",
+    "title": [
+      {
+        "text": "3D-Printed Pyrolytic Carbon Microlattices Functionalized with Pulse-Electrodeposited NiCo for Enhanced Hydrogen Evolution Reaction"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Divyansh Mittal"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Monsur Islam"
+      },
+      {
+        "tag": "sup",
+        "text": "b"
+      },
+      {
+        "text": ", Chandan Pandey"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Ankur Gupta"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Jodhpur, Rajasthan 342030, India"
+        }
+      ],
+      [
+        {
+          "tag": "sup",
+          "text": "b"
+        },
+        {
+          "text": " Mechanical Engineering Department, Universidad Politécnica de Madrid, c/ José Gutiérrez Abascal 2, 28006 Madrid, Spain"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 136,
     "id": "COPEN14_288",
     "title": [
       {
@@ -6909,7 +7299,7 @@
     ]
   },
   {
-    "num": 128,
+    "num": 137,
     "id": "COPEN14_289",
     "title": [
       {
@@ -6966,7 +7356,7 @@
     ]
   },
   {
-    "num": 129,
+    "num": 138,
     "id": "COPEN14_290",
     "title": [
       {
@@ -6982,7 +7372,7 @@
         "text": "d"
       },
       {
-        "text": "b, Franklin R. Johnb, Nilesh J Vasa"
+        "text": " b, Franklin R. Johnb, Nilesh J Vasa"
       },
       {
         "tag": "sup",
@@ -7011,7 +7401,7 @@
     ]
   },
   {
-    "num": 130,
+    "num": 139,
     "id": "COPEN14_291",
     "title": [
       {
@@ -7086,7 +7476,7 @@
     ]
   },
   {
-    "num": 131,
+    "num": 140,
     "id": "COPEN14_292",
     "title": [
       {
@@ -7122,7 +7512,7 @@
     ]
   },
   {
-    "num": 132,
+    "num": 141,
     "id": "COPEN14_293",
     "title": [
       {
@@ -7165,7 +7555,7 @@
     ]
   },
   {
-    "num": 133,
+    "num": 142,
     "id": "COPEN14_294",
     "title": [
       {
@@ -7231,7 +7621,7 @@
     ]
   },
   {
-    "num": 134,
+    "num": 143,
     "id": "COPEN14_297",
     "title": [
       {
@@ -7295,7 +7685,7 @@
     ]
   },
   {
-    "num": 135,
+    "num": 144,
     "id": "COPEN14_298",
     "title": [
       {
@@ -7345,7 +7735,7 @@
     ]
   },
   {
-    "num": 136,
+    "num": 145,
     "id": "COPEN14_300",
     "title": [
       {
@@ -7427,7 +7817,7 @@
     ]
   },
   {
-    "num": 137,
+    "num": 146,
     "id": "COPEN14_302",
     "title": [
       {
@@ -7472,7 +7862,7 @@
     ]
   },
   {
-    "num": 138,
+    "num": 147,
     "id": "COPEN14_303",
     "title": [
       {
@@ -7515,7 +7905,7 @@
     ]
   },
   {
-    "num": 139,
+    "num": 148,
     "id": "COPEN14_304",
     "title": [
       {
@@ -7581,7 +7971,7 @@
     ]
   },
   {
-    "num": 140,
+    "num": 149,
     "id": "COPEN14_305",
     "title": [
       {
@@ -7631,7 +8021,7 @@
     ]
   },
   {
-    "num": 141,
+    "num": 150,
     "id": "COPEN14_306",
     "title": [
       {
@@ -7674,7 +8064,7 @@
     ]
   },
   {
-    "num": 142,
+    "num": 151,
     "id": "COPEN14_310",
     "title": [
       {
@@ -7715,7 +8105,7 @@
     ]
   },
   {
-    "num": 143,
+    "num": 152,
     "id": "COPEN14_311",
     "title": [
       {
@@ -7767,7 +8157,7 @@
     ]
   },
   {
-    "num": 144,
+    "num": 153,
     "id": "COPEN14_313",
     "title": [
       {
@@ -7819,7 +8209,7 @@
     ]
   },
   {
-    "num": 145,
+    "num": 154,
     "id": "COPEN14_314",
     "title": [
       {
@@ -7849,7 +8239,7 @@
         "text": "c"
       },
       {
-        "text": "and Subhas Chandra Mondal"
+        "text": " and Subhas Chandra Mondal"
       },
       {
         "tag": "sup",
@@ -7887,7 +8277,7 @@
     ]
   },
   {
-    "num": 146,
+    "num": 155,
     "id": "COPEN14_316",
     "title": [
       {
@@ -7944,7 +8334,7 @@
     ]
   },
   {
-    "num": 147,
+    "num": 156,
     "id": "COPEN14_318",
     "title": [
       {
@@ -7980,7 +8370,7 @@
     ]
   },
   {
-    "num": 148,
+    "num": 157,
     "id": "COPEN14_320",
     "title": [
       {
@@ -8039,7 +8429,7 @@
     ]
   },
   {
-    "num": 149,
+    "num": 158,
     "id": "COPEN14_321",
     "title": [
       {
@@ -8089,7 +8479,7 @@
     ]
   },
   {
-    "num": 150,
+    "num": 159,
     "id": "COPEN14_322",
     "title": [
       {
@@ -8146,7 +8536,7 @@
     ]
   },
   {
-    "num": 151,
+    "num": 160,
     "id": "COPEN14_323",
     "title": [
       {
@@ -8198,7 +8588,7 @@
     ]
   },
   {
-    "num": 152,
+    "num": 161,
     "id": "COPEN14_324",
     "title": [
       {
@@ -8248,7 +8638,7 @@
     ]
   },
   {
-    "num": 153,
+    "num": 162,
     "id": "COPEN14_325",
     "title": [
       {
@@ -8291,7 +8681,7 @@
     ]
   },
   {
-    "num": 154,
+    "num": 163,
     "id": "COPEN14_328",
     "title": [
       {
@@ -8327,7 +8717,7 @@
     ]
   },
   {
-    "num": 155,
+    "num": 164,
     "id": "COPEN14_330",
     "title": [
       {
@@ -8379,7 +8769,7 @@
     ]
   },
   {
-    "num": 156,
+    "num": 165,
     "id": "COPEN14_331",
     "title": [
       {
@@ -8431,7 +8821,7 @@
     ]
   },
   {
-    "num": 157,
+    "num": 166,
     "id": "COPEN14_336",
     "title": [
       {
@@ -8467,7 +8857,7 @@
     ]
   },
   {
-    "num": 158,
+    "num": 167,
     "id": "COPEN14_338",
     "title": [
       {
@@ -8503,7 +8893,7 @@
     ]
   },
   {
-    "num": 159,
+    "num": 168,
     "id": "COPEN14_339",
     "title": [
       {
@@ -8539,7 +8929,7 @@
     ]
   },
   {
-    "num": 160,
+    "num": 169,
     "id": "COPEN14_340",
     "title": [
       {
@@ -8598,7 +8988,7 @@
     ]
   },
   {
-    "num": 161,
+    "num": 170,
     "id": "COPEN14_341",
     "title": [
       {
@@ -8648,7 +9038,7 @@
     ]
   },
   {
-    "num": 162,
+    "num": 171,
     "id": "COPEN14_343",
     "title": [
       {
@@ -8691,7 +9081,7 @@
     ]
   },
   {
-    "num": 163,
+    "num": 172,
     "id": "COPEN14_344",
     "title": [
       {
@@ -8741,7 +9131,7 @@
     ]
   },
   {
-    "num": 164,
+    "num": 173,
     "id": "COPEN14_345",
     "title": [
       {
@@ -8784,7 +9174,50 @@
     ]
   },
   {
-    "num": 165,
+    "num": 174,
+    "id": "COPEN14_348",
+    "title": [
+      {
+        "text": "Effect of Different Susceptors on Sintering of Aluminum Alloy Through Microwave Hybrid Heating: A 3D Simulation Study"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Shahzeb Qamar"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Vishal Mishra"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Siddharth Tamang"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology Kharagpur, India 721302"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 175,
     "id": "COPEN14_349",
     "title": [
       {
@@ -8836,7 +9269,7 @@
     ]
   },
   {
-    "num": 166,
+    "num": 176,
     "id": "COPEN14_350",
     "title": [
       {
@@ -8879,7 +9312,7 @@
     ]
   },
   {
-    "num": 167,
+    "num": 177,
     "id": "COPEN14_352",
     "title": [
       {
@@ -8925,7 +9358,7 @@
           "text": "b"
         },
         {
-          "text": " Department of Mechanical Engineering, College of Engineering, wasit university, Iraq"
+          "text": " Department of Mechanical Engineering, College of Engineering, Wasit University, Iraq"
         }
       ],
       [
@@ -8934,13 +9367,65 @@
           "text": "c"
         },
         {
-          "text": " Research Scholar : NIT Patna"
+          "text": " Research Scholar: NIT Patna"
         }
       ]
     ]
   },
   {
-    "num": 168,
+    "num": 178,
+    "id": "COPEN14_355",
+    "title": [
+      {
+        "text": "Substrate-Driven Hydrothermal Synthesis of Zinc Oxide Nanostructures and the Effect of Precursor Solution Concentration"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Abhipsa Kar"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Vivek Bajpai"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Vijay Kumar Sutrakar"
+      },
+      {
+        "tag": "sup",
+        "text": "b"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Indian Institute of Technology (ISM), Dhanbad, India 826004"
+        }
+      ],
+      [
+        {
+          "tag": "sup",
+          "text": "b"
+        },
+        {
+          "text": " Aeronautical Development Establishment, Defence Research and Development Organization, Bangalore, India 560075"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 179,
     "id": "COPEN14_356",
     "title": [
       {
@@ -8992,7 +9477,7 @@
     ]
   },
   {
-    "num": 169,
+    "num": 180,
     "id": "COPEN14_357",
     "title": [
       {
@@ -9042,7 +9527,7 @@
     ]
   },
   {
-    "num": 170,
+    "num": 181,
     "id": "COPEN14_358",
     "title": [
       {
@@ -9099,7 +9584,7 @@
     ]
   },
   {
-    "num": 171,
+    "num": 182,
     "id": "COPEN14_359",
     "title": [
       {
@@ -9142,7 +9627,7 @@
     ]
   },
   {
-    "num": 172,
+    "num": 183,
     "id": "COPEN14_360",
     "title": [
       {
@@ -9206,7 +9691,7 @@
     ]
   },
   {
-    "num": 173,
+    "num": 184,
     "id": "COPEN14_361",
     "title": [
       {
@@ -9249,7 +9734,7 @@
     ]
   },
   {
-    "num": 174,
+    "num": 185,
     "id": "COPEN14_363",
     "title": [
       {
@@ -9292,7 +9777,7 @@
     ]
   },
   {
-    "num": 175,
+    "num": 186,
     "id": "COPEN14_365",
     "title": [
       {
@@ -9335,7 +9820,7 @@
     ]
   },
   {
-    "num": 176,
+    "num": 187,
     "id": "COPEN14_366",
     "title": [
       {
@@ -9385,7 +9870,7 @@
     ]
   },
   {
-    "num": 177,
+    "num": 188,
     "id": "COPEN14_367",
     "title": [
       {
@@ -9446,7 +9931,7 @@
     ]
   },
   {
-    "num": 178,
+    "num": 189,
     "id": "COPEN14_368",
     "title": [
       {
@@ -9482,7 +9967,7 @@
     ]
   },
   {
-    "num": 179,
+    "num": 190,
     "id": "COPEN14_369",
     "title": [
       {
@@ -9541,7 +10026,7 @@
     ]
   },
   {
-    "num": 180,
+    "num": 191,
     "id": "COPEN14_370",
     "title": [
       {
@@ -9570,7 +10055,7 @@
     ]
   },
   {
-    "num": 181,
+    "num": 192,
     "id": "COPEN14_371",
     "title": [
       {
@@ -9645,7 +10130,7 @@
     ]
   },
   {
-    "num": 182,
+    "num": 193,
     "id": "COPEN14_373",
     "title": [
       {
@@ -9704,7 +10189,7 @@
     ]
   },
   {
-    "num": 183,
+    "num": 194,
     "id": "COPEN14_374",
     "title": [
       {
@@ -9756,7 +10241,7 @@
     ]
   },
   {
-    "num": 184,
+    "num": 195,
     "id": "COPEN14_375",
     "title": [
       {
@@ -9792,7 +10277,7 @@
     ]
   },
   {
-    "num": 185,
+    "num": 196,
     "id": "COPEN14_376",
     "title": [
       {
@@ -9828,7 +10313,7 @@
     ]
   },
   {
-    "num": 186,
+    "num": 197,
     "id": "COPEN14_377",
     "title": [
       {
@@ -9871,7 +10356,7 @@
     ]
   },
   {
-    "num": 187,
+    "num": 198,
     "id": "COPEN14_378",
     "title": [
       {
@@ -9930,7 +10415,7 @@
     ]
   },
   {
-    "num": 188,
+    "num": 199,
     "id": "COPEN14_379",
     "title": [
       {
@@ -9966,7 +10451,7 @@
     ]
   },
   {
-    "num": 189,
+    "num": 200,
     "id": "COPEN14_381",
     "title": [
       {
@@ -10025,7 +10510,7 @@
     ]
   },
   {
-    "num": 190,
+    "num": 201,
     "id": "COPEN14_382",
     "title": [
       {
@@ -10075,7 +10560,7 @@
     ]
   },
   {
-    "num": 191,
+    "num": 202,
     "id": "COPEN14_383",
     "title": [
       {
@@ -10146,7 +10631,7 @@
     ]
   },
   {
-    "num": 192,
+    "num": 203,
     "id": "COPEN14_385",
     "title": [
       {
@@ -10182,7 +10667,7 @@
     ]
   },
   {
-    "num": 193,
+    "num": 204,
     "id": "COPEN14_386",
     "title": [
       {
@@ -10225,7 +10710,7 @@
     ]
   },
   {
-    "num": 194,
+    "num": 205,
     "id": "COPEN14_387",
     "title": [
       {
@@ -10261,7 +10746,7 @@
     ]
   },
   {
-    "num": 195,
+    "num": 206,
     "id": "COPEN14_388",
     "title": [
       {
@@ -10314,7 +10799,7 @@
     ]
   },
   {
-    "num": 196,
+    "num": 207,
     "id": "COPEN14_389",
     "title": [
       {
@@ -10350,7 +10835,7 @@
     ]
   },
   {
-    "num": 197,
+    "num": 208,
     "id": "COPEN14_390",
     "title": [
       {
@@ -10441,7 +10926,7 @@
     ]
   },
   {
-    "num": 198,
+    "num": 209,
     "id": "COPEN14_391",
     "title": [
       {
@@ -10491,7 +10976,7 @@
     ]
   },
   {
-    "num": 199,
+    "num": 210,
     "id": "COPEN14_392",
     "title": [
       {
@@ -10541,7 +11026,7 @@
     ]
   },
   {
-    "num": 200,
+    "num": 211,
     "id": "COPEN14_393",
     "title": [
       {
@@ -10577,7 +11062,7 @@
     ]
   },
   {
-    "num": 201,
+    "num": 212,
     "id": "COPEN14_394",
     "title": [
       {
@@ -10629,7 +11114,7 @@
     ]
   },
   {
-    "num": 202,
+    "num": 213,
     "id": "COPEN14_395",
     "title": [
       {
@@ -10695,7 +11180,7 @@
     ]
   },
   {
-    "num": 203,
+    "num": 214,
     "id": "COPEN14_396",
     "title": [
       {
@@ -10745,7 +11230,7 @@
     ]
   },
   {
-    "num": 204,
+    "num": 215,
     "id": "COPEN14_398",
     "title": [
       {
@@ -10795,7 +11280,7 @@
     ]
   },
   {
-    "num": 205,
+    "num": 216,
     "id": "COPEN14_399",
     "title": [
       {
@@ -10845,7 +11330,7 @@
     ]
   },
   {
-    "num": 206,
+    "num": 217,
     "id": "COPEN14_400",
     "title": [
       {
@@ -10904,7 +11389,7 @@
     ]
   },
   {
-    "num": 207,
+    "num": 218,
     "id": "COPEN14_401",
     "title": [
       {
@@ -10956,7 +11441,7 @@
     ]
   },
   {
-    "num": 208,
+    "num": 219,
     "id": "COPEN14_402",
     "title": [
       {
@@ -10992,7 +11477,7 @@
     ]
   },
   {
-    "num": 209,
+    "num": 220,
     "id": "COPEN14_406",
     "title": [
       {
@@ -11060,7 +11545,7 @@
     ]
   },
   {
-    "num": 210,
+    "num": 221,
     "id": "COPEN14_407",
     "title": [
       {
@@ -11112,7 +11597,7 @@
     ]
   },
   {
-    "num": 211,
+    "num": 222,
     "id": "COPEN14_408",
     "title": [
       {
@@ -11176,7 +11661,50 @@
     ]
   },
   {
-    "num": 212,
+    "num": 223,
+    "id": "COPEN14_409",
+    "title": [
+      {
+        "text": "A Review on Surface Engineering for Hydrogen-Resistant Pipeline Steel Welds: From Barrier Coatings to Oxide-Assisted Microstructure Modification"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Ankita Maheshwari"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": ", Yashwant Koli"
+      },
+      {
+        "tag": "sup",
+        "text": "b"
+      },
+      {
+        "text": ", Jinesh Kumar Jain"
+      },
+      {
+        "tag": "sup",
+        "text": "c"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a,b,c"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Malaviya National Institute of Technology Jaipur, India 302017"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 224,
     "id": "COPEN14_411",
     "title": [
       {
@@ -11219,7 +11747,7 @@
     ]
   },
   {
-    "num": 213,
+    "num": 225,
     "id": "COPEN14_413",
     "title": [
       {
@@ -11248,7 +11776,7 @@
     ]
   },
   {
-    "num": 214,
+    "num": 226,
     "id": "COPEN14_414",
     "title": [
       {
@@ -11300,7 +11828,7 @@
     ]
   },
   {
-    "num": 215,
+    "num": 227,
     "id": "COPEN14_415",
     "title": [
       {
@@ -11343,7 +11871,7 @@
     ]
   },
   {
-    "num": 216,
+    "num": 228,
     "id": "COPEN14_417",
     "title": [
       {
@@ -11395,7 +11923,7 @@
     ]
   },
   {
-    "num": 217,
+    "num": 229,
     "id": "COPEN14_418",
     "title": [
       {
@@ -11431,7 +11959,7 @@
     ]
   },
   {
-    "num": 218,
+    "num": 230,
     "id": "COPEN14_420",
     "title": [
       {
@@ -11488,7 +12016,7 @@
     ]
   },
   {
-    "num": 219,
+    "num": 231,
     "id": "COPEN14_421",
     "title": [
       {
@@ -11524,7 +12052,7 @@
     ]
   },
   {
-    "num": 220,
+    "num": 232,
     "id": "COPEN14_423",
     "title": [
       {
@@ -11576,7 +12104,7 @@
     ]
   },
   {
-    "num": 221,
+    "num": 233,
     "id": "COPEN14_426",
     "title": [
       {
@@ -11612,7 +12140,7 @@
     ]
   },
   {
-    "num": 222,
+    "num": 234,
     "id": "COPEN14_427",
     "title": [
       {
@@ -11648,7 +12176,43 @@
     ]
   },
   {
-    "num": 223,
+    "num": 235,
+    "id": "COPEN14_428",
+    "title": [
+      {
+        "text": "Design and Analysis of Draft Gear RF-361 Used in Indian Railways for Periodic Overhauling"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Deepak Prajapat"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      },
+      {
+        "text": " and Emarti Kumari"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering, MBM University, Jodhpur, India 342011"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 236,
     "id": "COPEN14_431",
     "title": [
       {
@@ -11705,7 +12269,7 @@
     ]
   },
   {
-    "num": 224,
+    "num": 237,
     "id": "COPEN14_432",
     "title": [
       {
@@ -11741,7 +12305,7 @@
     ]
   },
   {
-    "num": 225,
+    "num": 238,
     "id": "COPEN14_433",
     "title": [
       {
@@ -11778,7 +12342,7 @@
         "text": "a"
       },
       {
-        "text": "and Vineeth P. Ramachandran"
+        "text": " and Vineeth P. Ramachandran"
       },
       {
         "tag": "sup",
@@ -11807,7 +12371,7 @@
     ]
   },
   {
-    "num": 226,
+    "num": 239,
     "id": "COPEN14_434",
     "title": [
       {
@@ -11850,7 +12414,7 @@
     ]
   },
   {
-    "num": 227,
+    "num": 240,
     "id": "COPEN14_436",
     "title": [
       {
@@ -11907,7 +12471,7 @@
     ]
   },
   {
-    "num": 228,
+    "num": 241,
     "id": "COPEN14_437",
     "title": [
       {
@@ -11957,7 +12521,7 @@
     ]
   },
   {
-    "num": 229,
+    "num": 242,
     "id": "COPEN14_438",
     "title": [
       {
@@ -12009,7 +12573,7 @@
     ]
   },
   {
-    "num": 230,
+    "num": 243,
     "id": "COPEN14_439",
     "title": [
       {
@@ -12082,7 +12646,7 @@
     ]
   },
   {
-    "num": 231,
+    "num": 244,
     "id": "COPEN14_440",
     "title": [
       {
@@ -12118,7 +12682,7 @@
     ]
   },
   {
-    "num": 232,
+    "num": 245,
     "id": "COPEN14_441",
     "title": [
       {
@@ -12175,7 +12739,7 @@
     ]
   },
   {
-    "num": 233,
+    "num": 246,
     "id": "COPEN14_442",
     "title": [
       {
@@ -12218,7 +12782,75 @@
     ]
   },
   {
-    "num": 234,
+    "num": 247,
+    "id": "COPEN14_443",
+    "title": [
+      {
+        "text": "Development of Zr/ZrN Multilayer Thin Films for Enhanced Mechanical Properties by DC Magnetron Sputtering"
+      }
+    ],
+    "authors": [
+      {
+        "text": "Aakanksha Jain"
+      },
+      {
+        "tag": "sup",
+        "text": "a,c"
+      },
+      {
+        "text": ", Nav Rattan"
+      },
+      {
+        "tag": "sup",
+        "text": "b"
+      },
+      {
+        "text": ", Ramesh Chandra"
+      },
+      {
+        "tag": "sup",
+        "text": "c"
+      },
+      {
+        "text": ", Rahul S. Mulik"
+      },
+      {
+        "tag": "sup",
+        "text": "a"
+      }
+    ],
+    "affiliations": [
+      [
+        {
+          "tag": "sup",
+          "text": "a"
+        },
+        {
+          "text": " Department of Mechanical Engineering and Industrial Engineering, Indian Institute of Technology, Roorkee, India 247667"
+        }
+      ],
+      [
+        {
+          "tag": "sup",
+          "text": "b"
+        },
+        {
+          "text": " Department of Mechanical Engineering, Galgotias University, Greater Noida, UP, 203210, India"
+        }
+      ],
+      [
+        {
+          "tag": "sup",
+          "text": "c"
+        },
+        {
+          "text": " Thin Film Lab, Institute Instrumentation Centre, Indian Institute of Technology, Roorkee, India 247667"
+        }
+      ]
+    ]
+  },
+  {
+    "num": 248,
     "id": "COPEN14_444",
     "title": [
       {

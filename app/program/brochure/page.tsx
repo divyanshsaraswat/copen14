@@ -4,6 +4,7 @@ import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { Card, CardContent } from "@/components/ui/card"
+import acceptedPapers from "@/lib/accepted-papers.json"
 import {
   ArrowRight,
   BookOpen,
@@ -56,7 +57,7 @@ export default function ProgramBrochurePage() {
             </div>
             <div className="flex items-center gap-1.5 bg-black/20 px-3 py-1.5 rounded-full border border-white/10">
               <Layers className="w-4 h-4 text-sky-400" />
-              <span>234 Accepted Papers • 7 Parallel Tracks</span>
+              <span>{acceptedPapers.length} Accepted Papers • 7 Parallel Tracks</span>
             </div>
           </div>
         </div>
@@ -193,7 +194,7 @@ export default function ProgramBrochurePage() {
                   <Users className="w-5 h-5" />
                 </div>
                 <div>
-                  <div className="text-lg font-bold text-foreground">234 Papers</div>
+                  <div className="text-lg font-bold text-foreground">{acceptedPapers.length} Papers</div>
                   <div className="text-xs text-muted-foreground">Accepted for COPEN 14</div>
                 </div>
               </CardContent>

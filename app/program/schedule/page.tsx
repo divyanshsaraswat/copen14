@@ -4,6 +4,7 @@ import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { Card, CardContent } from "@/components/ui/card"
+import acceptedPapers from "@/lib/accepted-papers.json"
 import {
   Award,
   Calendar,
@@ -72,7 +73,7 @@ export default function ProgramSchedulePage() {
                   <span>COPEN 14 · Accepted Papers</span>
                 </div>
                 <h2 className="text-base sm:text-lg font-bold text-foreground">
-                  Tentative List of Accepted Papers for Presentation (234 Papers)
+                  Tentative List of Accepted Papers for Presentation ({acceptedPapers.length} Papers)
                 </h2>
                 <p className="text-xs sm:text-sm text-muted-foreground">
                   Verify your Paper ID in the tentative list of accepted papers for presentation.
