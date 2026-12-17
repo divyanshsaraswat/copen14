@@ -64,14 +64,14 @@ const SCHEDULE_DATA: DayScheduleData[] = [
       { time: "8:00 AM – 9:00 AM", title: "BREAKFAST", category: "meal" },
       {
         time: "9:00 AM – 11:00 AM",
-        title: "INAUGURAL FUNCTION",
+        title: "INAUGURAL FUNCTION – A.P.J. Abdul Kalam Hall, VLTC",
         subtitle: "Prof. Suhas S. Joshi, Director, IIT Indore – Guest of Honour",
         category: "ceremony",
       },
       { time: "11:00 AM – 11:30 AM", title: "HIGH TEA + PHOTO SESSION", category: "meal" },
       {
         time: "11:30 AM – 1:00 PM",
-        title: "KEYNOTE SESSION 1",
+        title: "KEYNOTE SESSION 1 – A.P.J. Abdul Kalam Hall, VLTC",
         category: "keynote",
         talks: [
           {
@@ -98,19 +98,19 @@ const SCHEDULE_DATA: DayScheduleData[] = [
       { time: "1:00 PM – 2:00 PM", title: "LUNCH and EXHIBITION VISIT", category: "meal" },
       {
         time: "2:00 PM – 2:40 PM",
-        title: "INVITED SESSION 1 (Parallel)",
+        title: "INVITED SESSION 1 (Parallel) – VLTC-L104 & VLTC-L106",
         category: "invited",
         parallelRows: [
           {
             subTime: "2:00 PM – 2:20 PM",
             left: {
-              label: "Invited Talk 1:",
+              label: "Invited Talk 1 (VLTC-L104):",
               speaker: "Prof. Aravindan S",
               affiliation: "IIT Delhi",
               topic: "Microwave Processing of Advanced Materials",
             },
             right: {
-              label: "Invited Talk 3:",
+              label: "Invited Talk 3 (VLTC-L106):",
               speaker: "Prof. J. Ramkumar",
               affiliation: "IIT Kanpur",
               topic: "Teleoperating Dentistry: A Design-Driven Engineering Approach",
@@ -119,13 +119,13 @@ const SCHEDULE_DATA: DayScheduleData[] = [
           {
             subTime: "2:20 PM – 2:40 PM",
             left: {
-              label: "Invited Talk 2:",
+              label: "Invited Talk 2 (VLTC-L104):",
               speaker: "Prof. G. L. Samuel",
               affiliation: "IIT Madras",
               topic: "Smart Manufacturing and Metrology",
             },
             right: {
-              label: "Invited Talk 4:",
+              label: "Invited Talk 4 (VLTC-L106):",
               speaker: "Prof. Ramesh Singh",
               affiliation: "IIT Bombay",
               topic: "Interdisciplinary Research in Engineering for Solving Industrial Problems",
@@ -169,7 +169,7 @@ const SCHEDULE_DATA: DayScheduleData[] = [
       { time: "8:00 AM – 9:00 AM", title: "BREAKFAST", category: "meal" },
       {
         time: "9:00 AM – 10:00 AM",
-        title: "KEYNOTE TALKS",
+        title: "KEYNOTE SESSION 2 – A.P.J. Abdul Kalam Hall, VLTC",
         category: "keynote",
         talks: [
           {
@@ -188,19 +188,19 @@ const SCHEDULE_DATA: DayScheduleData[] = [
       },
       {
         time: "10:00 AM – 10:20 AM",
-        title: "INVITED SESSION 2 (Parallel)",
+        title: "INVITED SESSION 2 (Parallel) – VLTC-L104 & VLTC-L106",
         category: "invited",
         parallelRows: [
           {
             left: {
-              label: "Invited Talk 5:",
+              label: "Invited Talk 5 (VLTC-L104):",
               speaker: "Prof. Alakesh Manna",
               affiliation: "PEC Chandigarh",
               topic:
                 "Advance Materials and Fabrication of Bioabsorbable Cardiovascular Stent Minitube on Developed Setup",
             },
             right: {
-              label: "Invited Talk 6:",
+              label: "Invited Talk 6 (VLTC-L106):",
               speaker: "Prof. Chuan-Pu Liu",
               affiliation: "National Cheng Kung University, Taiwan",
               topic:
@@ -210,7 +210,7 @@ const SCHEDULE_DATA: DayScheduleData[] = [
         ],
       },
       {
-        time: "10:20 AM – 11:40 AM",
+        time: "10:20 AM – 12:00 Noon",
         title: "ORAL PRESENTATION SESSIONS – 7 Parallel Technical Tracks",
         category: "oral",
         subTracks: [
@@ -223,10 +223,10 @@ const SCHEDULE_DATA: DayScheduleData[] = [
           "Session-14",
         ],
       },
-      { time: "11:40 AM – 12:00 Noon", title: "TEA BREAK", category: "meal" },
+      { time: "12:00 Noon – 12:15 PM", title: "TEA BREAK", category: "meal" },
       {
-        time: "12:00 Noon – 1:00 PM",
-        title: "KEYNOTE TALKS",
+        time: "12:15 PM – 1:15 PM",
+        title: "KEYNOTE SESSION 3 – A.P.J. Abdul Kalam Hall, VLTC",
         category: "keynote",
         talks: [
           {
@@ -237,28 +237,28 @@ const SCHEDULE_DATA: DayScheduleData[] = [
           },
           {
             label: "Keynote Talk 7:",
-            speaker: "Dr. Ramesh Babu",
+            speaker: "Prof. Ramesh Babu",
             affiliation: "IIT Madras",
             topic: "Transformation Approaches towards Realising Precision Manufacturing Technologies",
           },
         ],
       },
-      { time: "1:00 PM – 2:00 PM", title: "LUNCH", category: "meal" },
+      { time: "1:15 PM – 2:15 PM", title: "LUNCH", category: "meal" },
       {
-        time: "2:00 PM – 2:40 PM",
-        title: "INVITED SESSION 3 (Parallel)",
+        time: "2:15 PM – 2:55 PM",
+        title: "INVITED SESSION 3 (Parallel) – VLTC-L104 & VLTC-L106",
         category: "invited",
         parallelRows: [
           {
             left: {
-              label: "Invited Talk 7:",
+              label: "Invited Talk 7 (2:15–2:35 PM, VLTC-L104):",
               speaker: "Prof. Akshay Dvivedi",
               affiliation: "IIT Roorkee",
               topic:
                 "Architecting a Precision Manufacturing Innovation Ecosystem in Academia: Experiential Learning from Lab Bench to Shop Floor",
             },
             right: {
-              label: "Invited Talk 9:",
+              label: "Invited Talk 9 (2:15–2:35 PM, VLTC-L106):",
               speaker: "Prof. I. A. Palani",
               affiliation: "IIT Indore",
               topic:
@@ -267,14 +267,14 @@ const SCHEDULE_DATA: DayScheduleData[] = [
           },
           {
             left: {
-              label: "Invited Talk 8:",
+              label: "Invited Talk 8 (2:35–2:55 PM, VLTC-L104):",
               speaker: "Dr. Rakesh Kumar Bhardwaj",
               affiliation: "Scientist G and Group Director (MD&EG), DRDO",
               topic:
                 "Micro and Nano Fabrication of Electromechanical Components for Defence Applications",
             },
             right: {
-              label: "Invited Talk 10:",
+              label: "Invited Talk 10 (2:35–2:55 PM, VLTC-L106):",
               speaker: "Prof. Tetjana Tomášková",
               affiliation: "University of West Bohemia, Czech Republic",
               topic:
@@ -284,7 +284,7 @@ const SCHEDULE_DATA: DayScheduleData[] = [
         ],
       },
       {
-        time: "2:40 PM – 5:00 PM",
+        time: "2:55 PM – 4:45 PM",
         title: "ORAL PRESENTATION SESSIONS – 7 Parallel Technical Tracks",
         category: "oral",
         subTracks: [
@@ -311,12 +311,12 @@ const SCHEDULE_DATA: DayScheduleData[] = [
       { time: "8:00 AM – 9:00 AM", title: "BREAKFAST", category: "meal" },
       {
         time: "9:00 AM – 10:00 AM",
-        title: "KEYNOTE TALKS",
+        title: "KEYNOTE SESSION 4 – A.P.J. Abdul Kalam Hall, VLTC",
         category: "keynote",
         talks: [
           {
             label: "Keynote Talk 8:",
-            speaker: "Dr. Manish Paliwal",
+            speaker: "Prof. Manish Paliwal",
             affiliation: "The College of New Jersey, USA",
             topic:
               "Why Joint Replacements Fail: Interactions Among Design, Materials, and Mechanics",
@@ -332,11 +332,11 @@ const SCHEDULE_DATA: DayScheduleData[] = [
       },
       {
         time: "10:00 AM – 10:20 AM",
-        title: "INVITED SESSION 4",
+        title: "INVITED SESSION 4 – VLTC-L104",
         category: "invited",
         talks: [
           {
-            label: "Invited Talk 11:",
+            label: "Invited Talk 11 (VLTC-L104):",
             speaker: "Mr. Mayank Patel",
             affiliation: "CMTI Bangalore",
             topic:
