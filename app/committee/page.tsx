@@ -29,9 +29,11 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
 function ProfileCard({
   person,
   center = false,
+  className = "",
 }: {
   person: Person;
   center?: boolean;
+  className?: string;
 }) {
   const hasImage = Boolean(person.image);
 
@@ -39,7 +41,7 @@ function ProfileCard({
     <div
       className={`${
         center ? "mx-auto" : ""
-      } max-w-md text-center rounded-lg border bg-background p-6 shadow-sm`}
+      } max-w-md w-full text-center rounded-lg border bg-background p-6 shadow-sm ${className}`}
     >
       {/* Image (only if exists) */}
       {hasImage && (
@@ -134,14 +136,24 @@ export default function CommitteePage() {
     profileUrl: "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2050631&reg=48&lang=2",
   };
 
-  const guestOfHonor: Person = {
-    name: "Sh. Manoj Jain",
-    role: "Guest of Honor",
-    title: "Chairman & Managing Director",
-    affiliation: "Bharat Electronics Limited (BEL)",
-    image: "/images/speakers/manojjain.jpg",
-    profileUrl: "https://www.belop-india.in/mr_manoj_jain.html",
-  };
+  const guestsOfHonor: Person[] = [
+    {
+      name: "Sh. Manoj Jain",
+      role: "Guest of Honor",
+      title: "Chairman & Managing Director",
+      affiliation: "Bharat Electronics Limited (BEL)",
+      image: "/images/speakers/manojjain.jpg",
+      profileUrl: "https://www.belop-india.in/mr_manoj_jain.html",
+    },
+    {
+      name: "Prof. Suhas S. Joshi",
+      role: "Guest of Honor",
+      title: "Director",
+      affiliation: "IIT Indore, India",
+      image: "/images/speakers/suhassjoshi.png",
+      profileUrl: "https://vidwan.inflibnet.ac.in/profile/11209",
+    },
+  ];
 
   // Advisory Committee
   const advisoryChair: Person = {
@@ -514,18 +526,22 @@ export default function CommitteePage() {
           {/* Inaugural Session */}
           <div className="mb-14 border-b pb-12">
             <SectionTitle>Inaugural Session</SectionTitle>
-            <div className="grid md:grid-cols-2 gap-8">
-              <div>
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 items-stretch">
+              <div className="flex flex-col">
                 <h3 className="text-center text-xl md:text-2xl font-serif font-bold text-primary mb-4">
                   Chief Guest
                 </h3>
-                <ProfileCard person={chiefGuest} center />
+                <ProfileCard person={chiefGuest} center className="flex-1" />
               </div>
-              <div>
+              <div className="lg:col-span-2 flex flex-col">
                 <h3 className="text-center text-xl md:text-2xl font-serif font-bold text-primary mb-4">
                   Guest of Honor
                 </h3>
-                <ProfileCard person={guestOfHonor} center />
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 flex-1">
+                  {guestsOfHonor.map((guest) => (
+                    <ProfileCard key={guest.name} person={guest} center className="flex-1" />
+                  ))}
+                </div>
               </div>
             </div>
           </div>

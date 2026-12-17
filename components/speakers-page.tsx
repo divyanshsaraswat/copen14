@@ -12,15 +12,6 @@ type Speaker = {
 
 const inauguralSpeakers: Speaker[] = [
   {
-    name: "Prof. Suhas S. Joshi",
-    tag: "Guest of Honour",
-    role: "Director",
-    affiliation: "IIT Indore, India",
-    photo: "/images/speakers/suhassjoshi.png",
-    bio: `Director, IIT Indore since Jan 2022. Earlier Professor & Head, Mechanical Engineering, IIT Bombay (1999–2022); Rahul Bajaj Chair Professor; post-doc at Georgia Tech, USA, and visiting faculty at UIUC, USA. Works in manufacturing engineering, 240+ publications.`,
-    profileUrl: "https://vidwan.inflibnet.ac.in/profile/11209",
-  },
-  {
     name: "Sh. Satish Kumar",
     role: "Chairman and Chief Executive Officer, Railway Board",
     affiliation: "Ministry of Railways, Govt of India",
@@ -39,6 +30,14 @@ Prior to taking over as Chairman & CEO of the Railway Board, Shri Satish Kumar s
 
 Shri Manoj Jain joined BEL in August 1991 as a Probationary Engineer and has served over three decades in research, development, and strategic management. He previously served as Director (R&D), General Manager of the Electronic Warfare & Avionics Strategic Business Unit at BEL's Bangalore Complex, and Head of the Product Development & Innovation Centre (PD&IC). His technical leadership encompasses the development of military digital multiplexers, defence networks, radar systems, and driving self-reliance (Aatmanirbhar Bharat) in advanced defence electronics.`,
     profileUrl: "https://www.belop-india.in/mr_manoj_jain.html",
+  },
+  {
+    name: "Prof. Suhas S. Joshi",
+    role: "Director",
+    affiliation: "IIT Indore, India",
+    photo: "/images/speakers/suhassjoshi.png",
+    bio: `Director, IIT Indore since Jan 2022. Earlier Professor & Head, Mechanical Engineering, IIT Bombay (1999–2022); Rahul Bajaj Chair Professor; post-doc at Georgia Tech, USA, and visiting faculty at UIUC, USA. Works in manufacturing engineering, 240+ publications.`,
+    profileUrl: "https://vidwan.inflibnet.ac.in/profile/11209",
   },
   {
     name: "Sh. Rohit Saboo",
