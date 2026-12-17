@@ -2,6 +2,7 @@ import { Globe } from "lucide-react"
 
 type Speaker = {
   name: string
+  tag?: string
   role: string
   affiliation?: string
   bio: string
@@ -40,9 +41,26 @@ Shri Manoj Jain joined BEL in August 1991 as a Probationary Engineer and has ser
 Having been associated with the CK Birla Group for over 27 years, Shri Rohit Saboo previously served as Vice President (R&D and Manufacturing) at NEI before assuming the leadership role as President and CEO. Under his direction, India's leading bearings manufacturer has expanded its global footprint across 30+ countries and established state-of-the-art manufacturing facilities, driving innovation, operational excellence, and precision engineering for automotive, railway, aerospace, and industrial sectors.`,
     profileUrl: "https://www.nbcbearings.com/our-team/",
   },
+  {
+    name: "Prof. Suhas S. Joshi",
+    tag: "Guest of Honour",
+    role: "Director",
+    affiliation: "IIT Indore, India",
+    photo: "/images/speakers/suhassjoshi.png",
+    bio: `Director, IIT Indore since Jan 2022. Earlier Professor & Head, Mechanical Engineering, IIT Bombay (1999–2022); Rahul Bajaj Chair Professor; post-doc at Georgia Tech, USA, and visiting faculty at UIUC, USA. Works in manufacturing engineering, 240+ publications.`,
+    profileUrl: "https://vidwan.inflibnet.ac.in/profile/11209",
+  },
 ]
 
 const keynoteSpeakers: Speaker[] = [
+  {
+    name: "Prof. Suhas S. Joshi",
+    role: "Director",
+    affiliation: "IIT Indore, India",
+    photo: "/images/speakers/suhassjoshi.png",
+    bio: `Director, IIT Indore since Jan 2022. Earlier Professor & Head, Mechanical Engineering, IIT Bombay (1999–2022); Rahul Bajaj Chair Professor; post-doc at Georgia Tech, USA, and visiting faculty at UIUC, USA. Works in manufacturing engineering, 240+ publications.`,
+    profileUrl: "https://vidwan.inflibnet.ac.in/profile/11209",
+  },
   {
     name: "Prof. Dr.-Ing. Frank Brückner",
     role: "Business Unit Leader – Additive Manufacturing and Printing",
@@ -330,6 +348,11 @@ export function SpeakersPageContent() {
                   }`}
                 >
                   <div>
+                    {sp.tag && (
+                      <span className="inline-block mb-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-500/30">
+                        {sp.tag}
+                      </span>
+                    )}
                     <h3 className="text-xl md:text-2xl font-bold text-foreground">
                       {sp.name}
                     </h3>
@@ -411,6 +434,11 @@ export function SpeakersPageContent() {
                   }`}
                 >
                   <div>
+                    {sp.tag && (
+                      <span className="inline-block mb-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-500/30">
+                        {sp.tag}
+                      </span>
+                    )}
                     <h3 className="text-xl md:text-2xl font-bold text-foreground">
                       {sp.name}
                     </h3>
@@ -492,6 +520,11 @@ export function SpeakersPageContent() {
                   }`}
                 >
                   <div>
+                    {sp.tag && (
+                      <span className="inline-block mb-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-800 dark:text-amber-300 border border-amber-500/30">
+                        {sp.tag}
+                      </span>
+                    )}
                     <h3 className="text-xl md:text-2xl font-bold text-foreground">
                       {sp.name}
                     </h3>

@@ -62,7 +62,12 @@ const SCHEDULE_DATA: DayScheduleData[] = [
     rows: [
       { time: "8:00 AM – 9:00 AM", title: "REGISTRATION", category: "ceremony" },
       { time: "8:00 AM – 9:00 AM", title: "BREAKFAST", category: "meal" },
-      { time: "9:00 AM – 11:00 AM", title: "INAUGURAL FUNCTION", category: "ceremony" },
+      {
+        time: "9:00 AM – 11:00 AM",
+        title: "INAUGURAL FUNCTION",
+        subtitle: "Prof. Suhas S. Joshi, Director, IIT Indore – Guest of Honour",
+        category: "ceremony",
+      },
       { time: "11:00 AM – 11:30 AM", title: "HIGH TEA + PHOTO SESSION", category: "meal" },
       {
         time: "11:30 AM – 1:00 PM",
@@ -71,7 +76,7 @@ const SCHEDULE_DATA: DayScheduleData[] = [
         talks: [
           {
             label: "Keynote Talk 1:",
-            speaker: "Prof. Suhas Joshi",
+            speaker: "Prof. Suhas S. Joshi",
             affiliation: "Director, IIT Indore",
             topic: "Translational Research Pathways for Academia",
           },
@@ -777,7 +782,13 @@ export function ScheduleSection() {
               </div>
 
               {row.subtitle && (
-                <div className="text-xs font-semibold text-slate-700 dark:text-slate-200 bg-[#fffdf2] dark:bg-amber-950/20 border border-amber-200/70 dark:border-amber-800/50 rounded-lg px-3 py-2">
+                <div
+                  className={`text-xs font-semibold text-slate-700 dark:text-slate-200 rounded-lg px-3 py-2 border ${
+                    row.category === "ceremony"
+                      ? "bg-slate-50 dark:bg-slate-800/60 border-slate-200 dark:border-slate-700"
+                      : "bg-[#fffdf2] dark:bg-amber-950/20 border-amber-200/70 dark:border-amber-800/50"
+                  }`}
+                >
                   {row.subtitle}
                 </div>
               )}
