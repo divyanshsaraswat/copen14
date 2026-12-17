@@ -149,7 +149,7 @@ export function Header() {
                 Live
               </span>
               <span className="font-medium tracking-wide">
-                Oral Presentation Schedule (Final) for COPEN 14 (255 Papers) is now live!
+                Oral Presentation Schedule (Final) for COPEN 14 is now live!
               </span>
               <Link
                 href="/program/oral-schedule"
@@ -173,7 +173,7 @@ export function Header() {
                 Papers
               </span>
               <span className="font-medium tracking-wide">
-                Tentative List of Accepted Papers for COPEN 14 (248 Papers) is now announced!
+                Tentative List of Accepted Papers for COPEN 14 is now announced!
               </span>
               <Link
                 href="/accepted-papers"
