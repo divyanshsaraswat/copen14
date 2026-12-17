@@ -9,7 +9,6 @@ import {
   Award,
   Calendar,
   Download,
-  ExternalLink,
   FileSpreadsheet,
   FileText,
   Info,
@@ -160,15 +159,13 @@ export default function ProgramSchedulePage() {
 
                 <div className="flex flex-wrap items-center gap-3">
                   <Button asChild className="text-xs sm:text-sm font-semibold px-5">
-                    <a
-                      href="/oral-schedule.html"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <Link
+                      href="/program/oral-schedule"
                       className="inline-flex items-center gap-1.5"
                     >
                       <span>View Oral Schedule</span>
-                      <ExternalLink className="w-4 h-4" />
-                    </a>
+                      <ArrowRight className="w-4 h-4" />
+                    </Link>
                   </Button>
 
                   <Button asChild variant="outline" className="text-xs sm:text-sm font-semibold px-5">

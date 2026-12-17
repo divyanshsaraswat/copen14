@@ -1,0 +1,2012 @@
+[
+  {
+    "id": "d1",
+    "day": "Day 1",
+    "date": "Friday, 18 December 2026",
+    "part": "Afternoon",
+    "time": "2:40 PM – 5:00 PM",
+    "sessions": [
+      {
+        "n": 1,
+        "track": "Additive Manufacturing",
+        "hall": "VLTC-L101",
+        "papers": [
+          {
+            "time": "2:40–2:50 PM",
+            "id": "111",
+            "title": "Experimental and Statistical Optimization of FDM Process Parameters for PLA and PETG Using Composite Desirability Analysis",
+            "author": "Manisha Nilkanth Alatkar",
+            "tag": ""
+          },
+          {
+            "time": "2:50–3:00 PM",
+            "id": "114",
+            "title": "Analysis of FDM printed PLA tool for Aluminium alloy sheet formability",
+            "author": "Dr. Kuntal Maji",
+            "tag": ""
+          },
+          {
+            "time": "3:00–3:10 PM",
+            "id": "124",
+            "title": "Fabrication of H13 Tool Steel Single-Point and Multi-Point Cutting Tools Manufactured Using Metal Fused Filament Fabrication (M-FFF) Process",
+            "author": "Vandana Jain",
+            "tag": ""
+          },
+          {
+            "time": "3:10–3:20 PM",
+            "id": "389",
+            "title": "CMT-Based Wire Arc Additive Manufacturing of Commercially Pure Titanium (CP-Ti): Microstructure, Microhardness, and Dry Sliding Wear Characteristics",
+            "author": "Bhura Singh",
+            "tag": ""
+          },
+          {
+            "time": "3:20–3:30 PM",
+            "id": "135",
+            "title": "Development of an Alternative Approach to the Clubfoot Treatment Using 3D Scanning and Additive Manufacturing",
+            "author": "Swaraj Irranki",
+            "tag": ""
+          },
+          {
+            "time": "3:30–3:40 PM",
+            "id": "148",
+            "title": "Layer-by-Layer Microstructural Evolution in Wire Arc Additive Manufactured SS308L",
+            "author": "Gaurav Singh",
+            "tag": ""
+          },
+          {
+            "time": "3:40–3:50 PM",
+            "id": "149",
+            "title": "Mechanical and metallurgical characterization of thin wall deposits using coaxial wire-fed LDED",
+            "author": "Neeraj Saini",
+            "tag": ""
+          },
+          {
+            "time": "3:50–4:00 PM",
+            "id": "247",
+            "title": "Correlating the Effects of Cooling Rate and Melt Pool Life on Track Geometry, Microstructure, and Microhardness of L-DED fabricated Hastelloy-X",
+            "author": "Malay Masanta",
+            "tag": ""
+          },
+          {
+            "time": "4:00–4:10 PM",
+            "id": "160",
+            "title": "On microstructural characteristics of SS304L-Inconel 625 Functionally Graded Composite (FGC) developed by Wire Arc Additive Manufacturing (WAAM) process",
+            "author": "Jakir Ahemed MD",
+            "tag": ""
+          },
+          {
+            "time": "4:10–4:20 PM",
+            "id": "167",
+            "title": "Tensile behaviour of SS316L Triply Periodic Minimal Surface (TPMS) Lattice Structures Fabricated by Direct Metal Laser Sintering: A Combined Finite Element and Experimental Investigation",
+            "author": "Amit H. Patel",
+            "tag": ""
+          },
+          {
+            "time": "4:20–4:30 PM",
+            "id": "218",
+            "title": "Effect of laser shock peening on residual stress, microhardness, and surface quality of DED 316L",
+            "author": "Dr. Himanshu Kumar",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "track": "Advancements in Machining",
+        "hall": "VLTC-L102",
+        "papers": [
+          {
+            "time": "2:40–2:50 PM",
+            "id": "107",
+            "title": "Investigation on surface roughness and residual stresses in end milling of duplex (ferritic-austenitic) stainless steel 2205",
+            "author": "Dhananjay Narmala",
+            "tag": ""
+          },
+          {
+            "time": "2:50–3:00 PM",
+            "id": "115",
+            "title": "Machine Learning (ML) Based Prediction for Form Accuracy During Cutting of Cylindrical Workpiece Using Wire-Electro Discharge Machine (WEDM)",
+            "author": "Sunil",
+            "tag": ""
+          },
+          {
+            "time": "3:00–3:10 PM",
+            "id": "143",
+            "title": "Voltage controlled transition of material removal mechanisms during hybrid micro-ED/EC grinding of WC–Co microelectrodes",
+            "author": "Dr. Abhijeet Sethi",
+            "tag": ""
+          },
+          {
+            "time": "3:10–3:20 PM",
+            "id": "144",
+            "title": "Preparation, characterization and application of Graphene Nanoparticles enriched Canola oil towards sustainable machining of difficult to cut titanium alloys",
+            "author": "Dr. A. Kannan",
+            "tag": ""
+          },
+          {
+            "time": "3:20–3:30 PM",
+            "id": "146",
+            "title": "Experimental Investigation of Milling Characteristics of Al/GCI Bi-metal Materials",
+            "author": "Kashif Saifi",
+            "tag": ""
+          },
+          {
+            "time": "3:30–3:40 PM",
+            "id": "164",
+            "title": "Experimental Investigation into Underwater Laser Beam Micro Machining of Al-20%Mg2Si-4Si Metal Matrix Composites",
+            "author": "Ritesh Hazra",
+            "tag": ""
+          },
+          {
+            "time": "3:40–3:50 PM",
+            "id": "170",
+            "title": "Influence of Laser Polishing Parameters on Surface Roughness and Wetting Behavior of Ti6Al4V: A Principal Component Analysis Approach",
+            "author": "Ashish Yadav",
+            "tag": ""
+          },
+          {
+            "time": "3:50–4:00 PM",
+            "id": "171",
+            "title": "Experimental Investigation into Powder-Mixed Micro-EDM of SS316L Bio-implant Material",
+            "author": "Suman Mondal",
+            "tag": ""
+          },
+          {
+            "time": "4:00–4:10 PM",
+            "id": "201",
+            "title": "Comparative Static Structural Analysis of EN8 Steel and Tungsten Carbide Tools for Rotary Ultrasonic Machining (RUSM) using FEA",
+            "author": "Ajay Kumar Gupta",
+            "tag": ""
+          },
+          {
+            "time": "4:10–4:20 PM",
+            "id": "222",
+            "title": "Experimental Investigation of Laser Ablation of Hard Tool Materials",
+            "author": "Dr. Chetan",
+            "tag": ""
+          },
+          {
+            "time": "4:20–4:30 PM",
+            "id": "224",
+            "title": "Microwave-Assisted Milling of PMMA for Microchannel Fabrication: Experimental Investigation of Feed Rate on Surface Roughness",
+            "author": "Ritesh Barkey",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "track": "Processing of Advanced Materials",
+        "hall": "VLTC-L103",
+        "papers": [
+          {
+            "time": "2:40–2:50 PM",
+            "id": "108",
+            "title": "Anisotropy effects on the mechanical properties of AA5052 during Electric Assisted Tensile Testing",
+            "author": "Dr. Marrapu Bhargava",
+            "tag": ""
+          },
+          {
+            "time": "2:50–3:00 PM",
+            "id": "133",
+            "title": "Evolution of crystallographic texture in a novel hybrid powder bed friction stir-friction stir forging processed AA6061 spur gear",
+            "author": "Sumit Kumar",
+            "tag": ""
+          },
+          {
+            "time": "3:00–3:10 PM",
+            "id": "153",
+            "title": "Tailoring Surface Morphology and Wettability of Mg-Al-Zn Medium-Entropy Alloy by Nanosecond Laser Texturing",
+            "author": "Subhajit Chattopadhyay",
+            "tag": ""
+          },
+          {
+            "time": "3:10–3:20 PM",
+            "id": "157",
+            "title": "Investigations of Fluorine-doped Laser-Induced Graphene Surfaces with Varying FEP Thickness and Laser Fluence",
+            "author": "Abhishek Ayushya",
+            "tag": ""
+          },
+          {
+            "time": "3:30–3:40 PM",
+            "id": "159",
+            "title": "Thermomechanical Induction of Two-Way Shape Memory in NiTi for Space-Deployable Mirror Applications",
+            "author": "Anshu Sahu",
+            "tag": ""
+          },
+          {
+            "time": "3:40–3:50 PM",
+            "id": "169",
+            "title": "Laser Decal Transfer on Kevlar Fibers Using Sputtered Aluminium Sacrificial Layers on Silicon Substrates",
+            "author": "Vishnu Varma Kamanuri",
+            "tag": ""
+          },
+          {
+            "time": "3:50–4:00 PM",
+            "id": "175",
+            "title": "Development of a Ti-based High-Entropy Alloy Coating for Surface Protection of Ti6Al4V",
+            "author": "Abhinandan Banerjee",
+            "tag": ""
+          },
+          {
+            "time": "4:00–4:10 PM",
+            "id": "180",
+            "title": "Comparative Investigation of Heat-Treatable AA2024 and Non-Heat-Treatable AA5083 Aluminium Alloys Processed by Microwave Hybrid Casting",
+            "author": "Shruti Bhatt",
+            "tag": ""
+          },
+          {
+            "time": "4:10–4:20 PM",
+            "id": "205",
+            "title": "Parameter Optimization for Transfer of Silicon Carbide through Laser-Induced Forward Transfer Technique",
+            "author": "Ramanand Dadhich",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "track": "Advancement in Material Joining",
+        "hall": "VLTC-L104",
+        "papers": [
+          {
+            "time": "2:40–2:50 PM",
+            "id": "106",
+            "title": "Slot-Assisted Multi-Layer Friction Stir Welding for Fabrication of Thick AA6061 Aluminum Plates",
+            "author": "Suraj Kumar",
+            "tag": ""
+          },
+          {
+            "time": "2:50–3:00 PM",
+            "id": "178",
+            "title": "Generalizable Prediction of Friction Stir Weld Tensile Strength Using Physics-Informed Machine Learning and Conformal Prediction Ranges",
+            "author": "Rohit Kumar",
+            "tag": ""
+          },
+          {
+            "time": "3:00–3:10 PM",
+            "id": "219",
+            "title": "Interlayer-Assisted Pulsed Laser Welding of NiTi and Ti–6Al–4V for Suppression of Brittle Intermetallic Phases",
+            "author": "Prof. Partha Saha",
+            "tag": ""
+          },
+          {
+            "time": "3:10–3:20 PM",
+            "id": "239",
+            "title": "Effect of flux coverage area on penetration depth, microstructure, tensile properties and corrosion behaviour of dissimilar A-TIG Welded P91-SS 316L",
+            "author": "Rajat Malik",
+            "tag": ""
+          },
+          {
+            "time": "3:20–3:30 PM",
+            "id": "255",
+            "title": "Towards Automated FSW Defect Detection, Localization and Quantification: A YOLO Based Framework",
+            "author": "Aditya Birendra Singh",
+            "tag": ""
+          },
+          {
+            "time": "3:30–3:40 PM",
+            "id": "286",
+            "title": "Comparative Microstructural and Phase Analysis of WAAM and Wrought Ti-6Al-4V/Al₂O₃ Brazed Joints",
+            "author": "Garima",
+            "tag": ""
+          },
+          {
+            "time": "3:40–3:50 PM",
+            "id": "340",
+            "title": "Investigation of Blue and Infrared Laser Welding for Aluminium Multifoil-to-Tab Connection for Electric Vehicle Battery",
+            "author": "Indranil Manna",
+            "tag": ""
+          },
+          {
+            "time": "3:50–4:00 PM",
+            "id": "100",
+            "title": "A Comparative Study on the Microstructure and Mechanical Properties of SS304 and SS316 Laser Welds: The Role of Pulse Overlap in Continuous Seam Mode",
+            "author": "Dr. Dhanraj B. Waghmare",
+            "tag": ""
+          },
+          {
+            "time": "4:00–4:10 PM",
+            "id": "390",
+            "title": "Investigation of Laminated Tab Material as Battery Interconnects for EV Applications",
+            "author": "Divesh Khichi",
+            "tag": ""
+          },
+          {
+            "time": "4:10–4:20 PM",
+            "id": "212",
+            "title": "Additive Friction Stir Deposition of High-Entropy Alloys: Processing and Performance",
+            "author": "Nishant Soni",
+            "tag": ""
+          },
+          {
+            "time": "4:20–4:30 PM",
+            "id": "298",
+            "title": "Investigation on Ultrasonic Machining of Ti6Al4V with Fabricated Tool through Wire cut EDM",
+            "author": "Mustafiz Ahmad",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "track": "CAD/CAM, Industry 4.0/5.0, Product Development",
+        "hall": "VLTC-L106",
+        "papers": [
+          {
+            "time": "2:40–2:50 PM",
+            "id": "152",
+            "title": "Heat as a Coupling Mechanism of Multiphysical Degradation in High-Voltage Turbogenerator Electrical Insulation Systems",
+            "author": "Ing. Tetjana Tomášková",
+            "tag": ""
+          },
+          {
+            "time": "2:50–3:00 PM",
+            "id": "110",
+            "title": "Development and Optimization of Dual-Crop Straw Combine for Paddy-Wheat Harvesting",
+            "author": "Parvesh Antil",
+            "tag": ""
+          },
+          {
+            "time": "3:00–3:10 PM",
+            "id": "168",
+            "title": "Design and Development of Triboelectric Nanogenerator-based Sensors for Digital Shadowing of Dynamic Systems",
+            "author": "Ira Gupta",
+            "tag": ""
+          },
+          {
+            "time": "3:10–3:20 PM",
+            "id": "116",
+            "title": "Development of a Polar Coordinate Motion system for Printing Applications",
+            "author": "Yusuf Ali",
+            "tag": ""
+          },
+          {
+            "time": "3:20–3:30 PM",
+            "id": "193",
+            "title": "Development of IoT-Enabled Pharmaceutical Inventory Management System",
+            "author": "Naman Varshney",
+            "tag": ""
+          },
+          {
+            "time": "3:30–3:40 PM",
+            "id": "98",
+            "title": "Improvement in productivity of Strip Grinding Line through elimination of non-value activities using time study",
+            "author": "Nikhil Soni",
+            "tag": ""
+          },
+          {
+            "time": "3:40–3:50 PM",
+            "id": "197",
+            "title": "A Digital Twin-Driven Discrete Event Simulation Framework for Bottleneck Identification and Performance Optimization in Smart Manufacturing",
+            "author": "Susidha S",
+            "tag": ""
+          },
+          {
+            "time": "3:50–4:00 PM",
+            "id": "369",
+            "title": "Experimental investigation into performance evaluation of 3D printed PEDOT:PSS-rGO based supercapacitor electrode",
+            "author": "Sudarshan P Gajre",
+            "tag": ""
+          },
+          {
+            "time": "4:00–4:10 PM",
+            "id": "378",
+            "title": "Machine Learning based Prediction of Computed Responses of Additive Manufacturing of Shape Memory Alloys",
+            "author": "Pradyumn Kumar Arya",
+            "tag": ""
+          },
+          {
+            "time": "4:10–4:20 PM",
+            "id": "444",
+            "title": "Assessment of awareness level on mainstreaming of HIV services in key departments",
+            "author": "Sachin",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "track": "Robotics, Automation and Intelligent Systems",
+        "hall": "VLTC-L107",
+        "papers": [
+          {
+            "time": "2:40–2:50 PM",
+            "id": "121",
+            "title": "Design and Analysis of a Novel Gooseneck Flexible Manipulator & Gripper for Potential Augmentation to a Robotic Wheelchair",
+            "author": "Keerthi Mangala C",
+            "tag": ""
+          },
+          {
+            "time": "2:50–3:00 PM",
+            "id": "131",
+            "title": "Reinforcement Learning Driven Security Evaluation Framework for Cyber-Physical Systems in Smart Manufacturing",
+            "author": "S. Ganesh Sai",
+            "tag": ""
+          },
+          {
+            "time": "3:00–3:10 PM",
+            "id": "132",
+            "title": "AI-Enabled Precision Manufacturing and Quality Monitoring for Textile Manufacturing",
+            "author": "Varra Lohitha",
+            "tag": ""
+          },
+          {
+            "time": "3:10–3:20 PM",
+            "id": "145",
+            "title": "An edge-AI-enabled Predictive Maintenance Framework for Real-Time Health Monitoring and Risk-Aware Decision-Making in Industrial Cyber-Physical Systems",
+            "author": "Maram Pavan Divyesh",
+            "tag": ""
+          },
+          {
+            "time": "3:20–3:30 PM",
+            "id": "188",
+            "title": "Development of Indoor Vertical Farming and Smart Monitoring of Agricultural Plants",
+            "author": "Pranav Nankade",
+            "tag": ""
+          },
+          {
+            "time": "3:30–3:40 PM",
+            "id": "225",
+            "title": "Feasibility of a Non-Contact Laser Displacement Sensor for Real-Time Chatter Detection and Monitoring in Thin-Walled Milling",
+            "author": "Sivasubramanian SA",
+            "tag": ""
+          },
+          {
+            "time": "3:40–3:50 PM",
+            "id": "190",
+            "title": "Sensor fusion driven real-time parameter modulation for geometry-variable laser cladding remanufacturing",
+            "author": "R Sanjai",
+            "tag": ""
+          },
+          {
+            "time": "3:50–4:00 PM",
+            "id": "186",
+            "title": "Design Methodology, Kinematic Validation and Simulation of a 3-DOF Manipulator for UAV-Based Aerial Manipulation",
+            "author": "Sarvesh G Patki",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "track": "Simulation, Modelling and Optimisation Techniques",
+        "hall": "VLTC-L108",
+        "papers": [
+          {
+            "time": "2:40–2:50 PM",
+            "id": "126",
+            "title": "Reliability Apportionment in Rolling stock Systems: Equal Apportionment Technique",
+            "author": "Abhishek Kumar",
+            "tag": ""
+          },
+          {
+            "time": "2:50–3:00 PM",
+            "id": "113",
+            "title": "A Data-Driven Approach for Optimizing the Chemical Composition of AA6082-T6 Aluminium Alloy for Maximum Tensile Strength",
+            "author": "Dr. Deepak Kumar Naik",
+            "tag": ""
+          },
+          {
+            "time": "3:00–3:10 PM",
+            "id": "151",
+            "title": "A simulation-assisted framework for porosity prediction and process window development in LPBF Inconel 718",
+            "author": "Basil Kuriachen",
+            "tag": ""
+          },
+          {
+            "time": "3:10–3:20 PM",
+            "id": "128",
+            "title": "Numerical Investigation of Superelastic NiTi Auxetic Metastructures for High-Strain Energy Absorption",
+            "author": "Chandra Tivrakrishna Panday",
+            "tag": ""
+          },
+          {
+            "time": "3:20–3:30 PM",
+            "id": "129",
+            "title": "Computational Fluid Dynamics Study of Roughness-Induced Shear Stress in Non-Newtonian Fluid",
+            "author": "Sarathkumar D",
+            "tag": ""
+          },
+          {
+            "time": "3:30–3:40 PM",
+            "id": "217",
+            "title": "Simulation-Guided Structural and Modal Assessment of a Modular Quadrotor UAV Frame Using Finite Element Analysis",
+            "author": "Bhargav Chavan",
+            "tag": ""
+          },
+          {
+            "time": "3:40–3:50 PM",
+            "id": "234",
+            "title": "Machine Learning-Enabled Modelling of Magnetorheological Fluids: Current Advances, Application Developments, and Future Opportunities",
+            "author": "Vijay",
+            "tag": ""
+          },
+          {
+            "time": "3:50–4:00 PM",
+            "id": "381",
+            "title": "Numerical Investigation of Honey-comb like liquid cold Plate for Battery Thermal Management System",
+            "author": "Gompa Srija",
+            "tag": ""
+          },
+          {
+            "time": "4:00–4:10 PM",
+            "id": "267",
+            "title": "Analytical and Numerical Study of Asymmetric Gear System Performance in Agricultural Earth Augers",
+            "author": "Gembali Srinivasa Gupta",
+            "tag": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d2a",
+    "day": "Day 2",
+    "date": "Saturday, 19 December 2026",
+    "part": "Morning",
+    "time": "10:20 AM – 12:00 PM",
+    "sessions": [
+      {
+        "n": 8,
+        "track": "Additive Manufacturing",
+        "hall": "VLTC-L101",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "181",
+            "title": "Design and Development of a Rotary Arrangement for Ultrasonic Additive Manufacturing",
+            "author": "Rahul Naidu",
+            "tag": ""
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "214",
+            "title": "Additive Manufacturing Approaches for Functional Bone Scaffolds: A Critical Review of Process–Structure–Property Performance Relationships",
+            "author": "A. Porchelvan",
+            "tag": ""
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "215",
+            "title": "Microstructural Homogeneity and Mechanical Integrity of Compositionally Graded Stainless Steel Copper Slabs Fabricated by WAAM",
+            "author": "Ganesh Singh Yadav",
+            "tag": ""
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "176",
+            "title": "Laser Decal Transfer-Based Micro-3D Printing of Carbon Nano Tubes (CNT) for Miniaturized Microelectromechanical System",
+            "author": "Krishnpal Singh Tomar",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "223",
+            "title": "Physics-Informed Machine Learning for Wear and Friction Prediction of LPBF Inconel 718: A Computational Framework",
+            "author": "Suryansh Khampariya",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "238",
+            "title": "A Review on Laser Surface Engineering on Additively Manufactured High-Entropy Alloys: Mechanism, Microstructural Modification and Functional Performance",
+            "author": "Hamsini",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "172",
+            "title": "Wire Arc Additive Manufacturing of NiTi Shape Memory Alloy and NiTi Pseudoelastic Alloy: Process Optimization, Microstructural and Thermal Characterization",
+            "author": "Shaik Thanveer Desai",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "412",
+            "title": "A Review on Thermal History, Solidification and Scanning Strategies of L-PBF and L-DED processed 15-5 PH steel",
+            "author": "Samriddhi Pandey",
+            "tag": ""
+          },
+          {
+            "time": "11:50 AM–12:00 PM",
+            "id": "400",
+            "title": "A Selection Approach for Biocompatible Materials and Additive Manufacturing Technique in Patient-Specific Medium Clubfoot Orthosis",
+            "author": "Abhilash Bint",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "track": "Advancements in Machining",
+        "hall": "VLTC-L102",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "229",
+            "title": "Numerical simulation and experimental understanding of fluid jet polishing",
+            "author": "Abhilash Kumar",
+            "tag": ""
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "232",
+            "title": "On enhancing electrochemical milling performance of AISI 304 stainless steel using a diamond-coated tool",
+            "author": "Amit Kumar",
+            "tag": ""
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "235",
+            "title": "Integration of CNC Linear Axis and Tool Rotation Attachments for Developing an Indigenous ECDM Experimental Facility for Lab-on-a-Chip Applications",
+            "author": "Dr. Botcha Appalanaidu",
+            "tag": ""
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "240",
+            "title": "Improvement in Quality of Laser-Machined Surface Followed by Electrochemical Discharge Machining Process",
+            "author": "Sudip Santra",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "242",
+            "title": "Magnetorheological Finishing of RSA 902 Aluminum Alloy for Metal Optics Manufacturing",
+            "author": "Ved Prakash Jha",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "243",
+            "title": "Surface Topography and Corrosion Behaviour of Stainless-Steel Parts after Electrochemical Plasma Polishing",
+            "author": "Dibyajeet Pradhan",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "245",
+            "title": "Dressing of monolayer grinding tools using a compliant dressing technique",
+            "author": "Prateek Kumar, Jatin Sharma",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "209",
+            "title": "Experimental investigation and multi-response optimization of magnetic-field-assisted wire EDM of Inconel X-750",
+            "author": "Gangadharudu Talla",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "track": "Processing of Advanced Materials",
+        "hall": "VLTC-L103",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "241",
+            "title": "Quasi-static Compression and Quasi-static Indentation Response of Aluminium Foam Under Flat and Hemispherical Indenters",
+            "author": "Sachin Kumar Bain",
+            "tag": ""
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "250",
+            "title": "Effect of Fiber Laser Texturing on Surface Topography and Wettability of Ti-6Al-4V",
+            "author": "Ashish Swarnkar",
+            "tag": ""
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "270",
+            "title": "Effect of tool orientation on sheet thinning in Incremental Sheet Forming",
+            "author": "Akhilesh Bhardwaj",
+            "tag": ""
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "290",
+            "title": "Fabrication of superhydrophobic medical-grade silicone polymer using femtosecond laser texturing",
+            "author": "Sree Harsha Choutapalli",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "303",
+            "title": "Experimental Investigation of Deformation and Formability Behaviour of α-Ti and Ti6Al4V during Single Point Incremental Forming",
+            "author": "Neeraj Kumar Prasad",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "313",
+            "title": "Life Cycle Enhancement of Zinc Ion Batteries through Laser-Assisted Texturing",
+            "author": "Dr. Sree Harsha Choutapalli",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "318",
+            "title": "Moisture Absorption Behaviour of Graphene-Modified Hybrid Natural–Synthetic Fiber Polymer Composites",
+            "author": "Rajiv Lochan Padhy",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "292",
+            "title": "Laser Remelting of LDED Stellite 12: Tailoring surface characteristics for improved wear resistance",
+            "author": "Dolagobinda Sethi",
+            "tag": ""
+          },
+          {
+            "time": "11:50 AM–12:00 PM",
+            "id": "213",
+            "title": "Solid-State Recycling of AA6101 Aluminum Alloy Scrap through Friction Stir Extrusion: Effect of Tool Rotational Speed on Surface Roughness and Mechanical Properties",
+            "author": "Mukesh Kumar",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "track": "Robotics, Automation and Intelligent Systems",
+        "hall": "VLTC-L107",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "285",
+            "title": "Coverage-aware pose features for task-demand profiling and proposed AR/VR-guided human–cobot task allocation",
+            "author": "Velagapudi Vasu",
+            "tag": ""
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "189",
+            "title": "Development of an Intelligent Algorithm for Metallic Charge Calculation and Optimisation in Cast Iron Manufacturing",
+            "author": "Pranav Nankade",
+            "tag": ""
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "294",
+            "title": "Digital Twin-Based Modelling and Control of a Cable-Driven Prosthetic Hand with NiTi Shape Memory Alloy Actuation",
+            "author": "Sanjay S",
+            "tag": "Invited talk: Velagapudi Vasu"
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "359",
+            "title": "Bearing degradation assessment using concealed component decomposition and local gravitational clustering",
+            "author": "Amit Kumar",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "367",
+            "title": "Cyber-Physical Inventory Management: Usage-Frequency Slotting and Live AMR Line-Feeding",
+            "author": "Niraj Hemant Kurane",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "379",
+            "title": "Frequency-Adaptive Acoustic Imaging for Non-Contact Localization of Pressurized Liquid Leaks in Mobile Hydraulic Machinery",
+            "author": "Surbhi Saxena",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "382",
+            "title": "Force Characterization and Classification in Teleoperated Haptic Interactions",
+            "author": "Abhinav Sharma",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "163",
+            "title": "Experimental investigation of the grindability of plasma-sprayed Al2O3-TiO2 and TiO2 coatings",
+            "author": "Saurabh Kumar",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "track": "Simulation, Modelling and Optimisation Techniques",
+        "hall": "VLTC-L108",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "325",
+            "title": "Scheduling Optimization of a Flexible Manufacturing System using a Modified Beluga Whale Search Algorithm",
+            "author": "Anil Rajagopal",
+            "tag": ""
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "331",
+            "title": "Atomic insight for the thermo-mechanical analysis of AlSi10Mg alloy through molecular dynamics simulation for additive manufacturing",
+            "author": "Prabhat Ranjan",
+            "tag": "Invited talk"
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "339",
+            "title": "Effect of Bone Quality on the Biomechanical Performance of PFNA Fixation in Regular Intertrochanteric Fracture: A Finite Element Study",
+            "author": "Arindam Maity",
+            "tag": ""
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "344",
+            "title": "Modal Analysis and Structural Modification of Machine Frame",
+            "author": "Abhinav Kumar, Ankur Bhardwaj",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "417",
+            "title": "Evaluating Thickness Prediction Models for Complex Cranial Geometries in DSIF of Titanium Grade 2",
+            "author": "Parnika Shrivastava",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "306",
+            "title": "Evaluation of Thermally Affected Damping Characteristics of High-Speed Spindle Bearings Using Model Updating",
+            "author": "Karri Hima Sagar",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "324",
+            "title": "Vibration Reduction in a Wing Panel Using Surface-Bonded Shape Memory Alloy Patches: A Finite Element Study",
+            "author": "Tarun Tyagi",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "236",
+            "title": "An Integrated Computational Methodology for Gating System Design and Optimization of Aluminium Gravity Die Castings",
+            "author": "Ved Niturkar",
+            "tag": ""
+          },
+          {
+            "time": "11:50 AM–12:00 PM",
+            "id": "302",
+            "title": "A Simple Micro-Grooving and Nickel Electroforming Route for Replication of Microstructures on Glass and Aluminium",
+            "author": "Dr. Deepak Deelip Patil",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 13,
+        "track": "Advancement in Material Joining",
+        "hall": "VLTC-L104",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "350",
+            "title": "Numerical Investigation of Frictional Heat Generation and Energy Response in FSW of AA6061",
+            "author": "Usman Mukhtar Muhammad",
+            "tag": ""
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "409",
+            "title": "A review on Surface Engineering for Hydrogen Resistant pipeline steel welds",
+            "author": "Ankita Maheshwari",
+            "tag": ""
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "202",
+            "title": "Investigation on Impact Strength of Sandwich Fiber Reinforced Composites Printed Using FDM Process",
+            "author": "Akash Savaliya",
+            "tag": ""
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "401",
+            "title": "Computational Investigation of Thermomechanical Behaviour and Microstructural Evolution in AZ80 Magnesium Alloy during Multi-Axial Forging",
+            "author": "Rajiv Kumar",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "402",
+            "title": "Single-Pulse Nanosecond Laser Ablation of IN718 Superalloy: Crater Morphology, Ablation Threshold, and Surface Characterization",
+            "author": "Sunil Kumar",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "411",
+            "title": "Effect of Ferrochrome, Ferrovanadium, and Ferromolybdenum in tubular 6.00 mm SMAW electrode on single-layer as-welded weld hardness",
+            "author": "Rishabh Katiyar",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "99",
+            "title": "Corrosion Performance of Laser-Welded Thin SS304 and SS316 Stainless Steel Joints",
+            "author": "Dr. Dhanraj B. Waghmare",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "156",
+            "title": "Finishability Study of Thermally Sprayed Cr3C2-NiCr Coating",
+            "author": "Himanshu Sharma",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 14,
+        "track": "CAD/CAM, Industry 4.0/5.0, Product Development",
+        "hall": "VLTC-L106",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "104",
+            "title": "RapidGauge: design, feature-family dimensional calibration, and digital integration of an additively manufactured multifunction fastener identification gauge",
+            "author": "Shafin Pathan",
+            "tag": ""
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "199",
+            "title": "Modeling and Motion Transmission of Antagonistic Shape Memory Alloy Spring Actuators for Adaptive Beam Steering",
+            "author": "Lavanya Bhatnagar",
+            "tag": ""
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "210",
+            "title": "Triboelectric Nanogenerator-Based Shoe for Gait Pattern Prediction and Machine Learning Analysis",
+            "author": "Deepali Pathak",
+            "tag": ""
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "316",
+            "title": "A Deep Learning–Based Epileptic Seizure Detection System Using MediaPipe",
+            "author": "Satyam",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "203",
+            "title": "Realization of Digital Twin using Triboelectric Nanogenerator based Machine Skin for Machines",
+            "author": "Diksha Jaurker",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "407",
+            "title": "Experimental Electro-Thermal Characterization and Numerical Structural Assessment of a Lightweight GFRP-PCM Enclosure for a 17S5P Lithium-Ion Battery Module",
+            "author": "Deepak Singh",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "391",
+            "title": "Rice Straw Fibre Reinforced Composites: Effect of Fibre Loading and Alkali Treatment on Physical, Mechanical and Erosion Behaviour",
+            "author": "Puneet Sharma",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "372",
+            "title": "Data Acquisition System for Designing A Highly Efficient Piezoelectric Shoe Sole",
+            "author": "Shanky Saxena",
+            "tag": ""
+          },
+          {
+            "time": "11:50 AM–12:00 PM",
+            "id": "216",
+            "title": "Finite Element Analysis of Thermal Distribution and Equivalent Stress in A-TIG Dissimilar Welding of Copper, SS-310, & SS-316",
+            "author": "Dr. Leeladhar Nagdeve & Ganesh Singh Yadav",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 15,
+        "track": "Robotics, Automation and Intelligent Systems (Smart Manufacturing)",
+        "hall": "VLTC-L109",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "142",
+            "title": "Influence of size effect and AlSi-10Mg coating on machinability of XH67MBTHO alloy during micro-milling",
+            "author": "Dr. Basil Kuriachen",
+            "tag": ""
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "187",
+            "title": "Performance of Laser-Textured Bio-inspired Micro-Grid WC Tools in Dry and Flood Turning on XH67MBTHO Nickel-Based Alloy",
+            "author": "Dr. Basil Kuriachen",
+            "tag": ""
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "150",
+            "title": "A Modular Open-Source Digital Twin Framework for the Extrusion Subsystem of Low-Cost Material Extrusion Printers",
+            "author": "Ashesh Mishra",
+            "tag": ""
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "231",
+            "title": "Simulation-Based Study of Compound Gear–Bearing Fault Diagnosis in a Two-Stage Gearbox Using an Adaptive Resonance-Guided Dual-Path Framework",
+            "author": "Yogendra Prasad Upadhyay",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "182",
+            "title": "Hydraulic System Monitoring with Digital Shadow Using an SMA-Bimorph Integrated Optical Fiber Sensor",
+            "author": "Navneet Chouhan",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "287",
+            "title": "3D-Printed Pyrolytic Carbon Microlattices Functionalized with Pulse-Electrodeposited NiCo for Enhanced Hydrogen Evolution Reaction",
+            "author": "Divyansh Mittal",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "443",
+            "title": "Development of Zr/ZrN Multilayer Thin Films for Enhanced Mechanical Properties by DC Magnetron Sputtering",
+            "author": "Aakanksha Jain",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "414",
+            "title": "Virtual balancing of multi-disk rotating system",
+            "author": "Dr. Amit Singh",
+            "tag": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d2b",
+    "day": "Day 2",
+    "date": "Saturday, 19 December 2026",
+    "part": "Afternoon",
+    "time": "2:55 PM – 4:45 PM",
+    "sessions": [
+      {
+        "n": 16,
+        "track": "Additive Manufacturing",
+        "hall": "VLTC-L101",
+        "papers": [
+          {
+            "time": "2:55–3:05 PM",
+            "id": "211",
+            "title": "Design for additive manufacturing of graded acoustic metamaterials: SLA-printed BCC lattices with direction-dependent absorption",
+            "author": "Moloy Sarkar",
+            "tag": ""
+          },
+          {
+            "time": "3:05–3:15 PM",
+            "id": "246",
+            "title": "Effect of infill pattern on tensile properties of additively manufactured onyx and fiber-reinforced onyx structures",
+            "author": "Gopal Mudholkar",
+            "tag": ""
+          },
+          {
+            "time": "3:15–3:25 PM",
+            "id": "154",
+            "title": "Spatially Dependent Corrosion Behavior of WAAM-CMT-Fabricated AA5356 Aluminum Alloy",
+            "author": "Faim Khan",
+            "tag": ""
+          },
+          {
+            "time": "3:25–3:35 PM",
+            "id": "264",
+            "title": "Interpretable Machine Learning for Predicting Surface Roughness and Hardness from LPBF Processing Parameters and Relative Density in Preheated SS316L",
+            "author": "Abhimanyu Singh",
+            "tag": ""
+          },
+          {
+            "time": "3:35–3:45 PM",
+            "id": "272",
+            "title": "Influence of Post-Processing and Lattice Architecture on the Izod Impact Response of Additively Manufactured PEEK Structures",
+            "author": "Mukul Kumar",
+            "tag": ""
+          },
+          {
+            "time": "3:45–3:55 PM",
+            "id": "281",
+            "title": "Energy Density Dominates Residual Stress and Distortion in LPBF Ti-6Al-4V: An Explainable Machine-Learning Re-Analysis",
+            "author": "Pratik Kumar Shaw",
+            "tag": ""
+          },
+          {
+            "time": "3:55–4:05 PM",
+            "id": "289",
+            "title": "Physics-Informed Neural Networks for Thermal Prediction in PLA Material Extrusion: A Comparative Study of Layer Heights",
+            "author": "Sandeep Kumar",
+            "tag": ""
+          },
+          {
+            "time": "4:05–4:15 PM",
+            "id": "305",
+            "title": "Microstructure and Mechanical Properties of Low-Carbon Steel Blocks Fabricated by Additive Manufacturing",
+            "author": "Dr. Rajesh Chaudhari",
+            "tag": ""
+          },
+          {
+            "time": "4:15–4:25 PM",
+            "id": "184",
+            "title": "Effect of Cu Addition on Microstructure and Mechanical Properties of Ti-9Mo-7Nb Alloys Fabricated by Micro Plasma Additive Manufacturing",
+            "author": "Balbir Singh Negi",
+            "tag": ""
+          },
+          {
+            "time": "4:25–4:35 PM",
+            "id": "304",
+            "title": "Effect of high-pressure torsion on the microstructure, porosity, and hardness of extrusion-based metal additive-manufactured 316L stainless steel",
+            "author": "Eshant Kalra",
+            "tag": ""
+          },
+          {
+            "time": "4:35–4:45 PM",
+            "id": "226",
+            "title": "Process Characterization of Titanium Deposition via Coaxial Wire Laser Directed Energy Deposition",
+            "author": "Shashank Shukla",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 17,
+        "track": "Advancements in Machining",
+        "hall": "VLTC-L102",
+        "papers": [
+          {
+            "time": "2:55–3:05 PM",
+            "id": "248",
+            "title": "Numerical Modelling and Experimental Investigation of Sustainable Machining of ASTM A387 Alloy Steel under Vortex Tube-Assisted Chilled Cooling",
+            "author": "Sharad Trimbakrao Phad",
+            "tag": ""
+          },
+          {
+            "time": "3:05–3:15 PM",
+            "id": "249",
+            "title": "Machinability Evaluation of Advanced Materials under EDM process for Defence Applications",
+            "author": "Shruti Venkatesh",
+            "tag": ""
+          },
+          {
+            "time": "3:15–3:25 PM",
+            "id": "251",
+            "title": "Parametric Investigation of Magnetorheological Finishing of a 3D Aluminium Alloy Surface",
+            "author": "Shubham Khatri",
+            "tag": ""
+          },
+          {
+            "time": "3:25–3:35 PM",
+            "id": "253",
+            "title": "Investigations on Influence of Tool Electrode Insulation on Machining Performance of NiTi during μ-ECMM Process",
+            "author": "Appalanaidu Botcha",
+            "tag": ""
+          },
+          {
+            "time": "3:35–3:45 PM",
+            "id": "258",
+            "title": "Thermo-Mechanical Regulation of CFRP Grinding through 3D-Printed Wheels with Integrated Self-Generated Cooling",
+            "author": "Dr. V S Sooraj",
+            "tag": ""
+          },
+          {
+            "time": "3:45–3:55 PM",
+            "id": "259",
+            "title": "Comparative Metrological Study of Ultra Precision Diamond Turned Surfaces",
+            "author": "Prince Anand",
+            "tag": ""
+          },
+          {
+            "time": "3:55–4:05 PM",
+            "id": "269",
+            "title": "Electrochemical diamond grinding of ASTM grade 5 titanium alloy",
+            "author": "Sagathiya Naisarg Harishbhai",
+            "tag": ""
+          },
+          {
+            "time": "4:05–4:15 PM",
+            "id": "271",
+            "title": "Machine Learning-Based Prediction of Channel Width and Surface Roughness during Electrochemical Discharge Milling",
+            "author": "Dr. Subhodwip Saha",
+            "tag": ""
+          },
+          {
+            "time": "4:15–4:25 PM",
+            "id": "279",
+            "title": "Parametric Optimization of Electrochemical Discharge Micro Grooving on Glass",
+            "author": "Sudip Santra",
+            "tag": ""
+          },
+          {
+            "time": "4:25–4:35 PM",
+            "id": "280",
+            "title": "Prediction of Tool Shape after Ultrasonic Machining using Reverse Engineering and Machine Learning",
+            "author": "Kailash Roy",
+            "tag": ""
+          },
+          {
+            "time": "4:35–4:45 PM",
+            "id": "300",
+            "title": "Experimental investigation into Ultrasonic Machining Performance of Titanium Metal Matrix Composites",
+            "author": "Jitendra Sarkar",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 18,
+        "track": "Processing of Advanced Materials",
+        "hall": "VLTC-L103",
+        "papers": [
+          {
+            "time": "2:55–3:05 PM",
+            "id": "323",
+            "title": "Nanoindentation-based Assessment of Fracture Toughness in Titania Ceramics using Indentation Fracture Analysis",
+            "author": "Aakanksha Bharti",
+            "tag": ""
+          },
+          {
+            "time": "3:05–3:15 PM",
+            "id": "336",
+            "title": "Synthesis of large area 2D-GaPO₄ from Liquid-Metal-Derived Ga₂O₃ and Its Piezoelectric Response",
+            "author": "J. V. Spandana Rao",
+            "tag": ""
+          },
+          {
+            "time": "3:15–3:25 PM",
+            "id": "343",
+            "title": "Fabrication and Characterisation of a Porous Nickel Wick for Loop Heat Pipe Applications",
+            "author": "Vineet",
+            "tag": ""
+          },
+          {
+            "time": "3:25–3:35 PM",
+            "id": "345",
+            "title": "Synthesis and Characterization of Self-Healing Microcapsules",
+            "author": "Amit Kumar",
+            "tag": ""
+          },
+          {
+            "time": "3:35–3:45 PM",
+            "id": "348",
+            "title": "Effect of Different Susceptors on Sintering of Aluminum Alloy through Microwave Hybrid Heating: A 3D Simulation Study",
+            "author": "Vishal Mishra",
+            "tag": ""
+          },
+          {
+            "time": "3:45–3:55 PM",
+            "id": "349",
+            "title": "Effect of Sub-β Transus Heat Treatment on the Electrochemical Corrosion Behaviour of DMLS-Fabricated Ti6Al4V Alloy in NaCl Solution",
+            "author": "Prateek Tumrali",
+            "tag": ""
+          },
+          {
+            "time": "3:55–4:05 PM",
+            "id": "355",
+            "title": "Substrate-Driven Hydrothermal Synthesis of Zinc Oxide Nanostructures and the Effect of Precursor Solution Concentration",
+            "author": "Abhipsa Kar",
+            "tag": ""
+          },
+          {
+            "time": "4:05–4:15 PM",
+            "id": "368",
+            "title": "Microstructure and mechanical properties of AA7068/TiB2-ZrB2 in-situ composites",
+            "author": "Kunal Chauhan",
+            "tag": ""
+          },
+          {
+            "time": "4:15–4:25 PM",
+            "id": "370",
+            "title": "Strain Rate Sensitivity Evaluation on Superplastic Deformation of Ceramic Particles Reinforced 7075 Al Alloy Composites",
+            "author": "Dr. G Kumaresan",
+            "tag": ""
+          },
+          {
+            "time": "4:25–4:35 PM",
+            "id": "376",
+            "title": "Investigation into an optimal chemical deposition method for epitaxial growth of heavily doped zinc oxide thin-films and their piezoelectric performance enhancement",
+            "author": "Bruno Rao",
+            "tag": ""
+          },
+          {
+            "time": "4:35–4:45 PM",
+            "id": "297",
+            "title": "Experimental Evaluation of Optical Flatness Using Scanning Deflectometry Under Different Reference Orientations",
+            "author": "Kiran Kumar MD",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 19,
+        "track": "Simulation, Modelling and Optimisation Techniques",
+        "hall": "VLTC-L108",
+        "papers": [
+          {
+            "time": "2:55–3:05 PM",
+            "id": "394",
+            "title": "Influence of sigmoidal parameter on the mechanical behavior of hybrid lattice structure",
+            "author": "Subha Nath",
+            "tag": ""
+          },
+          {
+            "time": "3:05–3:15 PM",
+            "id": "431",
+            "title": "Finite element workflow for vibration-induced fatigue crack growth in an edge-cracked plate using SMART crack growth",
+            "author": "Mayank Mehta",
+            "tag": ""
+          },
+          {
+            "time": "3:15–3:25 PM",
+            "id": "433",
+            "title": "Dynamic behaviour of functionally graded hard-magnetic soft plates: A Gent hyperelasticity-based formulation",
+            "author": "Divyansh Sharma",
+            "tag": ""
+          },
+          {
+            "time": "3:25–3:35 PM",
+            "id": "438",
+            "title": "Numerical Investigation of Mode-I Fracture Behaviour and Crack-Tip Plasticity in 3D-Printed Recycled Polypropylene",
+            "author": "Appurva Jain",
+            "tag": ""
+          },
+          {
+            "time": "3:35–3:45 PM",
+            "id": "440",
+            "title": "Dynamic Modeling of a Rubber V-Belt CVT for Scooters",
+            "author": "Ankur Pyasi",
+            "tag": ""
+          },
+          {
+            "time": "3:45–3:55 PM",
+            "id": "260",
+            "title": "Numerical Investigation of Lily-Inspired Biomimetic Microchannel Heat Sinks for Enhanced Thermal-Hydraulic Performance",
+            "author": "Thaneshwar Prasad Choudhary",
+            "tag": ""
+          },
+          {
+            "time": "3:55–4:05 PM",
+            "id": "117",
+            "title": "Finite Element Simulation of a Simple Scratch Test Using ABAQUS",
+            "author": "Meenu Madhavan M",
+            "tag": ""
+          },
+          {
+            "time": "4:05–4:15 PM",
+            "id": "352",
+            "title": "Design, Analysis, and Optimization of Lightweight Composite Materials for Enhanced Automotive Performance",
+            "author": "A K Upadhaya",
+            "tag": ""
+          },
+          {
+            "time": "4:15–4:25 PM",
+            "id": "162",
+            "title": "Characterization of grinding-induced surface topography of YSZ coatings using advanced texture parameters",
+            "author": "Sachin Jha",
+            "tag": ""
+          },
+          {
+            "time": "4:25–4:35 PM",
+            "id": "140",
+            "title": "Impact Protection through Auxetic Design and Geometric Optimization of Sandwich Composite Panels",
+            "author": "Dr. Rajat Jain",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 20,
+        "track": "Processing of Advanced Materials",
+        "hall": "VLTC-L104",
+        "papers": [
+          {
+            "time": "2:55–3:05 PM",
+            "id": "221",
+            "title": "Effect of Different Mold Size Inside Microwave Cavity During fabrication of Composite",
+            "author": "Abnish Abhishek",
+            "tag": ""
+          },
+          {
+            "time": "3:05–3:15 PM",
+            "id": "439",
+            "title": "Extrusion and Mechanical Performance of Carbon Nanotube and Wheat Straw Reinforced ABS Composite Filaments for Lightweight Drone Airframe Components",
+            "author": "Manish Singh",
+            "tag": ""
+          },
+          {
+            "time": "3:15–3:25 PM",
+            "id": "237",
+            "title": "Ductile-to-brittle transition in silicon carbide during Single-Grain Abrasion: a hybrid Johnson-Cook/Johnson-Holmquist finite element study",
+            "author": "Malav Parekh",
+            "tag": ""
+          },
+          {
+            "time": "3:25–3:35 PM",
+            "id": "291",
+            "title": "A Geometry-Informed Neural Network for Prediction of Ultrasonic Machining Tool Wear from Point-Cloud-Based Geometrical Measurements",
+            "author": "Arindam Chakraborty",
+            "tag": ""
+          },
+          {
+            "time": "3:35–3:45 PM",
+            "id": "293",
+            "title": "Effect of Chip Thinning Behaviour on chip flow direction, chip serration and cutting performance",
+            "author": "Amal Gupta",
+            "tag": ""
+          },
+          {
+            "time": "3:45–3:55 PM",
+            "id": "377",
+            "title": "Enhance the Surface Integrity of 3D-Printed Carbon Fibre Reinforced Polymer (CFRP) Aerofoil Using a Sequential Grinding and Magnetorheological Finishing",
+            "author": "Surya Pratap Singh",
+            "tag": ""
+          },
+          {
+            "time": "3:55–4:05 PM",
+            "id": "97",
+            "title": "Abrasive Jet Machining: A Critical Review of Process Parameters, Performance Enhancement Strategies, Recent Developments, and Future Research Directions",
+            "author": "Soumya Ranjan Samantaray",
+            "tag": ""
+          },
+          {
+            "time": "4:05–4:15 PM",
+            "id": "383",
+            "title": "Experimental Estimation of the Apparent Coefficient of Friction at the Chip Tool Interface under Dry and Coolant-Assisted Turning",
+            "author": "Deepati Satish Chandra",
+            "tag": ""
+          },
+          {
+            "time": "4:15–4:25 PM",
+            "id": "375",
+            "title": "Synchronization based tool path control for surface texture generation in elliptical vibration assisted turning (EVAT)",
+            "author": "Priyesh Padmanabhan",
+            "tag": ""
+          },
+          {
+            "time": "4:25–4:35 PM",
+            "id": "387",
+            "title": "A dimensionless chip thickness index for analysing chip formation in diamond turning",
+            "author": "Arata Pradhan",
+            "tag": ""
+          },
+          {
+            "time": "4:35–4:45 PM",
+            "id": "385",
+            "title": "Kerr-induced nonlinear propagation and electron-density-based modification in transparent dielectrics: model formulation and validation in fused silica",
+            "author": "Subhashish Parhi",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 21,
+        "track": "UG Projects",
+        "hall": "VLTC-L109",
+        "papers": [
+          {
+            "time": "2:55–3:05 PM",
+            "id": "321",
+            "title": "Design and Preliminary Structural Assessment of a Contra-Rotating Propeller System for UAVs",
+            "author": "Anjana Saini",
+            "tag": ""
+          },
+          {
+            "time": "3:05–3:15 PM",
+            "id": "330",
+            "title": "Physics-Informed Multi-Physics Prognostic Health Management for Aerospace Lithium-Ion Energy Storage Using a Dual-Attention Network",
+            "author": "Ajay Kumar",
+            "tag": ""
+          },
+          {
+            "time": "3:15–3:25 PM",
+            "id": "357",
+            "title": "Improving Hoeing and Weed Removal in the Fields of Rajasthan Agriculture",
+            "author": "Ashana Bai Meena",
+            "tag": ""
+          },
+          {
+            "time": "3:25–3:35 PM",
+            "id": "358",
+            "title": "Design and Structural Analysis of an E-Thela",
+            "author": "Nishant Gautam",
+            "tag": ""
+          },
+          {
+            "time": "3:35–3:45 PM",
+            "id": "361",
+            "title": "FEA-Driven Redesign of a 4-Stroke Spark-Ignition Engine for Fixed-Speed Operation in Series Hybrid Electric Vehicles",
+            "author": "Aashutosh Mishra",
+            "tag": ""
+          },
+          {
+            "time": "3:45–3:55 PM",
+            "id": "396",
+            "title": "Design and Fabrication of an Adjustable & Portable Projector Stand",
+            "author": "Abhay Jain",
+            "tag": ""
+          },
+          {
+            "time": "3:55–4:05 PM",
+            "id": "398",
+            "title": "Design of an automatic Drainage Cleaning System",
+            "author": "Kamini Tomar",
+            "tag": ""
+          },
+          {
+            "time": "4:05–4:15 PM",
+            "id": "399",
+            "title": "Thermal Optimization of Battery System in a VTOL UAV Fuselage via efficient Transient Heat-Transfer Simulation",
+            "author": "Adarsh Singh",
+            "tag": ""
+          },
+          {
+            "time": "4:15–4:25 PM",
+            "id": "101",
+            "title": "Simplifying Beam Analysis using JavaScript Algorithms",
+            "author": "Ishan Hemnani",
+            "tag": ""
+          },
+          {
+            "time": "4:25–4:35 PM",
+            "id": "408",
+            "title": "Dimensional analysis of 3D printed metallic microchannel heat sink inserts",
+            "author": "Priyanka Rawat, Jamuna Patodiya, Simran Saini, Nitish Kumar Yadav",
+            "tag": ""
+          },
+          {
+            "time": "4:35–4:45 PM",
+            "id": "328",
+            "title": "Study on Interfacial Bonding in Composites",
+            "author": "Aakash",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 22,
+        "track": "UG Projects",
+        "hall": "VLTC-L106",
+        "papers": [
+          {
+            "time": "2:55–3:05 PM",
+            "id": "441",
+            "title": "Design and Numerical Analysis of a Passive Retrofittable Composite Sub-Surface Manhole Safety Barrier",
+            "author": "Aditi Anant Gaigole",
+            "tag": ""
+          },
+          {
+            "time": "3:05–3:15 PM",
+            "id": "103",
+            "title": "Development of an Ultrasonic Levitation Platform: A Simulation Study",
+            "author": "Saloni Chaudhary",
+            "tag": ""
+          },
+          {
+            "time": "3:15–3:25 PM",
+            "id": "136",
+            "title": "Physical and Mechanical Characterization of Plain-Woven Kevlar Fiber-Reinforced Polypropylene Composite",
+            "author": "Ankit Kumar Prajapat",
+            "tag": ""
+          },
+          {
+            "time": "3:25–3:35 PM",
+            "id": "137",
+            "title": "Identification of Compression Molding Parameters for Fabrication of Carbon Fiber Reinforced Polypropylene Composites",
+            "author": "Prateek Bundel",
+            "tag": ""
+          },
+          {
+            "time": "3:35–3:45 PM",
+            "id": "139",
+            "title": "Design of a compact Robotics for gaseous hydrocarbon pipe inspection",
+            "author": "Roshan Nama",
+            "tag": ""
+          },
+          {
+            "time": "3:45–3:55 PM",
+            "id": "185",
+            "title": "Design Improvement through Force and Strength based Simulation Studies for Severe Clubfoot Orthosis",
+            "author": "Samandar Singh",
+            "tag": ""
+          },
+          {
+            "time": "3:55–4:05 PM",
+            "id": "206",
+            "title": "Topological Optimization of the Commercial Quadcopter Chassis for Weight Reduction and Structural Integrity",
+            "author": "Samandar Singh",
+            "tag": ""
+          },
+          {
+            "time": "4:05–4:15 PM",
+            "id": "208",
+            "title": "Design and Development of Foldable Anti-Drone Camouflaged Umbrella for Foot Soldier",
+            "author": "Abhimanyu Singh",
+            "tag": ""
+          },
+          {
+            "time": "4:15–4:25 PM",
+            "id": "307",
+            "title": "Weight Optimization, Structural Analysis and 3D Printing of an Innovative CTEV Orthosis",
+            "author": "Diksha Sharma",
+            "tag": ""
+          },
+          {
+            "time": "4:25–4:35 PM",
+            "id": "311",
+            "title": "A Review of Thermal-Hydraulic Performance Enhancement in Microchannel Heat Sink Using Extended Surface",
+            "author": "Tanisha Pandole",
+            "tag": ""
+          },
+          {
+            "time": "4:35–4:45 PM",
+            "id": "320",
+            "title": "Redistribution of Biomechanical Forces in early Knee Osteoarthritis to Halt the Progression of Hyaline Cartilage: A Review",
+            "author": "Anushka Mishra",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 23,
+        "track": "UG Projects",
+        "hall": "VLTC-L107",
+        "papers": [
+          {
+            "time": "2:55–3:05 PM",
+            "id": "421",
+            "title": "AI-Enabled Autonomous UAVs for Industry 4.0: A Review of Real-Time Decision Making, Computer Vision and Path Planning",
+            "author": "Chirag Tuli",
+            "tag": ""
+          },
+          {
+            "time": "3:05–3:15 PM",
+            "id": "426",
+            "title": "Simplifying Compound Gear Trains using JavaScript Algorithms",
+            "author": "Ishan Hemnani",
+            "tag": ""
+          },
+          {
+            "time": "3:15–3:25 PM",
+            "id": "427",
+            "title": "Simplifying Mohr's Circle Stress Analysis using JavaScript Algorithms",
+            "author": "Ishan Hemnani",
+            "tag": ""
+          },
+          {
+            "time": "3:25–3:35 PM",
+            "id": "418",
+            "title": "AI-Enabled Autonomous UAVs for Real-Time Decision Making in Aerospace",
+            "author": "Khushbu",
+            "tag": ""
+          },
+          {
+            "time": "3:35–3:45 PM",
+            "id": "420",
+            "title": "AI-Based Drone Technology in Defence: A Review",
+            "author": "Ajay Choudhary",
+            "tag": ""
+          },
+          {
+            "time": "3:45–3:55 PM",
+            "id": "322",
+            "title": "Design and Development of a Textured Wheel for Surface Texturing using Electrical Discharge Centerless Grinding Machine",
+            "author": "Pawani Gupta",
+            "tag": ""
+          },
+          {
+            "time": "3:55–4:05 PM",
+            "id": "360",
+            "title": "Generative Design and Automation of Planetary Gearbox using AutoLISP",
+            "author": "Chirag Dixit",
+            "tag": ""
+          },
+          {
+            "time": "4:05–4:15 PM",
+            "id": "419",
+            "title": "Design and Development of a Multipurpose Fodder Cutting, Mixing and Transport Machine",
+            "author": "Sadhana Saini",
+            "tag": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d3",
+    "day": "Day 3",
+    "date": "Sunday, 20 December 2026",
+    "part": "Morning",
+    "time": "10:20 AM – 12:00 PM",
+    "sessions": [
+      {
+        "n": 24,
+        "track": "Additive Manufacturing",
+        "hall": "VLTC-L101",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "386",
+            "title": "Role of Residual Stress in the Microstructure and Mechanical Properties of Aluminium, Nickel, Titanium and Copper alloys processed by Additive Manufacturing",
+            "author": "Samriddhi Pandey",
+            "tag": ""
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "392",
+            "title": "Thermal-History Effects on Solidification and Grain Morphology in Multilayer WAAM of SS316L",
+            "author": "Pankaj Kumar",
+            "tag": ""
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "434",
+            "title": "Phase-field modelling of crack growth during laser powder bed fusion in additive manufacturing",
+            "author": "Paradesi Joel",
+            "tag": ""
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "422",
+            "title": "Laser Polishing of Selective Laser Melted AlSi10Mg Alloy: Process Parameter Optimization and Surface Quality Evolution",
+            "author": "Mayank Patel",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "365",
+            "title": "Fused Filament Fabricated Double-Arrowed Hierarchical Auxetic Structure: An Experimental Investigation of the Effects of Geometrical Parameters on Mechanical Performance",
+            "author": "Lalit Vishwakarma",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "395",
+            "title": "A Systematic Review of Additive Manufacturing Technologies: Materials, Applications, Advantages, Limitations, and Resolution Capabilities",
+            "author": "Yashpal",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "436",
+            "title": "Investigation of Microhardness and Corrosion Resistance of SS 308L Deposited Beads for WAAM Based Single Wall Fabrication",
+            "author": "Manish Kumar Jindal",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "437",
+            "title": "Development of Submerged Arc Additive Manufacturing of Super Duplex Stainless Steel for Marine Risers: A Review",
+            "author": "Manish Kumar",
+            "tag": ""
+          },
+          {
+            "time": "11:50 AM–12:00 PM",
+            "id": "442",
+            "title": "Study on chip morphology and adiabatic shear band formation in DED AISI 316L stainless steel during orthogonal cutting",
+            "author": "Shivam Mishra",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 25,
+        "track": "Advancements in Machining",
+        "hall": "VLTC-L102",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "310",
+            "title": "Towards Sustainable Machining of Ti-6Al-4V: Comparative Evaluation of Cutting Environments for Implant Manufacturing",
+            "author": "Mounika Pamulapati",
+            "tag": ""
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "314",
+            "title": "Physics-Informed Machine Learning for Predicting Micro Channel Width in Electrochemical Jet Machining of Ti6Al4V",
+            "author": "Arindam Maity",
+            "tag": ""
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "338",
+            "title": "Prediction and Compensation of Form Error Variation across Microlens Arrays (MLA) in Slow Tool Servo (STS) Diamond Turning",
+            "author": "Navaneeth M S",
+            "tag": ""
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "356",
+            "title": "Magnetorheological Finishing of 3D K9 Optical Glass for Improved Surface Quality and Optical Performance",
+            "author": "Ajay Berry",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "363",
+            "title": "Vibrational and microscopical analysis of meso-scale milling of Carbon Fiber Reinforced Polymer Composites",
+            "author": "Pratham Rao",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "373",
+            "title": "Analytical Prediction and Comparison of Machining Zone Temperatures in High Speed Cutting of Al6061-T6 Alloy",
+            "author": "Pratyush Baraik",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "288",
+            "title": "A Review-Informed Machine Learning Framework for Electrochemical Micro-Machining: Preliminary Experimental Investigation and Research Methodology",
+            "author": "Spandan Waghmare",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "432",
+            "title": "Analysis of Minimum Achievable Thin-wall Thickness for Ti6Al4V Via High Speed Micromilling",
+            "author": "Souvik Das",
+            "tag": ""
+          },
+          {
+            "time": "11:50 AM–12:00 PM",
+            "id": "138",
+            "title": "Influence of Tool Geometry and Drilling Parameters on Delamination Factor of Kevlar Fiber-Reinforced Polypropylene Composite",
+            "author": "Pratham Kamal",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 26,
+        "track": "Processing of Advanced Materials",
+        "hall": "VLTC-L103",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "341",
+            "title": "The effect of Double pin tool on Microstructures and Mechanical behavior of AA7075/rGO-SiC Reinforced Hybrid Composite Fabricated Through Friction Stir Processing (FSP) Route",
+            "author": "Dr. Susmita Datta",
+            "tag": ""
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "415",
+            "title": "Development and Physical Characterization of Concrete Composites Using Thermoset Waste and Guar Gum",
+            "author": "Shivkant Sharma",
+            "tag": ""
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "393",
+            "title": "Effect of laser marking parameters on the surface hardness of AISI 304",
+            "author": "Vineet Kumar Yadav",
+            "tag": ""
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "374",
+            "title": "Nanomaterial-Modified Concrete for Rigid Pavements: A Critical Review of Property to Pavement Performance",
+            "author": "Dr. Mahesh D Gaikwad",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "371",
+            "title": "Effect of Process Parameters on Single-Track Formation of Fe-Mn-Si Alloy Using Blue-Laser Directed Energy Deposition",
+            "author": "Moloy Sarkar",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "366",
+            "title": "From Hydrophilic to Hydrophobic: Nanosecond fiber laser texturing of SS316",
+            "author": "Kunal Das",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "388",
+            "title": "Surface Modification of Ti6Al4V Via Hydrothermal Approach for Enhancing Hydrophobicity",
+            "author": "Shivani Singh",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "423",
+            "title": "Fabrication and Feasibility of Thermoset Waste Reinforced Concrete and Analysis of Compressive Strength",
+            "author": "Brij Mohan Sharma",
+            "tag": ""
+          }
+        ]
+      },
+      {
+        "n": 27,
+        "track": "Processing of Advanced Materials",
+        "hall": "VLTC-L104",
+        "papers": [
+          {
+            "time": "10:20–10:40 AM",
+            "id": "204",
+            "title": "Synthesis and Characterization of Graphene-Reinforced Titanium Alloy",
+            "author": "Sampada Somnath Ahirrao",
+            "tag": "Online presentation"
+          },
+          {
+            "time": "10:40–10:50 AM",
+            "id": "413",
+            "title": "Bridging Microscale Physics and Cleanroom Realities: A Review of Modern MEMS Design Dynamics, Multi-Domain Transduction, and Global Fab Infrastructures",
+            "author": "Dr. Sonali Biswas",
+            "tag": ""
+          },
+          {
+            "time": "10:50–11:00 AM",
+            "id": "119",
+            "title": "Topology Optimization and Structural Analysis of a Ti-6Al-4V Engine Bracket",
+            "author": "Sheldon Chittettumannil Mathew",
+            "tag": ""
+          },
+          {
+            "time": "11:00–11:10 AM",
+            "id": "192",
+            "title": "AI Based Real Time Defect Detection, Severity Assessment, and Quality Prediction for Micro/Nano Fabrication",
+            "author": "Mainisha K",
+            "tag": ""
+          },
+          {
+            "time": "11:10–11:20 AM",
+            "id": "112",
+            "title": "Design, Modeling, and Development of a C. elegans-Inspired Soil Inspection Robot",
+            "author": "Aathil Amruth A B",
+            "tag": ""
+          },
+          {
+            "time": "11:20–11:30 AM",
+            "id": "109",
+            "title": "A Sequentially Coupled FEniCSx Framework for Resolving Micro-Structural Yielding in Additive Manufacturing",
+            "author": "Siddharth Layek",
+            "tag": ""
+          },
+          {
+            "time": "11:30–11:40 AM",
+            "id": "406",
+            "title": "Investigation of microhardness and wear behaviour of refractory ceramic metal coated AISI 1018 steel by Electrodeposition Process",
+            "author": "Rachana Arya",
+            "tag": ""
+          },
+          {
+            "time": "11:40–11:50 AM",
+            "id": "158",
+            "title": "Experimental investigation of wear behaviour of Al7075 reinforced with aluminium oxide and silicon carbide",
+            "author": "Gururaj Inamdar",
+            "tag": ""
+          }
+        ]
+      }
+    ]
+  }
+]
