@@ -24,6 +24,16 @@ export function Header() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
   const [openDropdown, setOpenDropdown] = useState<"about" | "program" | "workshops" | "more" | null>(null)
+  const [activeAnnouncement, setActiveAnnouncement] = useState<0 | 1>(0)
+  const [isAnnouncementPaused, setIsAnnouncementPaused] = useState(false)
+
+  useEffect(() => {
+    if (isAnnouncementPaused) return
+    const timer = window.setInterval(() => {
+      setActiveAnnouncement((prev) => (prev === 0 ? 1 : 0))
+    }, 4500)
+    return () => window.clearInterval(timer)
+  }, [isAnnouncementPaused])
 
   const aboutRef = useRef<HTMLDivElement | null>(null)
   const programRef = useRef<HTMLDivElement | null>(null)
@@ -116,17 +126,92 @@ export function Header() {
   return (
     <>
       {/* Top Announcement Bar */}
-      <div className="w-full bg-[#c94022] text-white border-b border-black/10">
+      <div
+        className="w-full bg-[#c94022] text-white border-b border-black/10"
+        onMouseEnter={() => setIsAnnouncementPaused(true)}
+        onMouseLeave={() => setIsAnnouncementPaused(false)}
+        onFocus={() => setIsAnnouncementPaused(true)}
+        onBlur={() => setIsAnnouncementPaused(false)}
+      >
         <div className="max-w-[1536px] mx-auto px-4 py-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-center text-xs sm:text-sm">
-          <span className="font-medium tracking-wide">
-            Tentative List of Accepted Papers for COPEN 14 (248 Papers) is now announced!
-          </span>
-          <Link
-            href="/accepted-papers"
-            className="inline-flex items-center justify-center px-3.5 py-1 border border-white/85 rounded-sm text-xs sm:text-sm font-medium text-white hover:bg-white hover:text-[#c94022] transition-colors shrink-0"
-          >
-            Click to view
-          </Link>
+          <div className="grid items-center justify-items-center">
+            {/* Bubble 1: Oral Presentation Schedule */}
+            <div
+              aria-hidden={activeAnnouncement !== 0}
+              className={`col-start-1 row-start-1 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 transition-all duration-700 ease-in-out ${
+                activeAnnouncement === 0
+                  ? "opacity-100 translate-y-0 pointer-events-auto"
+                  : "opacity-0 -translate-y-1 pointer-events-none select-none"
+              }`}
+            >
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white text-[#c94022] text-[11px] font-bold uppercase tracking-wider shrink-0 shadow-xs">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#c94022] animate-pulse" />
+                Live
+              </span>
+              <span className="font-medium tracking-wide">
+                Oral Presentation Schedule (Final) for COPEN 14 (255 Papers) is now live!
+              </span>
+              <Link
+                href="/program/oral-schedule"
+                tabIndex={activeAnnouncement === 0 ? 0 : -1}
+                className="inline-flex items-center justify-center px-3.5 py-1 border border-white/85 rounded-sm text-xs sm:text-sm font-medium text-white hover:bg-white hover:text-[#c94022] transition-colors shrink-0"
+              >
+                Click to view
+              </Link>
+            </div>
+
+            {/* Bubble 2: Tentative List of Accepted Papers */}
+            <div
+              aria-hidden={activeAnnouncement !== 1}
+              className={`col-start-1 row-start-1 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 transition-all duration-700 ease-in-out ${
+                activeAnnouncement === 1
+                  ? "opacity-100 translate-y-0 pointer-events-auto"
+                  : "opacity-0 translate-y-1 pointer-events-none select-none"
+              }`}
+            >
+              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-white/15 border border-white/30 text-white text-[11px] font-semibold uppercase tracking-wider shrink-0">
+                Papers
+              </span>
+              <span className="font-medium tracking-wide">
+                Tentative List of Accepted Papers for COPEN 14 (248 Papers) is now announced!
+              </span>
+              <Link
+                href="/accepted-papers"
+                tabIndex={activeAnnouncement === 1 ? 0 : -1}
+                className="inline-flex items-center justify-center px-3.5 py-1 border border-white/85 rounded-sm text-xs sm:text-sm font-medium text-white hover:bg-white hover:text-[#c94022] transition-colors shrink-0"
+              >
+                Click to view
+              </Link>
+            </div>
+          </div>
+
+          {/* Interactive Bubble Indicators */}
+          <div className="flex items-center gap-1.5 shrink-0" role="tablist" aria-label="Announcements">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeAnnouncement === 0}
+              aria-label="Oral Presentation Schedule announcement"
+              onClick={() => setActiveAnnouncement(0)}
+              className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
+                activeAnnouncement === 0
+                  ? "w-6 bg-white"
+                  : "w-2 bg-white/45 hover:bg-white/80"
+              }`}
+            />
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeAnnouncement === 1}
+              aria-label="Tentative List of Accepted Papers announcement"
+              onClick={() => setActiveAnnouncement(1)}
+              className={`h-2 rounded-full transition-all duration-300 cursor-pointer ${
+                activeAnnouncement === 1
+                  ? "w-6 bg-white"
+                  : "w-2 bg-white/45 hover:bg-white/80"
+              }`}
+            />
+          </div>
         </div>
       </div>
 
