@@ -9,6 +9,8 @@ import {
   Award,
   Calendar,
   Download,
+  ExternalLink,
+  FileSpreadsheet,
   FileText,
   Info,
   Layers,
@@ -141,26 +143,56 @@ export default function ProgramSchedulePage() {
             </div>
 
             <Card className="border border-border/70 hover:border-primary/40 transition-all shadow-xs bg-white dark:bg-slate-900">
-              <CardContent className="p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+              <CardContent className="p-6 flex flex-col gap-5">
                 <div className="space-y-2">
                   <div className="flex flex-wrap items-center gap-2">
                     <Badge className="bg-sky-600/15 text-sky-700 dark:text-sky-300 border border-sky-500/30 hover:bg-sky-600/20">
-                      7 Parallel Technical Tracks
-                    </Badge>
-                    <Badge variant="secondary" className="text-xs font-semibold bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300 border border-amber-300/60">
-                      To Be Announced Soon
+                      8 Parallel Halls
                     </Badge>
                   </div>
                   <h3 className="text-lg font-bold text-foreground pt-1">
                     ORAL PRESENTATION SCHEDULE (Final)
                   </h3>
-                  <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed max-w-2xl">
-                    Final track-wise oral presentation schedule, paper slots, and hall numbers for accepted oral authors across Sessions 1–28 at VLTC, MNIT Jaipur.
+                  <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed max-w-3xl">
+                    Final track-wise oral presentation schedule, paper slots, and hall numbers for accepted oral authors across Sessions 1–27 at VLTC, MNIT Jaipur.
                   </p>
                 </div>
-                <Button disabled variant="outline" className="w-full sm:w-auto shrink-0 justify-center text-xs sm:text-sm font-semibold px-6">
-                  Oral Schedule Will Be Updated Soon
-                </Button>
+
+                <div className="flex flex-wrap items-center gap-3">
+                  <Button asChild className="text-xs sm:text-sm font-semibold px-5">
+                    <a
+                      href="/oral-schedule.html"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5"
+                    >
+                      <span>View Oral Schedule</span>
+                      <ExternalLink className="w-4 h-4" />
+                    </a>
+                  </Button>
+
+                  <Button asChild variant="outline" className="text-xs sm:text-sm font-semibold px-5">
+                    <a
+                      href="/downloads/COPEN14-Oral-Schedule.pdf"
+                      download
+                      className="inline-flex items-center gap-1.5"
+                    >
+                      <Download className="w-4 h-4" />
+                      <span>Download PDF</span>
+                    </a>
+                  </Button>
+
+                  <Button asChild variant="outline" className="text-xs sm:text-sm font-semibold px-5">
+                    <a
+                      href="/downloads/COPEN14-Oral-Schedule.xlsx"
+                      download
+                      className="inline-flex items-center gap-1.5"
+                    >
+                      <FileSpreadsheet className="w-4 h-4" />
+                      <span>Download Excel</span>
+                    </a>
+                  </Button>
+                </div>
               </CardContent>
             </Card>
           </section>
